@@ -1,20 +1,54 @@
 {
-  "updated": "2026-11-18T16:15:00-05:00",
-  "asOfLabel": "Wed 18 Nov · after close",
+  "updated": "2026-11-30T16:20:00-05:00",
+  "asOfLabel": "Mon 30 Nov · after close",
   "lines": [
     {
       "tag": "Tape",
-      "text": "S&P -0.2% to 7,324; Nasdaq +0.4% to 24,430; Dow -1.1%. SMH -0.1% to 460; NVDA -2.9% despite a beat."
+      "text": "S&P 7344.73 (+0.65%), Dow 50823.73 (+0.10%), Nasdaq 24479.21 (+1.45%). ANT 106.45 (+16%)."
+    },
+    {
+      "tag": "Rates",
+      "text": "Official CMT 2y 4.74 / 10y 4.93 / 30y 5.31. The 10-year stayed under 5.00%. DXY 104.43."
     },
     {
       "tag": "Fed",
-      "text": "Minutes: almost all see more hikes likely; Waller floats 50bp in Dec. 10y 5.07%, still above 5%."
-    },
-    {
-      "tag": "Oil",
-      "text": "WTI ~$83.3, down ~3.2% on a big US crude build; Brent ~$92.0. Dollar index near 103.9."
+      "text": "Tue 10:00 a.m. ET: ISM manufacturing and October JOLTS (BLS). Fed meeting Dec 8-9."
     }
   ],
   "doorHref": "/economics",
-  "date": "2026-11-18"
+  "date": "2026-11-30",
+  "schema": "macro-tape-v1",
+  "asOf": "2026-11-30T16:20:00-05:00",
+  "cadence": "after-close",
+  "hook": "Anthropic jumped 16% to 106.45, further above its $83 IPO price, and the S&P 500 rose 0.7%.",
+  "door": "Economics",
+  "ticker": [
+    {
+      "date": "2026-11-30",
+      "tag": "Tape",
+      "line": "S&P 7344.73 (+0.65%), Dow 50823.73 (+0.10%), Nasdaq 24479.21 (+1.45%). ANT 106.45 (+16%)."
+    },
+    {
+      "date": "2026-11-30",
+      "tag": "Rates",
+      "line": "Official CMT 2y 4.74 / 10y 4.93 / 30y 5.31. The 10-year stayed under 5.00%. DXY 104.43."
+    },
+    {
+      "date": "2026-11-30",
+      "tag": "Fed",
+      "line": "Tue 10:00 a.m. ET: ISM manufacturing and October JOLTS (BLS). Fed meeting Dec 8-9."
+    }
+  ],
+  "levels": {
+    "spx": 7344.73,
+    "dow": 50823.73,
+    "nasdaq": 24479.21,
+    "smh": 449.22,
+    "yield2y": 4.74,
+    "yield10y": 4.93,
+    "yield30y": 5.31,
+    "dxy": 104.43,
+    "wti": 82.64,
+    "brent": 88.22
+  }
 }

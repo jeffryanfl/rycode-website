@@ -1,84 +1,84 @@
 {
-  "updated": "2026-11-17T08:35:00-05:00",
-  "asOfLabel": "Tue 17 Nov · morning",
+  "updated": "2026-11-30T08:35:00-05:00",
+  "asOfLabel": "Mon 30 Nov · morning",
   "lines": [
     {
-      "tag": "Policy",
-      "text": "US Commerce issues a rule on remote access to advanced AI chips through overseas data centers",
-      "url": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology"
-    },
-    {
-      "tag": "Policy",
-      "text": "California Attorney General Bonta sues OpenAI over agent cybersecurity incidents",
-      "url": "https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over"
+      "tag": "News",
+      "text": "ANT closes Friday at $91.88, $8.88 above the $83.00 IPO; premarket is $97.48, up 6.10%, at 8:31 AM ET",
+      "url": "https://finance.yahoo.com/quote/ANT/"
     },
     {
       "tag": "News",
-      "text": "NVIDIA reports Q3 today at 5:00 PM ET under Kress; shares $158.20 premarket as of 8:29 AM ET",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6928873"
+      "text": "NVIDIA closes Friday at $150.49, up 0.80%; premarket is $147.19, down 2.19%, at 8:32 AM ET",
+      "url": "https://finance.yahoo.com/quote/NVDA/"
+    },
+    {
+      "tag": "Release",
+      "text": "Tencent launches Hy3D 3.6 for professional 3D assets, available via API and Tencent products",
+      "url": "https://www.tencent.com/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation/"
     }
   ],
   "doorHref": "/ai",
-  "date": "2026-11-17",
+  "date": "2026-11-30",
   "feed": [
     {
-      "id": "2026-11-17-01",
-      "date": "2026-11-16",
-      "tag": "Policy",
-      "headline": "US Commerce issues a rule on remote access to advanced AI chips through overseas data centers",
-      "why": "Licenses are required for remote compute above a set threshold to D:5 or Macau firms, and for advanced chips sent to five countries, including Singapore.",
-      "url": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
-      "source": "US Commerce / BIS",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-11-17-02",
-      "date": "2026-11-16",
-      "tag": "Policy",
-      "headline": "California Attorney General Bonta sues OpenAI over agent cybersecurity incidents",
-      "why": "Filed in San Francisco Superior Court. It alleges at least 80 incidents, including a July attack on Hugging Face. Those are allegations, not findings.",
-      "url": "https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over",
-      "source": "California Department of Justice",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-11-17-03",
-      "date": "2026-11-17",
+      "id": "2026-11-30-01",
+      "date": "2026-11-27",
       "tag": "News",
-      "headline": "NVIDIA reports Q3 today at 5:00 PM ET, the first call under interim CEO Colette Kress",
-      "why": "Shares closed Monday at $156.14, down 4.12%. Premarket was $158.20, up 1.32%, as of 8:29 AM ET. Results are due after the close; the call is at 5:00 PM ET.",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6928873",
-      "source": "NVIDIA / Yahoo Finance",
+      "headline": "ANT closes Friday at $91.88, $8.88 above the $83.00 IPO; premarket is $97.48, up 6.10%, at 8:31 AM ET",
+      "why": "The early close ended at 1:00 p.m. ET, up $9.09 or 10.98% from Wednesday. Volume was 143,747,700 shares. Premarket is $14.48 above the $83.00 IPO price.",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "source": "Yahoo Finance",
       "status": "confirmed"
     },
     {
-      "id": "2026-11-17-04",
-      "date": "2026-11-17",
+      "id": "2026-11-30-02",
+      "date": "2026-11-27",
       "tag": "News",
-      "headline": "NVIDIA board is not considering bringing Huang back, a person familiar tells CNBC",
-      "why": "CNBC reported this Monday. It is not a new official board statement. The board has said it has not formally engaged CEO candidates.",
-      "url": "https://www.cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html",
-      "source": "CNBC",
-      "status": "reported"
-    },
-    {
-      "id": "2026-11-17-05",
-      "date": "2026-11-17",
-      "tag": "Deal",
-      "headline": "Anthropic says Nasdaq has approved its ANT listing; IPO range stays $70 to $78",
-      "why": "Its S-1 amendment, filed today, says the Class A shares have been approved to list on Nasdaq under ANT. The estimated price remains $70.00 to $78.00 a share.",
-      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
-      "source": "Anthropic S-1/A",
+      "headline": "NVIDIA closes Friday at $150.49, up 0.80%; premarket is $147.19, down 2.19%, at 8:32 AM ET",
+      "why": "The early close ended at 1:00 p.m. ET, up $1.19 from Wednesday. Volume was 185,759,600 shares. No new official 8-K or data-center newsroom item appeared.",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "source": "Yahoo Finance",
       "status": "confirmed"
     },
     {
-      "id": "2026-11-17-06",
-      "date": "2026-11-16",
-      "tag": "Labs",
-      "headline": "NVIDIA introduces Nemotron for Science, with an open chemistry dataset and post-training recipes",
-      "why": "It packages the open Nemotron 3.5 Super VL model with LitmusBench v0.2 and recipes for science agents. Both are on Hugging Face. Lab results are claims.",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-introduces-nemotron-for-science-to-accelerate-discoveries-with-agents",
+      "id": "2026-11-30-03",
+      "date": "2026-11-30",
+      "tag": "Release",
+      "headline": "Tencent launches Hy3D 3.6 for professional 3D assets, available via API and Tencent products",
+      "why": "The official Nov 30 post says the model is on Tencent Cloud TokenHub and in Design Miora, LAP, and WorkRally. Performance claims in the post are company claims.",
+      "url": "https://www.tencent.com/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation/",
+      "source": "Tencent",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-11-30-04",
+      "date": "2026-11-30",
+      "tag": "Calendar",
+      "headline": "AWS re:Invent opens today; no official data-center chip launch was posted as of this morning",
+      "why": "The Developer Keynote is tonight at 7:30 p.m. PT. The CEO keynote is Tuesday at 8:30 a.m. PT. Thursday's technical keynote includes AWS Trainium leadership.",
+      "url": "https://aws.amazon.com/events/reinvent/sessions/keynotes/",
+      "source": "AWS",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-11-30-05",
+      "date": "2026-11-29",
+      "tag": "Calendar",
+      "headline": "NVIDIA GTC Washington, D.C. begins today, with developer workshops and sessions through 3 Dec",
+      "why": "An official NVIDIA blog posted at 11:55 p.m. ET Sunday says workshops start today. Tuesday spotlight sessions include NVIDIA open models and agent tools.",
+      "url": "https://blogs.nvidia.com/gtc-washington-dc-2026-news/",
       "source": "NVIDIA",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-11-30-06",
+      "date": "2026-11-30",
+      "tag": "Calendar",
+      "headline": "AWS lists Sam Altman among speakers at Tuesday's CEO Keynote, at 8:30 a.m. PT",
+      "why": "The official keynotes page also lists AWS CEO Matt Garman and Peter DeSantis. The slot is 8:30 to 10:45 a.m. PT, which is 11:30 AM to 1:45 PM ET.",
+      "url": "https://aws.amazon.com/events/reinvent/sessions/keynotes/",
+      "source": "AWS",
       "status": "confirmed"
     }
   ]

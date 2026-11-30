@@ -1,6 +1,6 @@
 {
   "schema": "inflation-v1",
-  "updated": "2026-11-13T21:20:25.737Z",
+  "updated": "2026-11-30T21:28:20.029Z",
   "note": "Inflation feed for the Economics watch list. Refresh with node scripts/update-inflation.mjs (after-close push). mom and yoy are percent changes, one decimal, as published. The Fed's inflation target is 2% on PCE. Each point carries status preliminary, revised, or final; a revision overwrites the value and keeps revisedFrom. Never hand-edit.",
   "series": [
     {
@@ -4311,29 +4311,39 @@
         },
         {
           "date": "2026-07-01",
-          "index": 131.187,
+          "index": 131.185,
           "mom": 0.1,
           "yoy": 3.4,
           "status": "revised",
           "revisedFrom": {
-            "index": 131.172
+            "index": 131.187
           }
         },
         {
           "date": "2026-08-01",
-          "index": 131.611,
+          "index": 131.625,
           "mom": 0.3,
-          "yoy": 3.4,
+          "yoy": 3.5,
           "status": "revised",
           "revisedFrom": {
-            "index": 131.579
+            "index": 131.611
           }
         },
         {
           "date": "2026-09-01",
-          "index": 132.257,
+          "index": 132.283,
           "mom": 0.5,
-          "yoy": 3.6,
+          "yoy": 3.7,
+          "status": "revised",
+          "revisedFrom": {
+            "index": 132.257
+          }
+        },
+        {
+          "date": "2026-10-01",
+          "index": 132.703,
+          "mom": 0.3,
+          "yoy": 3.8,
           "status": "preliminary"
         }
       ]
@@ -5240,19 +5250,29 @@
         },
         {
           "date": "2026-08-01",
-          "index": 130.489,
+          "index": 130.505,
           "mom": 0.3,
           "yoy": 3,
           "status": "revised",
           "revisedFrom": {
-            "index": 130.455
+            "index": 130.489
           }
         },
         {
           "date": "2026-09-01",
-          "index": 130.902,
+          "index": 130.929,
           "mom": 0.3,
           "yoy": 3.1,
+          "status": "revised",
+          "revisedFrom": {
+            "index": 130.902
+          }
+        },
+        {
+          "date": "2026-10-01",
+          "index": 131.312,
+          "mom": 0.3,
+          "yoy": 3.3,
           "status": "preliminary"
         }
       ]
