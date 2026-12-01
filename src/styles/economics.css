@@ -93,14 +93,15 @@ html:has(.editorial-shell--economics) .skip-link {
 
 a.economics-identity {
   font-size: 0.92rem;
-  font-weight: 400;
+  font-weight: 500;
   letter-spacing: 0;
-  color: var(--econ-faint);
+  color: rgba(248, 250, 252, 0.78);
+  transition: color 160ms var(--ease, ease);
 }
 
 a.economics-identity:hover,
 a.economics-identity:focus-visible {
-  color: rgba(248, 250, 252, 0.72);
+  color: #ffffff;
 }
 
 h1.economics-identity {
@@ -136,6 +137,8 @@ h1.economics-identity {
   flex: 1 0 auto;
   max-width: none;
   width: 100%;
+  min-width: 0;
+  overflow-x: clip;
   margin: 0;
   padding: 2.35rem var(--econ-pad) 0;
   background: transparent;
@@ -164,19 +167,57 @@ h1.economics-identity {
 
 .economics-index {
   list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 1.35rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem;
   margin: 0;
   padding: 0;
   max-width: none;
 }
 
+.economics-index--saas {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (max-width: 760px) {
+  .economics-index {
+    grid-template-columns: 1fr;
+  }
+}
+
+.economics-landing .economics-section {
+  margin: 2.25rem 0 0.9rem;
+  padding-top: 1.05rem;
+  border-top: 1px solid var(--econ-hair);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.3;
+  color: var(--econ-muted);
+}
+
 .economics-piece-card {
-  padding: 1.25rem 1.3rem 1.15rem;
-  border: 1px solid rgba(148, 163, 184, 0.22);
+  display: flex;
+  flex-direction: column;
+  padding: 1.3rem 1.35rem 1.25rem;
+  border: 1px solid var(--border, rgba(248, 250, 252, 0.14));
   border-radius: var(--radius-card, 14px);
-  background: var(--surface, #101828);
+  background: var(--surface, #0d1018);
+  box-shadow: var(--shadow-card, inset 0 1px 0 rgba(248, 250, 252, 0.06));
+  transition:
+    background-color 180ms var(--ease, ease),
+    border-color 180ms var(--ease, ease),
+    transform 180ms var(--ease, ease),
+    box-shadow 180ms var(--ease, ease);
+}
+
+.economics-piece-card:hover {
+  background: var(--surface-raised, #131722);
+  border-color: var(--border-strong, rgba(248, 250, 252, 0.28));
+  box-shadow: var(--shadow-md, 0 8px 24px rgba(0, 0, 0, 0.42));
+  transform: translateY(-1px);
 }
 
 .economics-piece-meta {

@@ -94,8 +94,8 @@ const captionHtml =
 const SW = 160;
 const SH = 48;
 const SPX = 4;
-const SPT = 10;
-const SPB = 10;
+const SPT = 13;
+const SPB = 13;
 const sparkVals = [...points, ...refLines.map((r) => r.value)];
 const sparkLo = sparkVals.length ? Math.min(...sparkVals) : 0;
 const sparkHi = sparkVals.length ? Math.max(...sparkVals) : 1;
@@ -109,6 +109,8 @@ const loIdx = points.length ? points.lastIndexOf(Math.min(...points)) : -1;
 const refLabelBelow = refLines.map((r, i) =>
   refLines.some((o, j) => j !== i && o.value > r.value && Math.abs(o.value - r.value) / sparkSpan < 0.25),
 );
+const sparkEdgeClass = (pctX: number) =>
+  pctX < 18 ? 'chart-spark-label--start' : pctX > 82 ? 'chart-spark-label--end' : '';
 
 type LineGeom = {
   paths: { token: string; d: string; main: boolean }[];
@@ -196,8 +198,8 @@ const legendAbove = kind === 'line' && series.length >= 4;
       {refLines.map((r, i) => (
         r.label && (
           <span
-            class="chart-spark-label chart-spark-label--ref"
-            style={`left: ${refLabelSide === 'start' ? `${(SPX / SW) * 100}%` : `${((SW - SPX) / SW) * 100}%`}; top: ${refLabelBelow[i] ? sy(r.value) / SH * 100 + 4 : sy(r.value) / SH * 100 - 8}%`}
+            class:list={['chart-spark-label', 'chart-spark-label--ref', refLabelSide === 'start' ? 'chart-spark-label--start' : 'chart-spark-label--end']}
+            style={`left: ${refLabelSide === 'start' ? `${(SPX / SW) * 100}%` : `${((SW - SPX) / SW) * 100}%`}; top: ${refLabelBelow[i] ? sy(r.value) / SH * 100 + 6 : Math.max(0, sy(r.value) / SH * 100 - 20)}%`}
           >
             {r.label}
           </span>
@@ -206,13 +208,13 @@ const legendAbove = kind === 'line' && series.length >= 4;
       {highLabel && hiIdx >= 0 && (
         <>
           <span class="chart-spark-ring" style={`left: ${sparkXY[hiIdx].pctX}%; top: ${sparkXY[hiIdx].pctY}%`}></span>
-          <span class="chart-spark-label" style={`left: ${sparkXY[hiIdx].pctX}%; top: ${sparkXY[hiIdx].pctY - 12}%`}>{highLabel}</span>
+          <span class:list={['chart-spark-label', 'chart-spark-label--above', sparkEdgeClass(sparkXY[hiIdx].pctX)]} style={`left: ${sparkXY[hiIdx].pctX}%; top: ${sparkXY[hiIdx].pctY}%`}>{highLabel}</span>
         </>
       )}
       {lowLabel && loIdx >= 0 && (
         <>
           <span class="chart-spark-ring" style={`left: ${sparkXY[loIdx].pctX}%; top: ${sparkXY[loIdx].pctY}%`}></span>
-          <span class="chart-spark-label" style={`left: ${sparkXY[loIdx].pctX}%; top: ${sparkXY[loIdx].pctY + 10}%`}>{lowLabel}</span>
+          <span class:list={['chart-spark-label', 'chart-spark-label--below', sparkEdgeClass(sparkXY[loIdx].pctX)]} style={`left: ${sparkXY[loIdx].pctX}%; top: ${sparkXY[loIdx].pctY}%`}>{lowLabel}</span>
         </>
       )}
       {sparkLast && <span class="chart-dot-end" style={`left: ${sparkLast.pctX}%; top: ${sparkLast.pctY}%`}></span>}

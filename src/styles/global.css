@@ -38,17 +38,22 @@
 
 :root {
   --bg:             #080a10;
-  --surface:        #0c0e16;
+  --surface:        #0d1018;
+  --surface-raised: #131722;
   --surface-subtle: #11141c;
-  --border:         rgba(248, 250, 252, 0.16);
+  --border:         rgba(248, 250, 252, 0.14);
+  --border-strong:  rgba(248, 250, 252, 0.28);
   --border-subtle:  rgba(248, 250, 252, 0.08);
 
-  --text:           rgba(248, 250, 252, 0.92);
-  --text-muted:     #949aa2;
-  --text-faint:     #949aa2;
+  --text:           rgba(248, 250, 252, 0.93);
+  --text-muted:     #9aa2ad;
+  --text-faint:     #6b7280;
 
-  --blue:           rgba(248, 250, 252, 0.72);
-  --blue-hover:     rgba(248, 250, 252, 0.92);
+  --accent:         #d97706;
+  --accent-soft:    #e39a45;
+
+  --blue:           rgba(248, 250, 252, 0.76);
+  --blue-hover:     rgba(248, 250, 252, 0.96);
   --blue-soft:      rgba(248, 250, 252, 0.08);
   --blue-border:    rgba(248, 250, 252, 0.16);
 
@@ -58,10 +63,12 @@
   --font-sans:      'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono:      'Geist Mono', ui-monospace, SFMono-Regular, monospace;
 
-  /* Shadows & Elevations */
-  --shadow-sm:      0 1px 3px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.02);
-  --shadow-md:      0 4px 12px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.04);
-  --shadow-blue:    0 4px 14px rgba(37, 99, 235, 0.12);
+  /* Dark-mode surface depth & top-edge highlight */
+  --card-highlight: inset 0 1px 0 rgba(248, 250, 252, 0.06);
+  --shadow-sm:      0 1px 2px rgba(0, 0, 0, 0.35), var(--card-highlight);
+  --shadow-md:      0 8px 24px rgba(0, 0, 0, 0.42), var(--card-highlight);
+  --shadow-card:    0 4px 16px rgba(0, 0, 0, 0.32), var(--card-highlight);
+  --shadow-blue:    0 4px 14px rgba(0, 0, 0, 0.36);
 
   --radius-sm:      6px;
   --radius-md:      10px;

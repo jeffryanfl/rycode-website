@@ -35,10 +35,11 @@
 .chart-frame {
   margin: 0;
   min-width: 0;
-  border: 1px solid var(--chart-frame);
+  border: 1px solid var(--border, var(--chart-frame));
   border-radius: var(--radius-card, 14px);
   padding: var(--chart-pad);
-  background: var(--chart-bg);
+  background: var(--surface, var(--chart-bg));
+  box-shadow: var(--shadow-card, inset 0 1px 0 rgba(248, 250, 252, 0.06));
   box-sizing: border-box;
 }
 
@@ -88,10 +89,14 @@
 
 .chart-plot--card {
   height: var(--chart-tier-card-h);
+  padding-right: 3.5rem;
+  box-sizing: border-box;
 }
 
 .chart-plot--page {
   height: var(--chart-tier-page-h);
+  padding-right: 3.5rem;
+  box-sizing: border-box;
 }
 
 .chart-plot svg {
@@ -198,11 +203,47 @@
 
 .chart-spark-label {
   position: absolute;
+  padding: 1px 3px;
+  border-radius: 3px;
+  background: rgba(8, 10, 16, 0.86);
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 10.5px;
   line-height: 1;
   color: var(--chart-dim);
+  white-space: nowrap;
   transform: translateX(-50%);
+}
+
+.chart-spark-label--start {
+  transform: translateX(0);
+}
+
+.chart-spark-label--end {
+  transform: translateX(-100%);
+}
+
+.chart-spark-label--above {
+  transform: translate(-50%, calc(-100% - 4px));
+}
+
+.chart-spark-label--above.chart-spark-label--start {
+  transform: translate(0, calc(-100% - 4px));
+}
+
+.chart-spark-label--above.chart-spark-label--end {
+  transform: translate(-100%, calc(-100% - 4px));
+}
+
+.chart-spark-label--below {
+  transform: translate(-50%, 6px);
+}
+
+.chart-spark-label--below.chart-spark-label--start {
+  transform: translate(0, 6px);
+}
+
+.chart-spark-label--below.chart-spark-label--end {
+  transform: translate(-100%, 6px);
 }
 
 .chart-spark-label--ref {

@@ -210,56 +210,60 @@ const tabLabel: Record<string, string> = {
 
 <aside class="econ-rail" aria-label="Economics series">
   {cards.map((card) => (
-    <section class="econ-rail-card" aria-labelledby={`econ-rail-${card.id}-title`}>
+    <section
+      class:list={['econ-rail-card', { 'econ-rail-card--multi': card.plots.length > 1 }]}
+      aria-labelledby={`econ-rail-${card.id}-title`}
+    >
       <h2 id={`econ-rail-${card.id}-title`}>{card.title}</h2>
-      {card.plots.map((plot) => (
-        <div class="econ-rail-plot">
-          {plot.heading ? <h3>{plot.heading}</h3> : null}
-          {plot.points.length === 0 ? (
-            <p class="econ-rail-empty">No points yet.</p>
-          ) : (
-            <div class="econ-rail-tabs">
-              {plot.tabs.map((tab, index) => {
-                const drawn = panelChart(viewPoints(plot.points, tab as Grain), plot.lines, plot.unit, card.id);
-                const inputId = `econ-rail-${plot.id}-${tab}`;
-                const name = `econ-rail-${plot.id}`;
-                return (
-                  <>
-                    <input
-                      class="econ-rail-tab-input"
-                      type="radio"
-                      name={name}
-                      id={inputId}
-                      checked={index === 0}
-                    />
-                    <label class="econ-rail-tab" for={inputId}>{tabLabel[tab] || tab}</label>
-                    <div class="econ-rail-panel">
-                      {drawn ? (
-                        <Chart
-                          kind="line"
-                          size="card"
-                          title={`${card.title}${plot.heading ? ` · ${plot.heading}` : ''} · ${tabLabel[tab] || tab}`}
-                          frame={true}
-                          dates={drawn.dates}
-                          series={drawn.series}
-                          unit={plot.unit}
-                          sourceHref={safeHref(card.source) ?? undefined}
-                          sourceLabel={card.sourceLabel ?? card.title}
-                          asOf={drawn.asOf}
-                          numbers={drawn.latest.map((row) => ({ label: row.label, cells: [row.value] }))}
-                          numberColumns={['Series', `As of ${drawn.asOf}`]}
-                        />
-                      ) : (
-                        <p class="econ-rail-empty">No points yet.</p>
-                      )}
-                    </div>
-                  </>
-                );
-              })}
-            </div>
-          )}
-        </div>
-      ))}
+      <div class="econ-rail-plots">
+        {card.plots.map((plot) => (
+          <div class="econ-rail-plot">
+            {plot.points.length === 0 ? (
+              <p class="econ-rail-empty">No points yet.</p>
+            ) : (
+              <div class="econ-rail-tabs">
+                {plot.tabs.map((tab, index) => {
+                  const drawn = panelChart(viewPoints(plot.points, tab as Grain), plot.lines, plot.unit, card.id);
+                  const inputId = `econ-rail-${plot.id}-${tab}`;
+                  const name = `econ-rail-${plot.id}`;
+                  return (
+                    <>
+                      <input
+                        class="econ-rail-tab-input"
+                        type="radio"
+                        name={name}
+                        id={inputId}
+                        checked={index === 0}
+                      />
+                      <label class="econ-rail-tab" for={inputId}>{tabLabel[tab] || tab}</label>
+                      <div class="econ-rail-panel">
+                        {drawn ? (
+                          <Chart
+                            kind="line"
+                            size="card"
+                            title={`${card.title}${plot.heading ? ` · ${plot.heading}` : ''} · ${tabLabel[tab] || tab}`}
+                            frame={true}
+                            dates={drawn.dates}
+                            series={drawn.series}
+                            unit={plot.unit}
+                            sourceHref={safeHref(card.source) ?? undefined}
+                            sourceLabel={card.sourceLabel ?? card.title}
+                            asOf={drawn.asOf}
+                            numbers={drawn.latest.map((row) => ({ label: row.label, cells: [row.value] }))}
+                            numberColumns={['Series', `As of ${drawn.asOf}`]}
+                          />
+                        ) : (
+                          <p class="econ-rail-empty">No points yet.</p>
+                        )}
+                      </div>
+                    </>
+                  );
+                })}
+              </div>
+            )}
+          </div>
+        ))}
+      </div>
     </section>
   ))}
 </aside>
