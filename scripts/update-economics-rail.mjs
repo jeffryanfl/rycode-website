@@ -6,8 +6,8 @@
  * after-close cloud agent:  node scripts/update-economics-rail.mjs
  *
  * Sources (free, no key), recent window only
- *   yields  Treasury daily par yield curve CSV, current year (and the prior year in
- *           January): 2 Yr, 10 Yr, 30 Yr.
+ *   yields  Treasury daily par yield curve XML archive (current year; prior year in
+ *           January): 2 Yr, 10 Yr, 30 Yr. Legacy CSV is tried only when XML fails.
  *   oil     Yahoo Finance daily chart, 1 month: CL=F (WTI) and BZ=F (Brent).
  *           Final daily closes only: a bar from a session that has not closed is dropped.
  *   debt    FiscalData Debt to the Penny, 30 latest records: total public debt
@@ -35,10 +35,12 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'public', 'economics-rail.json');
 const UA = { 'User-Agent': 'Mozilla/5.0 (rycode.dev feed script; contact@rycode.dev)' };
 const FISCAL = 'https://api.fiscaldata.treasury.gov/services/api/fiscal_service';
+const TREASURY_RATES = 'https://home.treasury.gov/resource-center/data-chart-center/interest-rates';
 
 const SOURCES = {
-  yields: (year) =>
-    `https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/${year}/all?type=daily_treasury_yield_curve&field_tdr_date_value=${year}&page&_format=csv`,
+  yieldsXml: (year) => `${TREASURY_RATES}/daily-treasury-rate-archives/par-yield-curve-rates-${year}.xml`,
+  yieldsCsv: (year) =>
+    `${TREASURY_RATES}/daily-treasury-rates.csv/${year}/all?type=daily_treasury_yield_curve&field_tdr_date_value=${year}&page&_format=csv`,
   wti: 'https://query1.finance.yahoo.com/v8/finance/chart/CL=F?range=1mo&interval=1d',
   brent: 'https://query1.finance.yahoo.com/v8/finance/chart/BZ=F?range=1mo&interval=1d',
   debt: `${FISCAL}/v2/accounting/od/debt_to_penny?sort=-record_date&page[size]=30`,
@@ -55,26 +57,74 @@ const num = (v) => (v === null || v === undefined || v === '' || v === 'null' ||
 
 /* ---------- yields ---------- */
 
+const YIELD_XML_MAX_BYTES = 50_000_000;
+
+function yieldXmlField(entry, tag) {
+  const m = entry.match(new RegExp(`<d:${tag}[^>]*>([^<]*)</d:${tag}>`));
+  return m ? num(m[1]) : null;
+}
+
+function parseYieldCurveXml(xml, year) {
+  if (typeof xml !== 'string' || !xml.length) throw new Error(`yields: empty XML for ${year}`);
+  if (xml.length > YIELD_XML_MAX_BYTES) throw new Error(`yields: XML too large for ${year}`);
+  if (!xml.includes('DailyTreasuryYieldCurveRateData') && !xml.includes('<entry>')) {
+    throw new Error(`yields: unexpected XML for ${year}`);
+  }
+  const entries = xml.match(/<entry>[\s\S]*?<\/entry>/g) ?? [];
+  if (!entries.length) throw new Error(`yields: no entries in ${year} XML`);
+  const out = [];
+  for (const entry of entries) {
+    const dateM = entry.match(/<d:NEW_DATE[^>]*>(\d{4}-\d{2}-\d{2})T/);
+    if (!dateM) continue;
+    const point = {
+      date: dateM[1],
+      y2: yieldXmlField(entry, 'BC_2YEAR'),
+      y10: yieldXmlField(entry, 'BC_10YEAR'),
+      y30: yieldXmlField(entry, 'BC_30YEAR'),
+    };
+    if (point.y2 === null && point.y10 === null && point.y30 === null) continue;
+    out.push(point);
+  }
+  if (!out.length) throw new Error(`yields: no rows in ${year} XML`);
+  return out;
+}
+
+function parseYieldCurveCsv(csv, year) {
+  const lines = csv.trim().split(/\r?\n/);
+  const head = lines[0].split(',').map((h) => h.replace(/"/g, '').trim());
+  const col = (name) => head.indexOf(name);
+  const [d, c2, c10, c30] = [col('Date'), col('2 Yr'), col('10 Yr'), col('30 Yr')];
+  if ([d, c2, c10, c30].some((i) => i < 0)) throw new Error(`yields: missing columns in ${year} CSV`);
+  const out = [];
+  for (const line of lines.slice(1)) {
+    const cells = line.split(',');
+    const m = cells[d]?.match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
+    if (!m) continue;
+    const point = { date: `${m[3]}-${m[1]}-${m[2]}`, y2: num(cells[c2]), y10: num(cells[c10]), y30: num(cells[c30]) };
+    if (point.y2 === null && point.y10 === null && point.y30 === null) continue;
+    out.push(point);
+  }
+  if (!out.length) throw new Error(`yields: no rows in ${year} CSV`);
+  return out;
+}
+
+async function yieldsForYear(year) {
+  try {
+    return parseYieldCurveXml(await get(SOURCES.yieldsXml(year)), year);
+  } catch (xmlErr) {
+    try {
+      return parseYieldCurveCsv(await get(SOURCES.yieldsCsv(year)), year);
+    } catch (csvErr) {
+      throw new Error(`${xmlErr.message}; CSV fallback: ${csvErr.message}`);
+    }
+  }
+}
+
 async function yields() {
   const now = new Date();
   const years = now.getUTCMonth() === 0 ? [now.getUTCFullYear() - 1, now.getUTCFullYear()] : [now.getUTCFullYear()];
   const out = [];
-  for (const year of years) {
-    const lines = (await get(SOURCES.yields(year))).trim().split(/\r?\n/);
-    const head = lines[0].split(',').map((h) => h.replace(/"/g, '').trim());
-    const col = (name) => head.indexOf(name);
-    const [d, c2, c10, c30] = [col('Date'), col('2 Yr'), col('10 Yr'), col('30 Yr')];
-    if ([d, c2, c10, c30].some((i) => i < 0)) throw new Error(`yields: missing columns in ${year} CSV`);
-    for (const line of lines.slice(1)) {
-      const cells = line.split(',');
-      const m = cells[d]?.match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
-      if (!m) continue;
-      const point = { date: `${m[3]}-${m[1]}-${m[2]}`, y2: num(cells[c2]), y10: num(cells[c10]), y30: num(cells[c30]) };
-      if (point.y2 === null && point.y10 === null && point.y30 === null) continue;
-      out.push(point);
-    }
-  }
-  if (!out.length) throw new Error('yields: no rows');
+  for (const year of years) out.push(...(await yieldsForYear(year)));
   return out;
 }
 
