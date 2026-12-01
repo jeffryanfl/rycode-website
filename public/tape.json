@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T16:20:00-05:00",
-  "asOfLabel": "Tue 1 Dec · after-close",
+  "updated": "2026-12-01T17:45:35-05:00",
+  "asOfLabel": "Tue 1 Dec \u00b7 after-close",
   "lines": [
     {
       "tag": "Tape",
@@ -12,7 +12,7 @@
     },
     {
       "tag": "Oil",
-      "text": "WTI 86.28 (+4.7% vs Mon final 82.40), provisional. ISM 55.4; JOLTS 7.7 million (BLS)."
+      "text": "WTI 86.33 (+4.8% vs Mon final 82.40). ISM 55.4; JOLTS 7.7 million (BLS)."
     }
   ],
   "doorHref": "/economics",
