@@ -1,6 +1,6 @@
 {
   "schema": "jobs-v1",
-  "updated": "2026-11-30T21:28:19.591Z",
+  "updated": "2026-12-01T21:19:51.196Z",
   "note": "Jobs feed for the Economics watch list and the jobs brief. Refresh with node scripts/update-jobs.mjs (after-close push). Each point carries status preliminary, revised, or final; a revision overwrites the value and keeps revisedFrom. Never hand-edit.",
   "series": [
     {
@@ -5431,11 +5431,6 @@
       "source": "https://fred.stlouisfed.org/series/ICSA",
       "sourceLabel": "Department of Labor via FRED ICSA, seasonally adjusted, week ending Saturday",
       "points": [
-        {
-          "date": "2024-11-30",
-          "claims": 222000,
-          "status": "revised"
-        },
         {
           "date": "2024-12-07",
           "claims": 238000,
