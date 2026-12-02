@@ -1,104 +1,94 @@
 {
-  "updated": "2026-12-01T08:40:00-05:00",
-  "asOfLabel": "Tue 1 Dec · morning",
+  "updated": "2026-12-02T08:40:00-05:00",
+  "asOfLabel": "Wed 2 Dec · morning",
   "lines": [
     {
       "tag": "OpenWeight",
-      "text": "NVIDIA announces Nemotron 4 Super for early 2027, plus new open models including Nemotron 3.5 Decision",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+      "text": "Amazon announces Ergo, a frontier open-weights model, now generally available on Amazon Bedrock",
+      "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "tag": "Infra",
+      "text": "AWS announces Trainium3SR in limited preview and says Trainium4 is due in the second half of 2027",
+      "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
     },
     {
       "tag": "News",
-      "text": "ANT closes Monday at $106.45, up 15.86%, $23.45 above the IPO; premarket is $103.87, down 2.43%, at 8:26 AM ET",
+      "text": "ANT closes Tuesday at $110.76, up 4.05%, $27.76 above the IPO; premarket is $107.60, down 2.85%, at 8:32 AM ET",
       "url": "https://finance.yahoo.com/quote/ANT/"
-    },
-    {
-      "tag": "News",
-      "text": "NVIDIA closes Monday at $152.55, up 1.37%; premarket is $157.48, up 3.23%, at 8:26 AM ET",
-      "url": "https://finance.yahoo.com/quote/NVDA/"
     }
   ],
   "doorHref": "/ai",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "feed": [
     {
-      "id": "2026-12-01-01",
+      "id": "2026-12-02-01",
       "date": "2026-12-01",
       "tag": "OpenWeight",
-      "headline": "NVIDIA announces Nemotron 4 Super for early 2027, plus new open models including Nemotron 3.5 Decision",
-      "why": "The official Dec 1 post says Nemotron 4 Super is the first model in a new open family, due early 2027. Performance figures in the release are company claims.",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
-      "source": "NVIDIA",
+      "headline": "Amazon announces Ergo, a frontier open-weights model, now generally available on Amazon Bedrock",
+      "why": "The official Dec 1 post says Ergo is generally available on Amazon Bedrock and released as open weights. Performance figures in the release are company claims.",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "source": "Amazon",
       "status": "confirmed"
     },
     {
-      "id": "2026-12-01-02",
+      "id": "2026-12-02-02",
       "date": "2026-12-01",
-      "tag": "OpenWeight",
-      "headline": "NVIDIA also lists Nemotron 3.5 Decision and other open models for industry, robotics, and biology",
-      "why": "The official post also lists Nemotron 3.5 Decision, Kumo, GR00T 2, Alpamayo 2 Edge, and CodonFM 5B. It does not say Nemotron 4 Super is available today.",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
-      "source": "NVIDIA",
+      "tag": "Infra",
+      "headline": "AWS announces Trainium3SR in limited preview and says Trainium4 is due in the second half of 2027",
+      "why": "The official Dec 1 post says Trainium3SR pairs Trainium3 with an SRAM-based chip and is in limited preview. Performance figures in the post are company claims.",
+      "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+      "source": "Amazon",
       "status": "confirmed"
     },
     {
-      "id": "2026-12-01-03",
-      "date": "2026-11-30",
+      "id": "2026-12-02-03",
+      "date": "2026-12-01",
+      "tag": "Infra",
+      "headline": "AWS says Trainium4 is on track for higher performance targets, with availability in the second half of 2027",
+      "why": "The official Dec 1 post says Trainium4 is due in the second half of 2027 and is on track for higher targets than earlier goals. Figures are company claims.",
+      "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+      "source": "Amazon",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-02-04",
+      "date": "2026-12-01",
       "tag": "News",
-      "headline": "ANT closes Monday at $106.45, up 15.86%, $23.45 above the IPO; premarket is $103.87, down 2.43%, at 8:26 AM ET",
-      "why": "The Monday close was up $14.57 from Friday's $91.88. Premarket, as of 8:26 AM ET, is down $2.58 or 2.43%, and remains $20.87 above the IPO price.",
+      "headline": "ANT closes Tuesday at $110.76, up 4.05%, $27.76 above the IPO; premarket is $107.60, down 2.85%, at 8:32 AM ET",
+      "why": "The Tuesday close was up $4.31 from Monday's $106.45. Premarket, as of 8:32 AM ET, is down $3.16 or 2.85%, and remains $24.60 above the IPO price.",
       "url": "https://finance.yahoo.com/quote/ANT/",
       "source": "Yahoo Finance",
       "status": "confirmed"
     },
     {
-      "id": "2026-12-01-04",
-      "date": "2026-11-30",
+      "id": "2026-12-02-05",
+      "date": "2026-12-01",
       "tag": "News",
-      "headline": "NVIDIA closes Monday at $152.55, up 1.37%; premarket is $157.48, up 3.23%, at 8:26 AM ET",
-      "why": "The Monday close was up $2.06 from Friday's $150.49. Premarket, as of 8:26 AM ET, is $157.48, up $4.93 or 3.23%. NVIDIA presents at UBS at 9:35 AM ET.",
+      "headline": "NVIDIA closes Tuesday at $156.67, up 2.70%; premarket is $154.99, down 0.91%, at 8:32 AM ET",
+      "why": "The Tuesday close was up $4.12 from Monday's $152.55. Premarket, as of 8:32 AM ET, is $154.99, down 0.91% as labeled by Yahoo. No new NVIDIA 8-K was on EDGAR.",
       "url": "https://finance.yahoo.com/quote/NVDA/",
       "source": "Yahoo Finance",
       "status": "confirmed"
     },
     {
-      "id": "2026-12-01-05",
-      "date": "2026-11-30",
+      "id": "2026-12-02-06",
+      "date": "2026-12-01",
       "tag": "News",
-      "headline": "AWS Developer Keynote ships a new Amplify and shared Kiro Crew for Teams; no chip launch",
-      "why": "The official Nov 30 blog announces a new AWS Amplify and shared Kiro Crew for Teams. No Trainium or other data-center chip launch was in that post.",
-      "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
-      "source": "AWS",
-      "status": "confirmed"
+      "headline": "NVIDIA's CFO, at UBS, says demand still exceeds supply and growth plans remain intact, Reuters reports",
+      "why": "A Dec 1 Reuters report quotes CFO Colette Kress saying demand still exceeds supply and growth plans remain intact. This is reported, not an official recap.",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-5059098",
+      "source": "Reuters",
+      "status": "reported"
     },
     {
-      "id": "2026-12-01-06",
-      "date": "2026-11-30",
-      "tag": "Policy",
-      "headline": "OpenAI says people must remain in control of the future and calls for shared superintelligence limits",
-      "why": "The Nov 30 post, by Sam Altman, Greg Brockman, and OpenAI, calls for evolving limits and safeguards at capability thresholds. It is not a model launch.",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "id": "2026-12-02-07",
+      "date": "2026-12-01",
+      "tag": "Deal",
+      "headline": "OpenAI and AWS expand their partnership, adding Cyber models on Bedrock and a joint engineering program",
+      "why": "The official Dec 1 OpenAI post also offers credits for eligible AWS customers and says GPT-6.2 Cyber is coming soon to Bedrock. This is not a new model launch.",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/",
       "source": "OpenAI",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-01-07",
-      "date": "2026-12-01",
-      "tag": "Infra",
-      "headline": "NVIDIA announces Vera RTX PRO Server for agent workloads, with systems from Cisco, Dell, HPE, and Lenovo",
-      "why": "The official Dec 1 release says Cisco, Dell, HPE, and Lenovo will offer the systems. Performance figures in the release are company claims.",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer",
-      "source": "NVIDIA",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-01-08",
-      "date": "2026-12-01",
-      "tag": "Safety",
-      "headline": "NVIDIA introduces Model Risk Bench, with contributions from Microsoft and other partners, to assess model risk",
-      "why": "The official Dec 1 open-models release says the bench is meant to help organizations assess model risk, including cybersecurity and data protection.",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
-      "source": "NVIDIA",
       "status": "confirmed"
     }
   ]
