@@ -1,7 +1,67 @@
 {
   "schema": "ai-feed-history-v1",
-  "updated": "2026-12-02T13:51:53.347Z",
+  "updated": "2026-12-03T13:57:12.730Z",
   "items": [
+    {
+      "id": "2026-12-03-01",
+      "date": "2026-12-02",
+      "tag": "Infra",
+      "headline": "AWS Data and AI Keynote makes Aurora agent-ready and launches AWS Context; no new chip announcement",
+      "why": "The official Dec 2 blog announces agent-ready Aurora, Athena with DuckDB in preview, and AWS Context generally available. No Trainium launch was in that post.",
+      "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+      "source": "AWS",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-03-02",
+      "date": "2026-12-02",
+      "tag": "News",
+      "headline": "ANT closes Wednesday at $111.78, up 0.92%, $28.78 above the IPO; premarket is $115.52, up 3.34%, at 8:33 AM ET",
+      "why": "The Wednesday close was up $1.02 from Tuesday's $110.76. Premarket, as of 8:33 AM ET, is up $3.74 or 3.34%, and is $32.52 above the IPO price.",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "source": "Yahoo Finance",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-03-03",
+      "date": "2026-12-02",
+      "tag": "News",
+      "headline": "NVIDIA closes Wednesday at $151.72, down 3.00%; premarket is $147.68, down 2.66%, at 8:33 AM ET",
+      "why": "Yahoo labels the Wednesday close down $4.70 or 3.00%. Premarket, as of 8:33 AM ET, is $147.68, down $4.04 or 2.66%. No new NVIDIA 8-K was on EDGAR.",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "source": "Yahoo Finance",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-03-04",
+      "date": "2026-12-02",
+      "tag": "News",
+      "headline": "NVIDIA's Jensen Huang joins an agent safety panel at GTC in Washington",
+      "why": "The official Dec 2 NVIDIA blog covers his remarks on agent safety, open models, and the week's GTC announcements. GTC Washington runs through today.",
+      "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
+      "source": "NVIDIA",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-03-05",
+      "date": "2026-12-02",
+      "tag": "News",
+      "headline": "OpenAI brings ChatGPT dots to Plus users worldwide and expands availability in Europe",
+      "why": "The official Dec 2 post says dots are now available globally on Plus, Pro, and Business plans, and are enabled by default on ChatGPT Enterprise.",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "source": "OpenAI",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-03-06",
+      "date": "2026-12-02",
+      "tag": "Deal",
+      "headline": "AWS Partner Keynote adds Marketplace buying for agents and a new Forward Deployed Engineering competency",
+      "why": "The official Dec 2 partner post also covers simpler co-selling in Partner Central and a unified funding framework due in the first quarter of 2027.",
+      "url": "https://aws.amazon.com/blogs/apn/whats-new-for-aws-partners-at-reinvent-2026/",
+      "source": "AWS",
+      "status": "confirmed"
+    },
     {
       "id": "2026-12-01-01",
       "date": "2026-12-01",
