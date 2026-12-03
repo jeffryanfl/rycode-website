@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-02T16:15:00-05:00",
-  "asOfLabel": "Wed 2 Dec · after-close",
+  "updated": "2026-12-03T16:20:00-05:00",
+  "asOfLabel": "Thu 3 Dec · after-close",
   "lines": [
     {
       "tag": "Tape",
-      "text": "S&P 7401.26 (-0.04%), Dow 51257.32 (+0.63%), Nasdaq 24689.01 (-0.45%). NVDA 151.72 (-3.0%)."
+      "text": "S&P 7405.98 (+0.06%), Dow 51156.87 (-0.20%), Nasdaq 24773.02 (+0.34%). ANT 121.04 (+8.3%)."
     },
     {
       "tag": "Rates",
-      "text": "Official CMT 2y 4.86 (+2bp) / 10y 5.07 (+1bp) / 30y 5.42 (+1bp). DXY 104.83 (+0.1%)."
+      "text": "Official CMT 2y 4.86 (0bp) / 10y 5.08 (+1bp) / 30y 5.42 (0bp). DXY 105.06 (+0.2%)."
     },
     {
-      "tag": "Jobs",
-      "text": "ADP: private employers added 76,000 jobs in November; October revised to 67,000 (ADP)."
+      "tag": "Oil",
+      "text": "WTI 84.24 (-3.2% vs Wed final 86.99), provisional. ISM services 55.8; claims 181,000 (DOL)."
     }
   ],
   "doorHref": "/economics",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
 }

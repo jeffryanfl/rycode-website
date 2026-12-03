@@ -1,6 +1,6 @@
 {
   "schema": "debt-refi-v1",
-  "updated": "2026-11-30T21:27:58.955Z",
+  "updated": "2026-12-03T21:19:08.646Z",
   "note": "Feed for the Debt refinancing row on /risk/. Refresh with node scripts/update-debt-refi.mjs. Not part of the tape ship. Final values only: borrowing points carry estimate or actual.",
   "series": [
     {
@@ -742,6 +742,10 @@
         },
         {
           "date": "2026-11-25",
+          "rate": 7.21
+        },
+        {
+          "date": "2026-12-03",
           "rate": 7.21
         }
       ]
