@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T16:20:00-05:00",
+  "updated": "2026-12-03T17:45:00-05:00",
   "asOfLabel": "Thu 3 Dec · after-close",
   "lines": [
     {
@@ -12,7 +12,7 @@
     },
     {
       "tag": "Oil",
-      "text": "WTI 84.24 (-3.2% vs Wed final 86.99), provisional. ISM services 55.8; claims 181,000 (DOL)."
+      "text": "WTI 84.36 (-3.0% vs Wed final 86.99). ISM services 55.8; claims 181,000 (DOL)."
     }
   ],
   "doorHref": "/economics",
