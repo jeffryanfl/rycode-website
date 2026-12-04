@@ -53,6 +53,7 @@
   "/ai/models/open-weight/mimo/": "MiMo-V2.6-Pro is Xiaomi's flagship open-weight model, announced 22 September 2026 with downloadable weights.",
   "/ai/models/open-weight/glm-5-3/": "GLM-5.3 is Z.AI's flagship coding and agent model, with public weights on Hugging Face.",
   "/ai/models/open-weight/qwen/": "Qwen3.8 Max is Alibaba's lead hosted Qwen model, with an open checkpoint beside it on Hugging Face.",
+  "/ai/models/open-weight/qwen4-35b-a3b/": "Qwen4-35B-A3B is Alibaba's first open Qwen4 model, a multimodal MoE with about 35B total and about 3.8B active parameters, released 4 Dec 2026 under Apache 2.0.",
   "/ai/models/open-weight/step-5/": "Step 5 Preview is StepFun's agent model on the API and on Hugging Face (stepfun-ai/Step-5-Preview), checked 17 Oct 2026, under StepFun Model License 1.0.",
   "/ai/models/open-weight/beam/": "Beam 1.0 is Reflection's first model, a 501-billion-parameter mixture-of-experts model with 23 billion active, released 16 Oct 2026 as open weights under Apache 2.0.",
   "/ai/models/open-weight/kimi-k3/": "Kimi K3 is Moonshot's open-weight model for long-horizon coding and knowledge work, and is now archived; Moonshot now recommends Kimi K3.1 Pro.",
