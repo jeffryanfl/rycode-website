@@ -14,6 +14,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import riskWatchFile from '../data/risk-watch.json';
 import economicsWatchFile from '../data/economics-watch.json';
+import { latestSettledDate } from './watch-list-asof.mjs';
 
 type Format = 'percent' | 'percent1' | 'percent3' | 'dollars' | 'trillions' | 'billions' | 'millions' | 'index' | 'ratio' | 'jobs' | 'count' | 'points';
 /** A FeedRef with minus reads key minus that second key (for example the 10-year minus the 2-year yield). */
@@ -722,12 +723,18 @@ function publisherKeyForFeedRef(ref: FeedRef): string | null {
   return null;
 }
 
-/** Latest reading date across simple rows and chain steps (for the watch-list caption). */
+/** Latest settled reading date across simple rows and chain steps (for the watch-list caption). */
 export function watchListAsOf(list: WatchListName): string {
-  const dates = [
-    ...riskWatchRows(list).map((row) => row.date),
-    ...riskWatchChains(list).flatMap((chain) => chain.steps.map((step) => step.date)),
-  ];
+  const dates: string[] = [];
+  for (const row of watchRows(list) as (RowSpec & { kind?: string })[]) {
+    if (row.kind === 'chain') {
+      for (const step of (row as ChainSpec).steps) {
+        dates.push(latestSettledDate(pointsFor(step.reading)));
+      }
+    } else if (!row.kind) {
+      dates.push(latestSettledDate(pointsFor(row.reading)));
+    }
+  }
   return dates.reduce((max, date) => (date > max ? date : max), '');
 }
 
