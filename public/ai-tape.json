@@ -1,84 +1,120 @@
 {
-  "updated": "2026-12-03T08:40:00-05:00",
-  "asOfLabel": "Thu 3 Dec · morning",
-  "lines": [
+  "schema": "ai-tape-v1",
+  "asOf": "2026-12-04T08:40:00-05:00",
+  "cadence": "morning",
+  "hook": "ANT closed Thursday at $121.04, $38.04 above the IPO, and AWS's Technical keynote added official Trainium4 detail, still for the second half of 2027.",
+  "door": "/ai",
+  "essayWorthy": false,
+  "chronicleWorthy": false,
+  "ticker": [
     {
-      "tag": "Infra",
-      "text": "AWS Data and AI Keynote makes Aurora agent-ready and launches AWS Context; no new chip announcement",
-      "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/"
-    },
-    {
+      "date": "2026-12-03",
       "tag": "News",
-      "text": "ANT closes Wednesday at $111.78, up 0.92%, $28.78 above the IPO; premarket is $115.52, up 3.34%, at 8:33 AM ET",
+      "line": "ANT closes Thursday at $121.04, up 8.28%, $38.04 above the IPO; premarket $118.60, down 2.02%, at 8:29 AM ET",
       "url": "https://finance.yahoo.com/quote/ANT/"
     },
     {
+      "date": "2026-12-03",
+      "tag": "Infra",
+      "line": "AWS's Ron Diamant details Trainium4 for the second half of 2027, with higher targets than last year's goals",
+      "url": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted"
+    },
+    {
+      "date": "2026-12-03",
       "tag": "News",
-      "text": "NVIDIA closes Wednesday at $151.72, down 3.00%; premarket is $147.68, down 2.66%, at 8:33 AM ET",
+      "line": "NVIDIA closes Thursday at $150.57, down 0.76%; premarket is $144.13, down 4.28%, at 8:29 AM ET",
       "url": "https://finance.yahoo.com/quote/NVDA/"
     }
   ],
-  "doorHref": "/ai",
-  "date": "2026-12-03",
+  "calendar": [
+    "Fri 4 Dec 2026. AWS re:Invent ends.",
+    "Sun 6 Dec to Sat 12 Dec 2026. NeurIPS 2026 in Sydney, with Atlanta and Paris programs listed from 9 to 13 Dec, per NVIDIA's official events page.",
+    "Tue 8 Dec 2026. Kimi for Science first-round applications close, per the official Nov 26 post.",
+    "Tue 8 Dec 2026. Synopsys reports fourth-quarter and fiscal year 2026 results after the close, with a conference call at 5:00 PM ET.",
+    "Wed 9 Dec 2026. Broadcom reports fourth-quarter and fiscal year 2026 results after the close, with a conference call at 5:00 PM ET.",
+    "Mon 15 Dec 2026. Google DeepMind Humanity's First Exam Kaggle competition runs through this date.",
+    "Fri 1 Jan 2027. New York RAISE Act registration deadline for large frontier developers.",
+    "Thu 14 Jan 2027. OpenAI says ChatGPT Enterprise billing for dots begins, after a no-additional-charge trial through 13 Jan."
+  ],
+  "watch": [
+    "How ANT trades after Thursday's jump, with premarket lower but still well above the $83.00 IPO price.",
+    "Whether AWS publishes a further official recap of the Technical Innovations Keynote as re:Invent ends.",
+    "Whether further independent checks of Amazon Ergo, including an Epoch Capabilities Index score, change the picture."
+  ],
+  "sources": [
+    "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
+    "https://finance.yahoo.com/quote/ANT/",
+    "https://finance.yahoo.com/quote/NVDA/",
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+    "https://blogs.nvidia.com/gtc-washington-dc-2026-news/",
+    "https://openai.com/index/how-we-measure-alignment/",
+    "https://aws.amazon.com/events/reinvent/sessions/keynotes/",
+    "https://www.nvidia.com/en-us/events/neurips/",
+    "https://www.broadcom.com/company/news/financial-releases/64841",
+    "https://investor.synopsys.com/news/news-details/2026/Synopsys-Announces-Earnings-Release-Date-For-Fourth-Quarter-and-Fiscal-Year-2026/default.aspx",
+    "https://finance.yahoo.com/quote/ANT/history/",
+    "https://finance.yahoo.com/quote/NVDA/history/"
+  ],
+  "chatPosted": false,
   "feed": [
     {
-      "id": "2026-12-03-01",
-      "date": "2026-12-02",
-      "tag": "Infra",
-      "headline": "AWS Data and AI Keynote makes Aurora agent-ready and launches AWS Context; no new chip announcement",
-      "why": "The official Dec 2 blog announces agent-ready Aurora, Athena with DuckDB in preview, and AWS Context generally available. No Trainium launch was in that post.",
-      "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
-      "source": "AWS",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-03-02",
-      "date": "2026-12-02",
+      "id": "2026-12-04-01",
+      "date": "2026-12-03",
       "tag": "News",
-      "headline": "ANT closes Wednesday at $111.78, up 0.92%, $28.78 above the IPO; premarket is $115.52, up 3.34%, at 8:33 AM ET",
-      "why": "The Wednesday close was up $1.02 from Tuesday's $110.76. Premarket, as of 8:33 AM ET, is up $3.74 or 3.34%, and is $32.52 above the IPO price.",
+      "headline": "ANT closes Thursday at $121.04, up 8.28%, $38.04 above the IPO; premarket $118.60, down 2.02%, at 8:29 AM ET",
+      "why": "The Thursday close was up $9.26 from Wednesday's $111.78. Premarket, as of 8:29 AM ET, is down $2.44 or 2.02%, and remains $35.60 above the IPO price.",
       "url": "https://finance.yahoo.com/quote/ANT/",
       "source": "Yahoo Finance",
       "status": "confirmed"
     },
     {
-      "id": "2026-12-03-03",
-      "date": "2026-12-02",
+      "id": "2026-12-04-02",
+      "date": "2026-12-03",
+      "tag": "Infra",
+      "headline": "AWS's Ron Diamant details Trainium4 for the second half of 2027, with higher targets than last year's goals",
+      "why": "The official Dec 3 post expands his keynote remarks. Performance figures in the post are company claims. Availability remains the second half of 2027.",
+      "url": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
+      "source": "Amazon Science",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-04-03",
+      "date": "2026-12-03",
+      "tag": "Infra",
+      "headline": "Diamant says Trainium4 will support over 1,000 tightly connected chips and adds in-hardware CPTC",
+      "why": "The official Dec 3 post also says Trainium4 adds in-hardware CPTC quantization. The 98% effective-precision figure in the post is a company claim.",
+      "url": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
+      "source": "Amazon Science",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-04-04",
+      "date": "2026-12-03",
       "tag": "News",
-      "headline": "NVIDIA closes Wednesday at $151.72, down 3.00%; premarket is $147.68, down 2.66%, at 8:33 AM ET",
-      "why": "Yahoo labels the Wednesday close down $4.70 or 3.00%. Premarket, as of 8:33 AM ET, is $147.68, down $4.04 or 2.66%. No new NVIDIA 8-K was on EDGAR.",
+      "headline": "NVIDIA closes Thursday at $150.57, down 0.76%; premarket is $144.13, down 4.28%, at 8:29 AM ET",
+      "why": "The Thursday close was down $1.15 from Wednesday's $151.72. Premarket, as of 8:29 AM ET, is $144.13, down $6.44 or 4.28%. No new NVIDIA 8-K was on EDGAR.",
       "url": "https://finance.yahoo.com/quote/NVDA/",
       "source": "Yahoo Finance",
       "status": "confirmed"
     },
     {
-      "id": "2026-12-03-04",
-      "date": "2026-12-02",
-      "tag": "News",
-      "headline": "NVIDIA's Jensen Huang joins an agent safety panel at GTC in Washington",
-      "why": "The official Dec 2 NVIDIA blog covers his remarks on agent safety, open models, and the week's GTC announcements. GTC Washington runs through today.",
-      "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
+      "id": "2026-12-04-05",
+      "date": "2026-12-03",
+      "tag": "Infra",
+      "headline": "NVIDIA GTC in Washington closes with sessions on networking and data-center power",
+      "why": "Official Dec 3 NVIDIA posts recap Thursday sessions on networking and data-center power. GTC Washington was scheduled through Dec 3.",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
       "source": "NVIDIA",
       "status": "confirmed"
     },
     {
-      "id": "2026-12-03-05",
-      "date": "2026-12-02",
-      "tag": "News",
-      "headline": "OpenAI brings ChatGPT dots to Plus users worldwide and expands availability in Europe",
-      "why": "The official Dec 2 post says dots are now available globally on Plus, Pro, and Business plans, and are enabled by default on ChatGPT Enterprise.",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "id": "2026-12-04-06",
+      "date": "2026-12-03",
+      "tag": "Safety",
+      "headline": "OpenAI publishes a Dec 3 research post on how it measures alignment",
+      "why": "The official Dec 3 post is a research and process update, not a new model launch. No new model launch was confirmed on Anthropic's news page in this window.",
+      "url": "https://openai.com/index/how-we-measure-alignment/",
       "source": "OpenAI",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-03-06",
-      "date": "2026-12-02",
-      "tag": "Deal",
-      "headline": "AWS Partner Keynote adds Marketplace buying for agents and a new Forward Deployed Engineering competency",
-      "why": "The official Dec 2 partner post also covers simpler co-selling in Partner Central and a unified funding framework due in the first quarter of 2027.",
-      "url": "https://aws.amazon.com/blogs/apn/whats-new-for-aws-partners-at-reinvent-2026/",
-      "source": "AWS",
       "status": "confirmed"
     }
   ]
