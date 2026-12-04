@@ -21,8 +21,8 @@ import '../../../../styles/ai.css';
         <thead><tr><th scope="col"></th><th scope="col">Value</th></tr></thead>
         <tbody>
           <tr><td>Type</td><td>Causal MoE with vision encoder</td></tr>
-          <tr><td>Total / active parameters</td><td>~35B / ~3.8B</td></tr>
-          <tr><td>Per-layer n-gram embedding (PLE)</td><td>~20.5B</td></tr>
+          <tr><td>Main / active parameters</td><td>~35B / ~3.8B</td></tr>
+          <tr><td>Per-layer n-gram embedding (PLE)</td><td>~20.5B (~56B total with main)</td></tr>
           <tr><td>Experts</td><td>256 routed; 8 routed + 1 shared activated</td></tr>
           <tr><td>Context</td><td>1,048,576 tokens (native)</td></tr>
           <tr><td>Input modalities</td><td>Text, image, video</td></tr>
@@ -33,7 +33,7 @@ import '../../../../styles/ai.css';
         </tbody>
       </table>
     </div>
-    <p>Total parameters, ~3.8B active, and ~20.5B PLE come from the <a href="https://huggingface.co/blog/qwen4">Hugging Face Qwen4 launch post</a>. The <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">model card</a> overview rounds activated parameters to <strong>3B</strong>.</p>
+    <p>Main parameters, ~3.8B active, ~20.5B PLE, and ~56B total with main come from the <a href="https://huggingface.co/blog/qwen4">Hugging Face Qwen4 launch post</a>. The <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">model card</a> overview rounds activated parameters to <strong>3B</strong>.</p>
     <h2 class="ai-model-section">Training</h2>
     <p>Qwen4 shares architecture and training techniques with Qwen4-Max, the ultra-sparse flagship, and builds on the Qwen3.8-Flash-Next preview. The HF card lists pre-training and post-training. Full data mix and FLOPs belong in lab materials when cited, not restated here.</p>
     <h2 class="ai-model-section">Inference</h2>
