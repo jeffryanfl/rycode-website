@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-03T17:45:00-05:00",
-  "asOfLabel": "Thu 3 Dec · after-close",
+  "updated": "2026-12-04T16:15:00-05:00",
+  "asOfLabel": "Fri 4 Dec · after-close",
   "lines": [
     {
       "tag": "Tape",
-      "text": "S&P 7405.98 (+0.06%), Dow 51156.87 (-0.20%), Nasdaq 24773.02 (+0.34%). ANT 121.04 (+8.3%)."
+      "text": "S&P 7297.07 (-1.47%), Dow 50760.79 (-0.77%), Nasdaq 24186.78 (-2.37%). NVDA 138.81 (-7.8%)."
     },
     {
       "tag": "Rates",
-      "text": "Official CMT 2y 4.86 (0bp) / 10y 5.08 (+1bp) / 30y 5.42 (0bp). DXY 105.06 (+0.2%)."
+      "text": "Official CMT 2y 4.79 (-7bp) / 10y 5.01 (-7bp) / 30y 5.37 (-5bp). DXY 104.92 (-0.1%)."
     },
     {
-      "tag": "Oil",
-      "text": "WTI 84.36 (-3.0% vs Wed final 86.99). ISM services 55.8; claims 181,000 (DOL)."
+      "tag": "Jobs",
+      "text": "Payrolls -6,000 in November; jobless rate little changed at 4.0%; pay +0.2% to $38.10 (BLS)."
     }
   ],
   "doorHref": "/economics",
-  "date": "2026-12-03"
+  "date": "2026-12-04"
 }
