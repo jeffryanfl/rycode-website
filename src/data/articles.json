@@ -1432,6 +1432,26 @@
     "slug": "ai-models-open-weight-beam"
   },
   {
+    "href": "/ai/models/open-weight/qwen4-35b-a3b/",
+    "title": "Qwen4-35B-A3B",
+    "description": "Alibaba. First Qwen4 open weight. ~35B / ~3.8B active, multimodal MoE, 1M context, Apache 2.0, released 4 Dec 2026.",
+    "date": "2026-12-04",
+    "section": "ai",
+    "series": "ai-open-weight",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/open-weight/",
+        "label": "Open weight"
+      }
+    ],
+    "file": "src/pages/ai/models/open-weight/qwen4-35b-a3b.astro",
+    "slug": "ai-models-open-weight-qwen4-35b-a3b"
+  },
+  {
     "href": "/ai/models/open-weight/glm-5-3/",
     "title": "GLM-5.3",
     "description": "Z.AI. Max effort on the AA Index.",

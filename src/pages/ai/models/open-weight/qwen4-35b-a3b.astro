@@ -1,0 +1,57 @@
+---
+import ModelFacts from '../../../../components/ModelFacts.astro';
+import Layout from '../../../../layouts/Layout.astro';
+import '../../../../styles/ai.css';
+---
+
+<Layout
+  title="Qwen4-35B-A3B (Alibaba) - A.I. - Rycode"
+  description="Qwen4-35B-A3B is the first open Qwen4 model from Alibaba, released 4 Dec 2026 under Apache 2.0. Multimodal mixture-of-experts with about 35B total and about 3.8B active parameters, native 1M-token context."
+  variant="ai"
+>
+  <article class="ai-model">
+    <p class="ai-model-kicker">Open weight</p>
+    <h1 class="ai-model-title">Qwen4-35B-A3B (Alibaba)</h1>
+    <p class="ai-model-dek">Qwen4-35B-A3B is the first open model in Alibaba's Qwen4 series, released on <strong>4 Dec 2026</strong> under <strong>Apache 2.0</strong>. The Qwen Team describes it as a native multimodal mixture-of-experts model with about <strong>35B</strong> main parameters and about <strong>3.8B</strong> active per token, plus per-layer n-gram embeddings. It accepts text, image, and video input and answers in text. The native context window is <strong>1M tokens</strong>. Hosted access uses model id <code>qwen4-35b-a3b</code> on Qwen Cloud and Alibaba Cloud Model Studio.</p>
+    <hr class="ai-model-rule" />
+    <ModelFacts />
+    <h2 class="ai-model-section">Methods</h2>
+    <div class="ai-model-table-wrap">
+      <table class="ai-model-table ai-model-table--prose">
+        <thead><tr><th scope="col"></th><th scope="col">Value (HF blog and model card)</th></tr></thead>
+        <tbody>
+          <tr><td>Type</td><td>Causal MoE with vision encoder</td></tr>
+          <tr><td>Total / active parameters</td><td>~35B / ~3.8B</td></tr>
+          <tr><td>Per-layer n-gram embedding (PLE)</td><td>~20.5B</td></tr>
+          <tr><td>Experts</td><td>256 routed; 8 routed + 1 shared activated</td></tr>
+          <tr><td>Context</td><td>1,048,576 tokens (native)</td></tr>
+          <tr><td>Input modalities</td><td>Text, image, video</td></tr>
+          <tr><td>Output</td><td>Text</td></tr>
+          <tr><td>License</td><td>Apache 2.0</td></tr>
+          <tr><td>Released</td><td>4 Dec 2026</td></tr>
+          <tr><td>Weights</td><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen/Qwen4-35B-A3B</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The Hugging Face model card's overview table rounds activated parameters to <strong>3B</strong> and n-gram embedding to <strong>20B</strong>. The Hugging Face Qwen4 launch post and Qwen4 GitHub news line use about <strong>3.8B</strong> active and about <strong>20.5B</strong> PLE. This page follows the launch post for the active count unless you need the card's rounded table.</p>
+    <h2 class="ai-model-section">Training</h2>
+    <p>Qwen4 shares architecture and training techniques with Qwen4-Max, the ultra-sparse flagship, and builds on the Qwen3.8-Flash-Next preview. The HF card lists pre-training and post-training. Full data mix and FLOPs belong in lab materials when cited, not restated here.</p>
+    <h2 class="ai-model-section">Inference</h2>
+    <p>Thinking is on by default. <code>reasoning_effort</code> levels are <code>xhigh</code> (default), <code>high</code>, <code>low</code>, and <code>off</code>. <code>enable_thinking=False</code> matches <code>reasoning_effort="off"</code>. Serving recipes are published for SGLang, vLLM, and TokenSpeed on the HF card. Quantized checkpoints include BF16, FP8, OMLX, and GGUF variants per the HF blog.</p>
+    <h2 class="ai-model-section">Benchmarking</h2>
+    <p>Qwen publishes benchmark tables on the Hugging Face model card. Prefer those harnesses for lab claims. Artificial Analysis has no Intelligence Index row for this model yet, so this site does not list an AA score.</p>
+    <h2 class="ai-model-section">Access</h2>
+    <ul class="ai-model-sources">
+      <li>Open weights: <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Hugging Face</a> and ModelScope (<code>Qwen/Qwen4-35B-A3B</code>)</li>
+      <li>Hosted API: <code>qwen4-35b-a3b</code> on <a href="https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b">Alibaba Cloud Model Studio</a> and Qwen Cloud</li>
+      <li>Lab hub: <a href="/ai/models/qwen/">Qwen (Alibaba)</a></li>
+    </ul>
+    <h2 class="ai-model-section">Sources</h2>
+    <ol class="ai-model-sources">
+      <li><a href="https://huggingface.co/blog/qwen4">Hugging Face: Welcome Qwen 4</a> (4 Dec 2026)</li>
+      <li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Hugging Face: Qwen/Qwen4-35B-A3B</a></li>
+      <li><a href="https://github.com/QwenLM/Qwen4">QwenLM/Qwen4</a> (news: 4 Dec 2026 release)</li>
+      <li><a href="https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b">Alibaba Cloud Model Studio: qwen4-35b-a3b</a></li>
+    </ol>
+  </article>
+</Layout>
