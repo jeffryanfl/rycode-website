@@ -1030,7 +1030,7 @@
   {
     "href": "/ai/models/google/gemini-4-argon/",
     "title": "Gemini 4 Argon",
-    "description": "Announced 30 Sep 2026. Trusted cyber defenders first, not the public.",
+    "description": "Archived. Deprecated by Google on 1 Dec 2026; succeeded by Gemini 4 Carbon.",
     "date": "2026-10-01",
     "section": "ai",
     "series": "ai-google",
