@@ -1,6 +1,6 @@
 {
   "schema": "ai-feed-history-v1",
-  "updated": "2026-12-04T13:49:53.149Z",
+  "updated": "2026-12-07T13:50:37.726Z",
   "items": [
     {
       "id": "2026-12-04-01",
@@ -229,56 +229,6 @@
       "headline": "OpenAI and AWS expand their partnership, adding Cyber models on Bedrock and a joint engineering program",
       "why": "The official Dec 1 OpenAI post also offers credits for eligible AWS customers and says GPT-6.2 Cyber is coming soon to Bedrock. This is not a new model launch.",
       "url": "https://openai.com/index/openai-aws-reinvent-2026/",
-      "source": "OpenAI",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-11-30-03",
-      "date": "2026-11-30",
-      "tag": "Release",
-      "headline": "Tencent launches Hy3D 3.6 for professional 3D assets, available via API and Tencent products",
-      "why": "The official Nov 30 post says the model is on Tencent Cloud TokenHub and in Design Miora, LAP, and WorkRally. Performance claims in the post are company claims.",
-      "url": "https://www.tencent.com/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation/",
-      "source": "Tencent",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-01-03",
-      "date": "2026-11-30",
-      "tag": "News",
-      "headline": "ANT closes Monday at $106.45, up 15.86%, $23.45 above the IPO; premarket is $103.87, down 2.43%, at 8:26 AM ET",
-      "why": "The Monday close was up $14.57 from Friday's $91.88. Premarket, as of 8:26 AM ET, is down $2.58 or 2.43%, and remains $20.87 above the IPO price.",
-      "url": "https://finance.yahoo.com/quote/ANT/",
-      "source": "Yahoo Finance",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-01-04",
-      "date": "2026-11-30",
-      "tag": "News",
-      "headline": "NVIDIA closes Monday at $152.55, up 1.37%; premarket is $157.48, up 3.23%, at 8:26 AM ET",
-      "why": "The Monday close was up $2.06 from Friday's $150.49. Premarket, as of 8:26 AM ET, is $157.48, up $4.93 or 3.23%. NVIDIA presents at UBS at 9:35 AM ET.",
-      "url": "https://finance.yahoo.com/quote/NVDA/",
-      "source": "Yahoo Finance",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-01-05",
-      "date": "2026-11-30",
-      "tag": "News",
-      "headline": "AWS Developer Keynote ships a new Amplify and shared Kiro Crew for Teams; no chip launch",
-      "why": "The official Nov 30 blog announces a new AWS Amplify and shared Kiro Crew for Teams. No Trainium or other data-center chip launch was in that post.",
-      "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
-      "source": "AWS",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-01-06",
-      "date": "2026-11-30",
-      "tag": "Policy",
-      "headline": "OpenAI says people must remain in control of the future and calls for shared superintelligence limits",
-      "why": "The Nov 30 post, by Sam Altman, Greg Brockman, and OpenAI, calls for evolving limits and safeguards at capability thresholds. It is not a model launch.",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
       "source": "OpenAI",
       "status": "confirmed"
     }

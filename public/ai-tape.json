@@ -1,120 +1,122 @@
 {
   "schema": "ai-tape-v1",
-  "asOf": "2026-12-04T08:40:00-05:00",
+  "asOf": "2026-12-07T08:40:00-05:00",
   "cadence": "morning",
-  "hook": "ANT closed Thursday at $121.04, $38.04 above the IPO, and AWS's Technical keynote added official Trainium4 detail, still for the second half of 2027.",
+  "hook": "NVIDIA filed a late 10-Q notice Friday evening, saying earlier internal-control conclusions should no longer be relied upon, and the shares were lower in premarket.",
   "door": "/ai",
   "essayWorthy": false,
   "chronicleWorthy": false,
   "ticker": [
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "tag": "News",
-      "line": "ANT closes Thursday at $121.04, up 8.28%, $38.04 above the IPO; premarket $118.60, down 2.02%, at 8:29 AM ET",
-      "url": "https://finance.yahoo.com/quote/ANT/"
+      "line": "NVIDIA files a late 10-Q notice and says earlier internal-control conclusions should no longer be relied upon",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
     },
     {
-      "date": "2026-12-03",
-      "tag": "Infra",
-      "line": "AWS's Ron Diamant details Trainium4 for the second half of 2027, with higher targets than last year's goals",
-      "url": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted"
-    },
-    {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "tag": "News",
-      "line": "NVIDIA closes Thursday at $150.57, down 0.76%; premarket is $144.13, down 4.28%, at 8:29 AM ET",
+      "line": "NVIDIA closes Friday at $138.81, down 7.81%; premarket is $131.28, down 5.42%, at 8:33 AM ET",
       "url": "https://finance.yahoo.com/quote/NVDA/"
+    },
+    {
+      "date": "2026-12-04",
+      "tag": "News",
+      "line": "ANT closes Friday at $126.00, up 4.10%, $43.00 above the IPO; premarket is $119.70, down 5.00%, at 8:33 AM ET",
+      "url": "https://finance.yahoo.com/quote/ANT/"
     }
   ],
   "calendar": [
-    "Fri 4 Dec 2026. AWS re:Invent ends.",
-    "Sun 6 Dec to Sat 12 Dec 2026. NeurIPS 2026 in Sydney, with Atlanta and Paris programs listed from 9 to 13 Dec, per NVIDIA's official events page.",
-    "Tue 8 Dec 2026. Kimi for Science first-round applications close, per the official Nov 26 post.",
+    "Mon 7 Dec 2026. NeurIPS 2026 is underway in Sydney after opening on 6 Dec. Atlanta and Paris programs are listed from 9 to 13 Dec.",
+    "Tue 8 Dec 2026. Kimi for Science first-cohort applications close, per the official program page.",
     "Tue 8 Dec 2026. Synopsys reports fourth-quarter and fiscal year 2026 results after the close, with a conference call at 5:00 PM ET.",
     "Wed 9 Dec 2026. Broadcom reports fourth-quarter and fiscal year 2026 results after the close, with a conference call at 5:00 PM ET.",
+    "NVIDIA says it intends to file its delayed Form 10-Q for the quarter ended October 25, 2026, within the Rule 12b-25 extension period.",
     "Mon 15 Dec 2026. Google DeepMind Humanity's First Exam Kaggle competition runs through this date.",
     "Fri 1 Jan 2027. New York RAISE Act registration deadline for large frontier developers.",
     "Thu 14 Jan 2027. OpenAI says ChatGPT Enterprise billing for dots begins, after a no-additional-charge trial through 13 Jan."
   ],
   "watch": [
-    "How ANT trades after Thursday's jump, with premarket lower but still well above the $83.00 IPO price.",
-    "Whether AWS publishes a further official recap of the Technical Innovations Keynote as re:Invent ends.",
-    "Whether further independent checks of Amazon Ergo, including an Epoch Capabilities Index score, change the picture."
+    "NVIDIA's delayed 10-Q and any further official update on the board investigation and export-control review.",
+    "How NVIDIA and ANT trade after Friday's close and this morning's premarket.",
+    "Official news from NeurIPS this week, and the Synopsys and Broadcom results after the close on 8 Dec and 9 Dec."
   ],
   "sources": [
-    "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
-    "https://finance.yahoo.com/quote/ANT/",
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
     "https://finance.yahoo.com/quote/NVDA/",
-    "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-    "https://blogs.nvidia.com/gtc-washington-dc-2026-news/",
-    "https://openai.com/index/how-we-measure-alignment/",
-    "https://aws.amazon.com/events/reinvent/sessions/keynotes/",
+    "https://finance.yahoo.com/quote/ANT/",
+    "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "https://www.anthropic.com/news/joint-statement-cryptography",
+    "https://neurips.cc/Conferences/2026",
     "https://www.nvidia.com/en-us/events/neurips/",
+    "https://www.kimi.ai/news/kimi-for-science-program",
     "https://www.broadcom.com/company/news/financial-releases/64841",
     "https://investor.synopsys.com/news/news-details/2026/Synopsys-Announces-Earnings-Release-Date-For-Fourth-Quarter-and-Fiscal-Year-2026/default.aspx",
+    "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "https://www.federalregister.gov/documents/2026/12/07/2026-24712/notice-of-clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed",
     "https://finance.yahoo.com/quote/ANT/history/",
     "https://finance.yahoo.com/quote/NVDA/history/"
   ],
   "chatPosted": false,
   "feed": [
     {
-      "id": "2026-12-04-01",
-      "date": "2026-12-03",
+      "id": "2026-12-07-01",
+      "date": "2026-12-04",
       "tag": "News",
-      "headline": "ANT closes Thursday at $121.04, up 8.28%, $38.04 above the IPO; premarket $118.60, down 2.02%, at 8:29 AM ET",
-      "why": "The Thursday close was up $9.26 from Wednesday's $111.78. Premarket, as of 8:29 AM ET, is down $2.44 or 2.02%, and remains $35.60 above the IPO price.",
-      "url": "https://finance.yahoo.com/quote/ANT/",
-      "source": "Yahoo Finance",
+      "headline": "NVIDIA files a late 10-Q notice and says earlier internal-control conclusions should no longer be relied upon",
+      "why": "The official Friday evening Form 12b-25 covers the quarter ended October 25, 2026. NVIDIA says it intends to file the 10-Q within the extension period.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "source": "SEC EDGAR",
       "status": "confirmed"
     },
     {
-      "id": "2026-12-04-02",
-      "date": "2026-12-03",
-      "tag": "Infra",
-      "headline": "AWS's Ron Diamant details Trainium4 for the second half of 2027, with higher targets than last year's goals",
-      "why": "The official Dec 3 post expands his keynote remarks. Performance figures in the post are company claims. Availability remains the second half of 2027.",
-      "url": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
-      "source": "Amazon Science",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-04-03",
-      "date": "2026-12-03",
-      "tag": "Infra",
-      "headline": "Diamant says Trainium4 will support over 1,000 tightly connected chips and adds in-hardware CPTC",
-      "why": "The official Dec 3 post also says Trainium4 adds in-hardware CPTC quantization. The 98% effective-precision figure in the post is a company claim.",
-      "url": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
-      "source": "Amazon Science",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-04-04",
-      "date": "2026-12-03",
+      "id": "2026-12-07-02",
+      "date": "2026-12-04",
       "tag": "News",
-      "headline": "NVIDIA closes Thursday at $150.57, down 0.76%; premarket is $144.13, down 4.28%, at 8:29 AM ET",
-      "why": "The Thursday close was down $1.15 from Wednesday's $151.72. Premarket, as of 8:29 AM ET, is $144.13, down $6.44 or 4.28%. No new NVIDIA 8-K was on EDGAR.",
+      "headline": "NVIDIA closes Friday at $138.81, down 7.81%; premarket is $131.28, down 5.42%, at 8:33 AM ET",
+      "why": "The Friday close was down $11.76 from Thursday's $150.57. Premarket, as of 8:33 AM ET, is $131.28, down $7.53 or 5.42%. Those Yahoo figures add up.",
       "url": "https://finance.yahoo.com/quote/NVDA/",
       "source": "Yahoo Finance",
       "status": "confirmed"
     },
     {
-      "id": "2026-12-04-05",
-      "date": "2026-12-03",
-      "tag": "Infra",
-      "headline": "NVIDIA GTC in Washington closes with sessions on networking and data-center power",
-      "why": "Official Dec 3 NVIDIA posts recap Thursday sessions on networking and data-center power. GTC Washington was scheduled through Dec 3.",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-      "source": "NVIDIA",
+      "id": "2026-12-07-03",
+      "date": "2026-12-04",
+      "tag": "News",
+      "headline": "ANT closes Friday at $126.00, up 4.10%, $43.00 above the IPO; premarket is $119.70, down 5.00%, at 8:33 AM ET",
+      "why": "The Friday close was up $4.96 from Thursday's $121.04. Premarket, as of 8:33 AM ET, is down $6.30 or 5.00%, and remains $36.70 above the IPO price.",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "source": "Yahoo Finance",
       "status": "confirmed"
     },
     {
-      "id": "2026-12-04-06",
-      "date": "2026-12-03",
-      "tag": "Safety",
-      "headline": "OpenAI publishes a Dec 3 research post on how it measures alignment",
-      "why": "The official Dec 3 post is a research and process update, not a new model launch. No new model launch was confirmed on Anthropic's news page in this window.",
-      "url": "https://openai.com/index/how-we-measure-alignment/",
+      "id": "2026-12-07-04",
+      "date": "2026-12-05",
+      "tag": "Policy",
+      "headline": "OpenAI and Anthropic say unreleased models found weaknesses in some internet cryptography",
+      "why": "The official Dec 5 joint statement says the weaknesses have always existed in the underlying mathematics and are not an immediate public threat.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
       "source": "OpenAI",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-07-05",
+      "date": "2026-12-04",
+      "tag": "Policy",
+      "headline": "NVIDIA says it is re-evaluating certain controlled-product shipments in Taiwan for export-rule compliance",
+      "why": "The Friday Form 12b-25 also says an investigation overseen by independent directors is reviewing whether there have been violations of export control rules.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "source": "SEC EDGAR",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-07-06",
+      "date": "2026-12-06",
+      "tag": "News",
+      "headline": "NeurIPS 2026 opens in Sydney, with programs in Atlanta and Paris later this week",
+      "why": "The official conference site lists the Sydney meeting as Dec 6 to 12. NVIDIA's events page lists Atlanta and Paris programs from Dec 9 to 13.",
+      "url": "https://neurips.cc/Conferences/2026",
+      "source": "NeurIPS",
       "status": "confirmed"
     }
   ]
