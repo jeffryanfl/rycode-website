@@ -1,6 +1,6 @@
 {
   "schema": "ai-contagion-v1",
-  "updated": "2026-12-04T21:14:06.997Z",
+  "updated": "2026-12-07T21:21:43.436Z",
   "note": "Feed for the AI build-out contagion row on /risk/. Refresh with node scripts/update-ai-contagion.mjs. Not part of the tape ship. Daily prices are final closes only.",
   "series": [
     {
@@ -641,14 +641,6 @@
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/SMH?range=2y&interval=1d",
       "sourceLabel": "Yahoo Finance daily close",
       "points": [
-        {
-          "date": "2024-12-05",
-          "close": 248.3
-        },
-        {
-          "date": "2024-12-06",
-          "close": 248.61
-        },
         {
           "date": "2024-12-09",
           "close": 246.07
@@ -2644,6 +2636,10 @@
         {
           "date": "2026-12-04",
           "close": 440.79
+        },
+        {
+          "date": "2026-12-07",
+          "close": 423.32
         }
       ]
     },
@@ -2655,14 +2651,6 @@
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=2y&interval=1d",
       "sourceLabel": "Yahoo Finance daily close",
       "points": [
-        {
-          "date": "2024-12-05",
-          "close": 6075.11
-        },
-        {
-          "date": "2024-12-06",
-          "close": 6090.27
-        },
         {
           "date": "2024-12-09",
           "close": 6052.85
@@ -4658,6 +4646,10 @@
         {
           "date": "2026-12-04",
           "close": 7297.07
+        },
+        {
+          "date": "2026-12-07",
+          "close": 7222.54
         }
       ]
     },
@@ -7592,6 +7584,83 @@
                 "BRK.B"
               ],
               "weight": 1.6723
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "share": 37.32,
+          "companies": [
+            {
+              "name": "APPLE INC",
+              "tickers": [
+                "AAPL"
+              ],
+              "weight": 8.0053
+            },
+            {
+              "name": "NVIDIA CORP",
+              "tickers": [
+                "NVDA"
+              ],
+              "weight": 5.3275
+            },
+            {
+              "name": "MICROSOFT CORP",
+              "tickers": [
+                "MSFT"
+              ],
+              "weight": 5.2995
+            },
+            {
+              "name": "ALPHABET INC",
+              "tickers": [
+                "GOOGL",
+                "GOOG"
+              ],
+              "weight": 4.7766
+            },
+            {
+              "name": "AMAZON.COM INC",
+              "tickers": [
+                "AMZN"
+              ],
+              "weight": 3.9623
+            },
+            {
+              "name": "BROADCOM INC",
+              "tickers": [
+                "AVGO"
+              ],
+              "weight": 2.3933
+            },
+            {
+              "name": "META PLATFORMS INC",
+              "tickers": [
+                "META"
+              ],
+              "weight": 2.1885
+            },
+            {
+              "name": "TESLA INC",
+              "tickers": [
+                "TSLA"
+              ],
+              "weight": 1.8357
+            },
+            {
+              "name": "ELI LILLY + CO",
+              "tickers": [
+                "LLY"
+              ],
+              "weight": 1.8073
+            },
+            {
+              "name": "BERKSHIRE HATHAWAY INC",
+              "tickers": [
+                "BRK.B"
+              ],
+              "weight": 1.7191
             }
           ]
         }

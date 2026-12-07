@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-04T16:15:00-05:00",
-  "asOfLabel": "Fri 4 Dec · after-close",
+  "updated": "2026-12-07T16:25:00-05:00",
+  "asOfLabel": "Mon 7 Dec · after-close",
   "lines": [
     {
       "tag": "Tape",
-      "text": "S&P 7297.07 (-1.47%), Dow 50760.79 (-0.77%), Nasdaq 24186.78 (-2.37%). NVDA 138.81 (-7.8%)."
+      "text": "S&P 7222.54 (-1.02%), Dow 50420.61 (-0.67%), Nasdaq 23826.04 (-1.49%). NVDA 130.87 (-5.7%)."
     },
     {
       "tag": "Rates",
-      "text": "Official CMT 2y 4.79 (-7bp) / 10y 5.01 (-7bp) / 30y 5.37 (-5bp). DXY 104.92 (-0.1%)."
+      "text": "Official CMT 2y 4.79 (0bp) / 10y 5.01 (0bp) / 30y 5.37 (0bp). 10y still just above 5.00%."
     },
     {
-      "tag": "Jobs",
-      "text": "Payrolls -6,000 in November; jobless rate little changed at 4.0%; pay +0.2% to $38.10 (BLS)."
+      "tag": "Tape",
+      "text": "TSLA 368.12 (-10.4%), SPCX 128.20 (-2.9%) as merger talks end. ANT 115.68 (-8.2%)."
     }
   ],
   "doorHref": "/economics",
-  "date": "2026-12-04"
+  "date": "2026-12-07"
 }
