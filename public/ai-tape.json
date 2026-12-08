@@ -1,33 +1,33 @@
 {
   "schema": "ai-tape-v1",
-  "asOf": "2026-12-07T08:40:00-05:00",
+  "asOf": "2026-12-08T08:40:00-05:00",
   "cadence": "morning",
-  "hook": "NVIDIA filed a late 10-Q notice Friday evening, saying earlier internal-control conclusions should no longer be relied upon, and the shares were lower in premarket.",
+  "hook": "NVIDIA and ANT both closed lower on Monday, and Reuters reported that the NSA is weighing limits on AI-powered cryptography research.",
   "door": "/ai",
   "essayWorthy": false,
   "chronicleWorthy": false,
   "ticker": [
     {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "tag": "News",
-      "line": "NVIDIA files a late 10-Q notice and says earlier internal-control conclusions should no longer be relied upon",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
-    },
-    {
-      "date": "2026-12-04",
-      "tag": "News",
-      "line": "NVIDIA closes Friday at $138.81, down 7.81%; premarket is $131.28, down 5.42%, at 8:33 AM ET",
+      "line": "NVIDIA closes Monday at $130.87, down 5.72%; premarket is $132.41, up 1.17%, at 8:36 AM ET",
       "url": "https://finance.yahoo.com/quote/NVDA/"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "tag": "News",
-      "line": "ANT closes Friday at $126.00, up 4.10%, $43.00 above the IPO; premarket is $119.70, down 5.00%, at 8:33 AM ET",
+      "line": "ANT closes Monday at $115.68, down 8.19%, $32.68 above IPO; premarket $115.20, down 0.41%, at 8:35 AM ET",
       "url": "https://finance.yahoo.com/quote/ANT/"
+    },
+    {
+      "date": "2026-12-06",
+      "tag": "Policy",
+      "line": "Reuters reports the NSA is weighing limits on AI-powered cryptography research, after lab pauses",
+      "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
     }
   ],
   "calendar": [
-    "Mon 7 Dec 2026. NeurIPS 2026 is underway in Sydney after opening on 6 Dec. Atlanta and Paris programs are listed from 9 to 13 Dec.",
+    "NeurIPS 2026 is underway in Sydney, Dec 6 to 12. Atlanta and Paris programs are listed from 9 to 13 Dec.",
     "Tue 8 Dec 2026. Kimi for Science first-cohort applications close, per the official program page.",
     "Tue 8 Dec 2026. Synopsys reports fourth-quarter and fiscal year 2026 results after the close, with a conference call at 5:00 PM ET.",
     "Wed 9 Dec 2026. Broadcom reports fourth-quarter and fiscal year 2026 results after the close, with a conference call at 5:00 PM ET.",
@@ -37,60 +37,86 @@
     "Thu 14 Jan 2027. OpenAI says ChatGPT Enterprise billing for dots begins, after a no-additional-charge trial through 13 Jan."
   ],
   "watch": [
-    "NVIDIA's delayed 10-Q and any further official update on the board investigation and export-control review.",
-    "How NVIDIA and ANT trade after Friday's close and this morning's premarket.",
-    "Official news from NeurIPS this week, and the Synopsys and Broadcom results after the close on 8 Dec and 9 Dec."
+    "Whether NVIDIA files its delayed 10-Q by Wednesday, Dec 9, the end of the five-day extension.",
+    "Any official statement from the NSA or the labs on limits for AI-powered cryptography research.",
+    "Synopsys results after the close today and Broadcom results after the close on 9 Dec."
   ],
   "sources": [
-    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
     "https://finance.yahoo.com/quote/NVDA/",
     "https://finance.yahoo.com/quote/ANT/",
+    "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+    "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+    "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+    "https://openai.com/index/millennium-expands-openai-access",
+    "https://blog.neurips.cc/2026/12/07/announcing-the-2026-sejnowski-hinton-prize/",
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
     "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-    "https://www.anthropic.com/news/joint-statement-cryptography",
-    "https://neurips.cc/Conferences/2026",
-    "https://www.nvidia.com/en-us/events/neurips/",
-    "https://www.kimi.ai/news/kimi-for-science-program",
-    "https://www.broadcom.com/company/news/financial-releases/64841",
-    "https://investor.synopsys.com/news/news-details/2026/Synopsys-Announces-Earnings-Release-Date-For-Fourth-Quarter-and-Fiscal-Year-2026/default.aspx",
-    "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-    "https://www.federalregister.gov/documents/2026/12/07/2026-24712/notice-of-clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed",
-    "https://finance.yahoo.com/quote/ANT/history/",
-    "https://finance.yahoo.com/quote/NVDA/history/"
+    "https://www.sec.gov/Archives/edgar/data/1045810/000192109426001293/primary_doc.xml"
   ],
   "chatPosted": false,
   "feed": [
     {
-      "id": "2026-12-07-01",
-      "date": "2026-12-04",
+      "id": "2026-12-08-01",
+      "date": "2026-12-07",
       "tag": "News",
-      "headline": "NVIDIA files a late 10-Q notice and says earlier internal-control conclusions should no longer be relied upon",
-      "why": "The official Friday evening Form 12b-25 covers the quarter ended October 25, 2026. NVIDIA says it intends to file the 10-Q within the extension period.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-      "source": "SEC EDGAR",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-07-02",
-      "date": "2026-12-04",
-      "tag": "News",
-      "headline": "NVIDIA closes Friday at $138.81, down 7.81%; premarket is $131.28, down 5.42%, at 8:33 AM ET",
-      "why": "The Friday close was down $11.76 from Thursday's $150.57. Premarket, as of 8:33 AM ET, is $131.28, down $7.53 or 5.42%. Those Yahoo figures add up.",
+      "headline": "NVIDIA closes Monday at $130.87, down 5.72%; premarket is $132.41, up 1.17%, at 8:36 AM ET",
+      "why": "The Monday close was down $7.94 from Friday's $138.81. No new NVIDIA 8-K or 10-Q is on EDGAR; a director's Form 144 for 439 shares was filed Monday.",
       "url": "https://finance.yahoo.com/quote/NVDA/",
       "source": "Yahoo Finance",
       "status": "confirmed"
     },
     {
-      "id": "2026-12-07-03",
-      "date": "2026-12-04",
+      "id": "2026-12-08-02",
+      "date": "2026-12-07",
       "tag": "News",
-      "headline": "ANT closes Friday at $126.00, up 4.10%, $43.00 above the IPO; premarket is $119.70, down 5.00%, at 8:33 AM ET",
-      "why": "The Friday close was up $4.96 from Thursday's $121.04. Premarket, as of 8:33 AM ET, is down $6.30 or 5.00%, and remains $36.70 above the IPO price.",
+      "headline": "ANT closes Monday at $115.68, down 8.19%, $32.68 above IPO; premarket $115.20, down 0.41%, at 8:35 AM ET",
+      "why": "The Monday close was down $10.32 from Friday's $126.00. Premarket, as of 8:35 AM ET, is $115.20, down $0.48, and still $32.20 above the $83 IPO price.",
       "url": "https://finance.yahoo.com/quote/ANT/",
       "source": "Yahoo Finance",
       "status": "confirmed"
     },
     {
-      "id": "2026-12-07-04",
+      "id": "2026-12-08-03",
+      "date": "2026-12-06",
+      "tag": "Policy",
+      "headline": "Reuters reports the NSA is weighing limits on AI-powered cryptography research, after lab pauses",
+      "why": "CNBC carried the Reuters report on Sunday, Dec 6. It says Google, OpenAI and Anthropic paused AI-powered cryptography research at the NSA's request.",
+      "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+      "source": "CNBC (Reuters report)",
+      "status": "reported"
+    },
+    {
+      "id": "2026-12-08-04",
+      "date": "2026-12-07",
+      "tag": "Labs",
+      "headline": "NVIDIA posts its NeurIPS lineup, including a first live demo of its Nemotron-Labs-Sigma diffusion models",
+      "why": "The official Dec 7 NVIDIA blog also says NVIDIA researchers won a NeurIPS best-paper award for Nemotron-Cascade, an open reasoning model family.",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "source": "NVIDIA Blog",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-08-05",
+      "date": "2026-12-06",
+      "tag": "OpenWeight",
+      "headline": "Ant Group's Ling-3.2-flash, a 560B multimodal open-weight model, is on Hugging Face under the MIT license",
+      "why": "The Hugging Face model card lists 560B total and 25B active parameters, text, image and video input, and a 1M-token context. The repo was created Dec 6.",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "source": "Hugging Face (inclusionAI)",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-08-06",
+      "date": "2026-12-08",
+      "tag": "Deal",
+      "headline": "Millennium signs a multiyear deal to expand its use of ChatGPT, Codex and OpenAI expertise",
+      "why": "The official OpenAI post, dated Dec 8, says applied AI engineers from OpenAI will keep working with Millennium's technology and business leaders.",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-08-07",
       "date": "2026-12-05",
       "tag": "Policy",
       "headline": "OpenAI and Anthropic say unreleased models found weaknesses in some internet cryptography",
@@ -100,23 +126,13 @@
       "status": "confirmed"
     },
     {
-      "id": "2026-12-07-05",
+      "id": "2026-12-08-08",
       "date": "2026-12-04",
-      "tag": "Policy",
-      "headline": "NVIDIA says it is re-evaluating certain controlled-product shipments in Taiwan for export-rule compliance",
-      "why": "The Friday Form 12b-25 also says an investigation overseen by independent directors is reviewing whether there have been violations of export control rules.",
+      "tag": "News",
+      "headline": "NVIDIA files a late 10-Q notice and says earlier internal-control conclusions should no longer be relied upon",
+      "why": "The official Friday evening Form 12b-25 covers the quarter ended October 25, 2026. NVIDIA says it intends to file the 10-Q within the extension period.",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
       "source": "SEC EDGAR",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-07-06",
-      "date": "2026-12-06",
-      "tag": "News",
-      "headline": "NeurIPS 2026 opens in Sydney, with programs in Atlanta and Paris later this week",
-      "why": "The official conference site lists the Sydney meeting as Dec 6 to 12. NVIDIA's events page lists Atlanta and Paris programs from Dec 9 to 13.",
-      "url": "https://neurips.cc/Conferences/2026",
-      "source": "NeurIPS",
       "status": "confirmed"
     }
   ]
