@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-08T22:48:00-05:00",
-  "asOfLabel": "Tue 8 Dec · after-close",
+  "updated": "2026-12-09T16:20:00-05:00",
+  "asOfLabel": "Wed 9 Dec · after-close",
   "lines": [
     {
       "tag": "Tape",
-      "text": "S&P 7257.08 (+0.48%), Dow 50738.80 (+0.63%), Nasdaq 24026.11 (+0.84%). NVDA 129.86 (-0.8%)."
+      "text": "S&P 7258.07 (+0.01%), Dow 50735.17 (-0.01%), Nasdaq 24063.38 (+0.16%). SMH 435.76 (+3.0%)."
     },
     {
-      "tag": "Rates",
-      "text": "Official CMT 2y 4.83 (+4bp) / 10y 5.01 (0bp) / 30y 5.38 (+1bp). DXY 104.72 (+0.1%)."
+      "tag": "Fed",
+      "text": "Fed hiked 1/4pt to 4-4.25%, 12-0. Dots: median 4.6% end-2027 (2 more hikes). 10y 4.92 (-9bp)."
     },
     {
       "tag": "Tape",
-      "text": "SPCX 135.13 (+5.4%) ahead of today's lockup end. TSLA 364.70 (-0.9%). WTI 82.28 (+0.8%)."
+      "text": "SPCX 137.98 (+2.1%) on first unlocked day. TSLA 349.02 (-4.3%). WTI 82.13 (-0.2%)."
     }
   ],
   "doorHref": "/economics",
-  "date": "2026-12-08"
+  "date": "2026-12-09"
 }
