@@ -1,156 +1,141 @@
 {
   "schema": "ai-tape-v1",
-  "asOf": "2026-12-09T08:40:00-05:00",
+  "asOf": "2026-12-10T08:40:00-05:00",
   "cadence": "morning",
-  "hook": "Synopsys posted record results last night, Anthropic now bans using Claude to break widely used cryptography, and NVIDIA's delayed 10-Q is still unfiled on its final extension day.",
+  "hook": "Broadcom reported AI chip revenue of $22.3 billion last night, and NVIDIA filed its delayed 10-Q on the last day of its extension.",
   "door": "/ai",
   "essayWorthy": false,
   "chronicleWorthy": false,
   "ticker": [
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "tag": "News",
-      "line": "Synopsys posts record Q4 revenue of $2.612 billion; backlog hits about $14 billion, up more than $3 billion",
-      "url": "https://www.prnewswire.com/news-releases/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026-302960900.html"
+      "line": "Broadcom says Q4 AI semiconductor revenue was $22.3 billion, up 245%; expects $26.0 billion next quarter",
+      "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "tag": "News",
-      "line": "NVIDIA closes Tuesday at $129.86, down 0.77%; premarket $131.92, up 1.59%, at 8:32 AM ET; 10-Q still unfiled",
-      "url": "https://finance.yahoo.com/quote/NVDA/"
+      "line": "NVIDIA files its delayed 10-Q within the extension and says disclosure controls were not effective",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
     },
     {
-      "date": "2026-12-08",
-      "tag": "Policy",
-      "line": "Anthropic bans using Claude to develop new ways to break widely used cryptography, with new safeguards live",
-      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+      "date": "2026-12-09",
+      "tag": "News",
+      "line": "ANT closes Wednesday at $118.47, up 1.43%, $35.47 above IPO; premarket $121.26, up 2.36%, at 8:29 AM ET",
+      "url": "https://finance.yahoo.com/quote/ANT/"
     }
   ],
   "calendar": [
-    "NeurIPS 2026 is underway in Sydney, Dec 6 to 12. Atlanta and Paris programs are listed from 9 to 13 Dec.",
-    "Wed 9 Dec 2026. Broadcom reports fourth-quarter and fiscal year 2026 results after the close, with a conference call at 5:00 PM ET.",
-    "Wed 9 Dec 2026. Last day of NVIDIA's Rule 12b-25 extension for its delayed Form 10-Q for the quarter ended October 25, 2026.",
-    "Thu 10 Dec 2026. NVIDIA CEO Jensen Huang is set to appear at a classified House Intelligence Committee hearing, per the committee.",
+    "Thu 10 Dec 2026. NVIDIA CEO Jensen Huang appears at a closed House Intelligence Committee hearing at 2:00 PM, per the official House committee calendar.",
+    "NeurIPS 2026 continues in Sydney through 12 Dec. Atlanta and Paris programs are listed from 9 to 13 Dec.",
     "Mon 15 Dec 2026. Google DeepMind Humanity's First Exam Kaggle competition runs through this date.",
     "Fri 1 Jan 2027. New York RAISE Act registration deadline for large frontier developers.",
     "Thu 14 Jan 2027. OpenAI says ChatGPT Enterprise billing for dots begins, after a no-additional-charge trial through 13 Jan."
   ],
   "watch": [
-    "Whether NVIDIA files its delayed 10-Q today, the last day of the extension.",
-    "Broadcom's results after the close today, including its AI chip revenue.",
-    "What Jensen Huang tells the House Intelligence Committee on Thursday, and any export-control fallout."
+    "What comes out of Huang's closed House Intelligence hearing at 2:00 PM ET today.",
+    "Any further update on NVIDIA's Taiwan export-compliance review and board investigation.",
+    "How Broadcom and NVIDIA trade after Broadcom's AI chip results and NVIDIA's 10-Q."
   ],
   "sources": [
-    "https://www.prnewswire.com/news-releases/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026-302960900.html",
+    "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html",
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
     "https://finance.yahoo.com/quote/NVDA/",
     "https://finance.yahoo.com/quote/ANT/",
-    "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-    "https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/",
-    "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
-    "https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/",
-    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-    "https://www.broadcom.com/company/news/financial-releases/64841",
+    "https://docs.house.gov/Committee/Calendar/ByDay.aspx?DayID=12102026",
     "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/"
   ],
   "chatPosted": false,
   "feed": [
     {
-      "id": "2026-12-09-01",
-      "date": "2026-12-08",
+      "id": "2026-12-10-01",
+      "date": "2026-12-09",
       "tag": "News",
-      "headline": "Synopsys posts record Q4 revenue of $2.612 billion; backlog hits about $14 billion, up more than $3 billion",
-      "why": "The official Dec 8 release says record backlog is about $14 billion, up more than $3 billion from the prior quarter. CEO cites AI-driven demand for compute.",
-      "url": "https://www.prnewswire.com/news-releases/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026-302960900.html",
-      "source": "Synopsys via PR Newswire",
+      "headline": "Broadcom says Q4 AI semiconductor revenue was $22.3 billion, up 245%; expects $26.0 billion next quarter",
+      "why": "Company figures in the official Dec 9 release. Q4 revenue was $35.4 billion, up 97%. Q1 fiscal 2027 revenue guidance is about $38.7 billion.",
+      "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html",
+      "source": "Broadcom via PR Newswire",
       "status": "confirmed"
     },
     {
-      "id": "2026-12-09-02",
-      "date": "2026-12-08",
+      "id": "2026-12-10-02",
+      "date": "2026-12-09",
       "tag": "News",
-      "headline": "NVIDIA closes Tuesday at $129.86, down 0.77%; premarket $131.92, up 1.59%, at 8:32 AM ET; 10-Q still unfiled",
-      "why": "The Tuesday close was down $1.01 from Monday's $130.87. EDGAR shows no NVIDIA 10-Q or 8-K since the Dec 4 late-filing notice; the extension ends today, Dec 9.",
-      "url": "https://finance.yahoo.com/quote/NVDA/",
-      "source": "Yahoo Finance; SEC EDGAR",
+      "headline": "NVIDIA files its delayed 10-Q within the extension and says disclosure controls were not effective",
+      "why": "EDGAR shows the 10-Q accepted at 4:41 PM ET on Dec 9, the last day of the extension. The 10-Q says disclosure controls were not effective as of Oct 25, 2026.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "source": "SEC EDGAR",
       "status": "confirmed"
     },
     {
-      "id": "2026-12-09-03",
-      "date": "2026-12-08",
+      "id": "2026-12-10-03",
+      "date": "2026-12-09",
       "tag": "News",
-      "headline": "ANT closes Tuesday at $116.80, up 0.97%, $33.80 above IPO; premarket $115.68, down 0.96%, at 8:31 AM ET",
-      "why": "The Tuesday close was up $1.12 from Monday's $115.68. Premarket, as of 8:31 AM ET, is down $1.12 or 0.96%, and still $32.68 above the $83 IPO price.",
+      "headline": "ANT closes Wednesday at $118.47, up 1.43%, $35.47 above IPO; premarket $121.26, up 2.36%, at 8:29 AM ET",
+      "why": "The Wednesday close was up $1.67 from Tuesday's $116.80. Premarket, as of 8:29 AM ET, is up $2.79 or 2.36%, and $38.26 above the $83 IPO price.",
       "url": "https://finance.yahoo.com/quote/ANT/",
       "source": "Yahoo Finance",
       "status": "confirmed"
     },
     {
-      "id": "2026-12-09-04",
-      "date": "2026-12-08",
-      "tag": "Policy",
-      "headline": "Anthropic bans using Claude to develop new ways to break widely used cryptography, with new safeguards live",
-      "why": "The Dec 8 Anthropic changelog says its Usage Policy now bars developing methods to break widely used cryptography. Safeguards are live on three Claude models.",
-      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-      "source": "Anthropic (Claude changelog)",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-09-05",
-      "date": "2026-12-08",
-      "tag": "Policy",
-      "headline": "NSA says it is working with AI labs and is not slowing technology advances, contrary to reports",
-      "why": "An NSA spokesperson told Nextgov/FCW on Tuesday the agency works with labs against foreign spying. It did not say if it asked labs to pause crypto research.",
-      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/",
-      "source": "Nextgov/FCW",
-      "status": "reported"
-    },
-    {
-      "id": "2026-12-09-06",
-      "date": "2026-12-08",
-      "tag": "Release",
-      "headline": "Google launches Nano Banana 3, its newest image generation and editing model, in the Gemini app",
-      "why": "The official Google blog, dated Dec 8, says Nano Banana 3 adds custom styles from reference images and edits to specific objects.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
-      "source": "Google Blog",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-09-07",
-      "date": "2026-12-08",
-      "tag": "Labs",
-      "headline": "NeurIPS lists five Best Paper Awards, including NVIDIA's Nemotron-Cascade reasoning model paper",
-      "why": "The official NeurIPS blog, dated Dec 8, lists best papers in the Main Track and the Evaluations and Datasets Track, presented in Sydney, Paris and Atlanta.",
-      "url": "https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/",
-      "source": "NeurIPS Blog",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-09-08",
-      "date": "2026-12-04",
+      "id": "2026-12-10-04",
+      "date": "2026-12-09",
       "tag": "News",
-      "headline": "NVIDIA files a late 10-Q notice and says earlier internal-control conclusions should no longer be relied upon",
-      "why": "The official Friday evening Form 12b-25 covers the quarter ended October 25, 2026. NVIDIA says it intends to file the 10-Q within the extension period.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "headline": "NVIDIA closes Wednesday at $132.82, up 2.28%; premarket is $133.36, up 0.41%, at 8:29 AM ET",
+      "why": "The Wednesday close was up $2.96 from Tuesday's $129.86. NVIDIA filed its delayed 10-Q and an 8-K after Wednesday's close.",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "source": "Yahoo Finance",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-10-05",
+      "date": "2026-12-09",
+      "tag": "News",
+      "headline": "NVIDIA 8-K: CEO Huang's salary cut to $1 through fiscal 2028, plus retention awards for other executives",
+      "why": "The 8-K, filed Dec 9, says Huang forfeited unvested equity worth about $189 million when he resigned Nov 11, and will get no new equity awards next March.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
       "source": "SEC EDGAR",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-10-06",
+      "date": "2026-12-09",
+      "tag": "Policy",
+      "headline": "NVIDIA 10-Q: review of certain Taiwan deliveries to one customer continues; fines could be material",
+      "why": "The 10-Q says NVIDIA would self-report if it violated export rules and that potential fines are reasonably possible and could be material.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "source": "SEC EDGAR",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-10-07",
+      "date": "2026-12-10",
+      "tag": "Policy",
+      "headline": "House calendar lists Huang's closed House Intelligence hearing today at 2:00 PM",
+      "why": "The official House committee calendar lists the closed hearing, Foreign CI Threats to Advanced U.S. Technology Companies, at 2:00 PM on Thursday, Dec 10.",
+      "url": "https://docs.house.gov/Committee/Calendar/ByDay.aspx?DayID=12102026",
+      "source": "U.S. House committee calendar",
       "status": "confirmed"
     }
   ],
-  "updated": "2026-12-09T08:40:00-05:00",
-  "asOfLabel": "Wed 9 Dec · morning",
+  "updated": "2026-12-10T08:40:00-05:00",
+  "asOfLabel": "Thu 10 Dec · morning",
   "lines": [
     {
       "tag": "News",
-      "text": "Synopsys posts record Q4 revenue of $2.612 billion; backlog hits about $14 billion, up more than $3 billion"
+      "text": "Broadcom says Q4 AI semiconductor revenue was $22.3 billion, up 245%; expects $26.0 billion next quarter"
     },
     {
       "tag": "News",
-      "text": "NVIDIA closes Tuesday at $129.86, down 0.77%; premarket $131.92, up 1.59%, at 8:32 AM ET; 10-Q still unfiled"
+      "text": "NVIDIA files its delayed 10-Q within the extension and says disclosure controls were not effective"
     },
     {
-      "tag": "Policy",
-      "text": "Anthropic bans using Claude to develop new ways to break widely used cryptography, with new safeguards live"
+      "tag": "News",
+      "text": "ANT closes Wednesday at $118.47, up 1.43%, $35.47 above IPO; premarket $121.26, up 2.36%, at 8:29 AM ET"
     }
   ],
   "doorHref": "/ai",
-  "date": "2026-12-09"
+  "date": "2026-12-10"
 }
