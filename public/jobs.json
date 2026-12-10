@@ -1,6 +1,6 @@
 {
   "schema": "jobs-v1",
-  "updated": "2026-12-08T21:20:00.004Z",
+  "updated": "2026-12-10T21:09:37.435Z",
   "note": "Jobs feed for the Economics watch list and the jobs brief. Refresh with node scripts/update-jobs.mjs (after-close push). Each point carries status preliminary, revised, or final; a revision overwrites the value and keeps revisedFrom. Never hand-edit.",
   "series": [
     {
@@ -6033,6 +6033,11 @@
         {
           "date": "2026-11-28",
           "claims": 181000,
+          "status": "revised"
+        },
+        {
+          "date": "2026-12-05",
+          "claims": 193000,
           "status": "preliminary"
         }
       ]

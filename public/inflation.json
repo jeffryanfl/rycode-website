@@ -1,6 +1,6 @@
 {
   "schema": "inflation-v1",
-  "updated": "2026-11-30T21:28:20.029Z",
+  "updated": "2026-12-10T21:09:37.891Z",
   "note": "Inflation feed for the Economics watch list. Refresh with node scripts/update-inflation.mjs (after-close push). mom and yoy are percent changes, one decimal, as published. The Fed's inflation target is 2% on PCE. Each point carries status preliminary, revised, or final; a revision overwrites the value and keeps revisedFrom. Never hand-edit.",
   "series": [
     {
@@ -832,6 +832,14 @@
           "index": 336.298,
           "indexNsa": 336.94,
           "mom": 0.6,
+          "yoy": 3.7,
+          "status": "final"
+        },
+        {
+          "date": "2026-11-01",
+          "index": 337.196,
+          "indexNsa": 336.04,
+          "mom": -0.1,
           "yoy": 3.7,
           "status": "final"
         }
@@ -1667,6 +1675,14 @@
           "indexNsa": 339.287,
           "mom": 0.3,
           "yoy": 2.6,
+          "status": "final"
+        },
+        {
+          "date": "2026-11-01",
+          "index": 340.732,
+          "indexNsa": 339.968,
+          "mom": 0.2,
+          "yoy": 2.9,
           "status": "final"
         }
       ]
