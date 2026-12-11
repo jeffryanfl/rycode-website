@@ -10800,6 +10800,183 @@
         "collaboration": 92.9,
         "creative-vertical": 84.81
       }
+    },
+    {
+      "date": "2026-12-11",
+      "prices": {
+        "CRM": {
+          "date": "2026-12-11",
+          "close": 164.55,
+          "shares": 813000000,
+          "marketCap": 133779150000,
+          "sharesSource": "10-Q 0001108524-26-000260, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "HUBS": {
+          "date": "2026-12-11",
+          "close": 167.28,
+          "shares": 49472000,
+          "marketCap": 8275676160,
+          "sharesSource": "10-Q 0001193125-26-447363, weighted average basic shares, quarter ended 2026-09-30"
+        },
+        "NOW": {
+          "date": "2026-12-11",
+          "close": 75.55,
+          "shares": 1034942000,
+          "marketCap": 78189868100,
+          "sharesSource": "10-Q 0001373715-26-000096, weighted average basic shares, quarter ended 2026-09-30"
+        },
+        "WDAY": {
+          "date": "2026-12-11",
+          "close": 163.99,
+          "shares": 240490000,
+          "marketCap": 39437955100,
+          "sharesSource": "10-Q 0001327811-26-000058, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "PAYC": {
+          "date": "2026-12-11",
+          "close": 244.16,
+          "shares": 44300000,
+          "marketCap": 10816288000,
+          "sharesSource": "10-Q 0001193125-26-449828, weighted average basic shares, quarter ended 2026-09-30"
+        },
+        "INTU": {
+          "date": "2026-12-11",
+          "close": 277.49,
+          "shares": 267000000,
+          "marketCap": 74089830000,
+          "sharesSource": "10-Q 0000896878-26-000045, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "BILL": {
+          "date": "2026-12-11",
+          "close": 61.75,
+          "shares": 87016000,
+          "marketCap": 5373238000,
+          "sharesSource": "10-Q 0001628280-26-071196, weighted average basic shares, quarter ended 2026-09-30"
+        },
+        "CRWD": {
+          "date": "2026-12-11",
+          "close": 231.4,
+          "shares": 1025830000,
+          "marketCap": 237377062000,
+          "sharesSource": "10-Q 0001535527-26-000038, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "PANW": {
+          "date": "2026-12-11",
+          "close": 439.82,
+          "shares": 819000000,
+          "marketCap": 360212580000,
+          "sharesSource": "10-Q 0001327567-26-000033, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "ZS": {
+          "date": "2026-12-11",
+          "close": 257.98,
+          "shares": 163121000,
+          "marketCap": 42081955580,
+          "sharesSource": "10-Q 0001713683-26-000257, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "OKTA": {
+          "date": "2026-12-11",
+          "close": 195.5,
+          "shares": 174936000,
+          "marketCap": 34199988000,
+          "sharesSource": "10-Q 0001660134-26-000087, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "NET": {
+          "date": "2026-12-11",
+          "close": 309.43,
+          "shares": 357126000,
+          "marketCap": 110505498180,
+          "sharesSource": "10-Q 0001477333-26-000061, weighted average basic shares, quarter ended 2026-09-30"
+        },
+        "SNOW": {
+          "date": "2026-12-11",
+          "close": 265,
+          "shares": 353467000,
+          "marketCap": 93668755000,
+          "sharesSource": "10-Q 0001640147-26-000051, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "DDOG": {
+          "date": "2026-12-11",
+          "close": 165.35,
+          "shares": 358617000,
+          "marketCap": 59297320950,
+          "sharesSource": "10-Q 0001628280-26-070292, weighted average basic shares, quarter ended 2026-09-30"
+        },
+        "MDB": {
+          "date": "2026-12-11",
+          "close": 252.28,
+          "shares": 80589805,
+          "marketCap": 20331196005,
+          "sharesSource": "10-Q 0001628280-26-076464, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "TEAM": {
+          "date": "2026-12-11",
+          "close": 122.23,
+          "shares": 252060000,
+          "marketCap": 30809293800,
+          "sharesSource": "10-Q 0001650372-26-000054, weighted average basic shares, quarter ended 2026-09-30"
+        },
+        "GTLB": {
+          "date": "2026-12-11",
+          "close": 48.62,
+          "shares": 166870000,
+          "marketCap": 8113219400,
+          "sharesSource": "10-Q 0001628280-26-076558, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "ZM": {
+          "date": "2026-12-11",
+          "close": 87.23,
+          "shares": 291158204,
+          "marketCap": 25397730135,
+          "sharesSource": "10-Q 0001585521-26-000173, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "MNDY": {
+          "date": "2026-12-11",
+          "close": 63.41,
+          "shares": 43697057,
+          "marketCap": 2770830384,
+          "sharesSource": "earnings release 2026-08-10 (https://www.sec.gov/Archives/edgar/data/1845338/000117891326003971/exhibit_99-1.htm), weighted average basic shares, quarter ended 2026-06-30"
+        },
+        "DOCU": {
+          "date": "2026-12-11",
+          "close": 81.94,
+          "shares": 187916000,
+          "marketCap": 15397837040,
+          "sharesSource": "10-Q 0001261333-26-000112, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "ADBE": {
+          "date": "2026-12-11",
+          "close": 207.89,
+          "shares": 395000000,
+          "marketCap": 82116550000,
+          "sharesSource": "10-Q 0000796343-26-000156, weighted average basic shares, quarter ended 2026-08-28"
+        },
+        "VEEV": {
+          "date": "2026-12-11",
+          "close": 264.62,
+          "shares": 162661000,
+          "marketCap": 43043353820,
+          "sharesSource": "10-Q 0001393052-26-000050, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "SHOP": {
+          "date": "2026-12-11",
+          "close": 161.28,
+          "shares": 1286866079,
+          "marketCap": 207545761221,
+          "sharesSource": "10-Q 0001594805-26-000068, weighted average basic shares, quarter ended 2026-09-30"
+        }
+      },
+      "index": 102.85,
+      "sectorIndex": {
+        "front-office": 53.07,
+        "back-office": 42.51,
+        "hr-finance": 90.23,
+        "security": 169.03,
+        "data-infra": 97.94,
+        "dev-tools": 96.77,
+        "collaboration": 87.57,
+        "creative-vertical": 86.91
+      }
     }
   ],
   "fundamentals": {
@@ -11015,7 +11192,7 @@
         "rpo": "RevenueRemainingPerformanceObligation",
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:23.839Z"
+      "checked": "2026-12-11T22:58:12.639Z"
     },
     "HUBS": {
       "quarters": [
@@ -11229,7 +11406,7 @@
         "rpo": "RevenueRemainingPerformanceObligation",
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:24.176Z"
+      "checked": "2026-12-11T22:58:12.971Z"
     },
     "NOW": {
       "quarters": [
@@ -11443,7 +11620,7 @@
         "rpo": "RevenueRemainingPerformanceObligation",
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:24.466Z"
+      "checked": "2026-12-11T22:58:13.281Z"
     },
     "WDAY": {
       "quarters": [
@@ -11657,7 +11834,7 @@
         "rpo": null,
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:24.815Z"
+      "checked": "2026-12-11T22:58:13.597Z"
     },
     "PAYC": {
       "quarters": [
@@ -11871,7 +12048,7 @@
         "rpo": null,
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:25.181Z"
+      "checked": "2026-12-11T22:58:13.898Z"
     },
     "INTU": {
       "quarters": [
@@ -12071,7 +12248,7 @@
         "rpo": null,
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:25.536Z"
+      "checked": "2026-12-11T22:58:14.263Z"
     },
     "BILL": {
       "quarters": [
@@ -12271,7 +12448,7 @@
         "rpo": "RevenueRemainingPerformanceObligation",
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:25.959Z"
+      "checked": "2026-12-11T22:58:14.579Z"
     },
     "CRWD": {
       "quarters": [
@@ -12485,7 +12662,7 @@
         "rpo": "RevenueRemainingPerformanceObligation",
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:26.240Z"
+      "checked": "2026-12-11T22:58:14.866Z"
     },
     "PANW": {
       "quarters": [
@@ -12685,7 +12862,7 @@
         "rpo": "RevenueRemainingPerformanceObligation",
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:26.526Z"
+      "checked": "2026-12-11T22:58:15.160Z"
     },
     "ZS": {
       "quarters": [
@@ -12885,7 +13062,7 @@
         "rpo": "RevenueRemainingPerformanceObligation",
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:26.806Z"
+      "checked": "2026-12-11T22:58:15.448Z"
     },
     "OKTA": {
       "quarters": [
@@ -13099,7 +13276,7 @@
         "rpo": "RevenueRemainingPerformanceObligation",
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:27.129Z"
+      "checked": "2026-12-11T22:58:15.732Z"
     },
     "NET": {
       "quarters": [
@@ -13313,7 +13490,7 @@
         "rpo": "RevenueRemainingPerformanceObligation",
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:27.409Z"
+      "checked": "2026-12-11T22:58:16.024Z"
     },
     "SNOW": {
       "quarters": [
@@ -13506,7 +13683,7 @@
         "rpo": "RevenueRemainingPerformanceObligation",
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:27.749Z"
+      "checked": "2026-12-11T22:58:16.303Z"
     },
     "DDOG": {
       "quarters": [
@@ -13720,7 +13897,7 @@
         "rpo": "RevenueRemainingPerformanceObligation",
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:28.054Z"
+      "checked": "2026-12-11T22:58:16.586Z"
     },
     "MDB": {
       "quarters": [
@@ -13934,7 +14111,7 @@
         "rpo": "RevenueRemainingPerformanceObligation",
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:28.336Z"
+      "checked": "2026-12-11T22:58:16.881Z"
     },
     "TEAM": {
       "quarters": [
@@ -14134,7 +14311,7 @@
         "rpo": "RevenueRemainingPerformanceObligation",
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:28.658Z"
+      "checked": "2026-12-11T22:58:17.172Z"
     },
     "GTLB": {
       "quarters": [
@@ -14348,7 +14525,7 @@
         "rpo": "RevenueRemainingPerformanceObligation",
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:29.258Z"
+      "checked": "2026-12-11T22:58:17.448Z"
     },
     "ZM": {
       "quarters": [
@@ -14562,7 +14739,7 @@
         "rpo": "RevenueRemainingPerformanceObligation",
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:29.587Z"
+      "checked": "2026-12-11T22:58:17.941Z"
     },
     "MNDY": {
       "quarters": [
@@ -14717,7 +14894,7 @@
         "rpo": "RevenueRemainingPerformanceObligation",
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:29.881Z",
+      "checked": "2026-12-11T22:58:18.301Z",
       "note": "Foreign filer without quarterly SEC data; quarters are hand-entered from its earnings releases (scripts/data/saas-manual.json)."
     },
     "DOCU": {
@@ -14932,7 +15109,7 @@
         "rpo": "RevenueRemainingPerformanceObligation",
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:30.268Z"
+      "checked": "2026-12-11T22:58:18.756Z"
     },
     "ADBE": {
       "quarters": [
@@ -15114,7 +15291,7 @@
         "rpo": "RevenueRemainingPerformanceObligation",
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:30.566Z"
+      "checked": "2026-12-11T22:58:19.067Z"
     },
     "SHOP": {
       "quarters": [
@@ -15314,7 +15491,7 @@
         "rpo": null,
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:31.163Z"
+      "checked": "2026-12-11T22:58:19.686Z"
     },
     "VEEV": {
       "quarters": [
@@ -15528,9 +15705,9 @@
         "rpo": null,
         "shares": "WeightedAverageNumberOfSharesOutstandingBasic"
       },
-      "checked": "2026-12-04T23:00:30.890Z"
+      "checked": "2026-12-11T22:58:19.409Z"
     }
   },
-  "fundamentalsUpdated": "2026-12-04T23:00:31.414Z",
-  "pricesUpdated": "2026-12-04T23:00:22.532Z"
+  "fundamentalsUpdated": "2026-12-11T22:58:19.937Z",
+  "pricesUpdated": "2026-12-11T22:58:27.149Z"
 }
