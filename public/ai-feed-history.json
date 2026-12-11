@@ -1,6 +1,6 @@
 {
   "schema": "ai-feed-history-v1",
-  "updated": "2026-12-10T13:50:22.710Z",
+  "updated": "2026-12-11T13:46:22.930Z",
   "items": [
     {
       "id": "2026-12-10-07",
@@ -10,6 +10,66 @@
       "why": "The official House committee calendar lists the closed hearing, Foreign CI Threats to Advanced U.S. Technology Companies, at 2:00 PM on Thursday, Dec 10.",
       "url": "https://docs.house.gov/Committee/Calendar/ByDay.aspx?DayID=12102026",
       "source": "U.S. House committee calendar",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-11-01",
+      "date": "2026-12-10",
+      "tag": "Policy",
+      "headline": "Huang at House Intelligence: chair says he was disappointed Huang could not answer some questions",
+      "why": "Crawford's official Dec 10 statement says the committee gathered new, important information and will assess possible impacts to U.S. national security.",
+      "url": "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/",
+      "source": "House Intelligence Committee",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-11-02",
+      "date": "2026-12-10",
+      "tag": "News",
+      "headline": "NVIDIA closes Thursday at $125.57, down 5.46%; premarket $126.50, up 0.74%, at 8:32 AM ET",
+      "why": "The Thursday close was down $7.25 from Wednesday's $132.82. New NVIDIA SEC filings since then are insider Form 4s and a Form 144, with no new 8-K.",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "source": "Yahoo Finance",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-11-03",
+      "date": "2026-12-10",
+      "tag": "News",
+      "headline": "Broadcom closes Thursday at $322.66, up 1.99% after earnings; premarket $327.13, up 1.39%, at 8:32 AM ET",
+      "why": "The Thursday close was up $6.29 from Wednesday's $316.37, the day after Broadcom reported AI chip revenue of $22.3 billion.",
+      "url": "https://finance.yahoo.com/quote/AVGO/",
+      "source": "Yahoo Finance",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-11-04",
+      "date": "2026-12-10",
+      "tag": "News",
+      "headline": "ANT closes Thursday at $116.20, down 1.92%, $33.20 above IPO; premarket $117.84, up 1.41%, at 8:31 AM ET",
+      "why": "The Thursday close was down $2.27 from Wednesday's $118.47. Premarket, as of 8:31 AM ET, is up $1.64 or 1.41%, and $34.84 above the $83 IPO price.",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "source": "Yahoo Finance",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-11-05",
+      "date": "2026-12-10",
+      "tag": "Policy",
+      "headline": "Huang written testimony outlines compliance model where NVIDIA keeps ownership of cloud AI systems",
+      "why": "CNBC, citing a copy of the testimony, says NVIDIA would supply complete systems and keep ownership for their useful life, to track where each system is.",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+      "source": "CNBC",
+      "status": "reported"
+    },
+    {
+      "id": "2026-12-11-07",
+      "date": "2026-12-10",
+      "tag": "Release",
+      "headline": "Google launches Gemini Transcribe 1 and Gemini Transcribe Live 1 speech-to-text models",
+      "why": "The official Google blog, dated Dec 10, says Live 1 is built for real-time voice agents and Transcribe 1 handles audio up to 8 hours, via the Gemini API.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source": "Google Blog",
       "status": "confirmed"
     },
     {
@@ -69,6 +129,26 @@
       "headline": "NVIDIA 10-Q: review of certain Taiwan deliveries to one customer continues; fines could be material",
       "why": "The 10-Q says NVIDIA would self-report if it violated export rules and that potential fines are reasonably possible and could be material.",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "source": "SEC EDGAR",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-11-06",
+      "date": "2026-12-09",
+      "tag": "Infra",
+      "headline": "NVIDIA 10-Q says neoclouds have had delays in capital raising and trouble securing land and power",
+      "why": "The Dec 9 10-Q says these challenges have elevated recently. Thursday's card covered the 10-Q's controls and export review but not this financing risk.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "source": "SEC EDGAR",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-11-08",
+      "date": "2026-12-09",
+      "tag": "News",
+      "headline": "NVIDIA 8-K: CEO Huang's salary cut to $1 through fiscal 2028, plus retention awards for other executives",
+      "why": "The 8-K says Huang resigned as CEO on Nov 11 and was later reinstated, forfeiting unvested equity worth about $189 million, with no new awards in March.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
       "source": "SEC EDGAR",
       "status": "confirmed"
     },
@@ -210,26 +290,6 @@
       "why": "The official Dec 5 joint statement says the weaknesses have always existed in the underlying mathematics and are not an immediate public threat.",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
       "source": "OpenAI",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-08-08",
-      "date": "2026-12-04",
-      "tag": "News",
-      "headline": "NVIDIA files a late 10-Q notice and says earlier internal-control conclusions should no longer be relied upon",
-      "why": "The official Friday evening Form 12b-25 covers the quarter ended October 25, 2026. NVIDIA says it intends to file the 10-Q within the extension period.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-      "source": "SEC EDGAR",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-09-08",
-      "date": "2026-12-04",
-      "tag": "News",
-      "headline": "NVIDIA files a late 10-Q notice and says earlier internal-control conclusions should no longer be relied upon",
-      "why": "The official Friday evening Form 12b-25 covers the quarter ended October 25, 2026. NVIDIA says it intends to file the 10-Q within the extension period.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-      "source": "SEC EDGAR",
       "status": "confirmed"
     }
   ]

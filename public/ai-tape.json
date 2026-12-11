@@ -1,141 +1,154 @@
 {
   "schema": "ai-tape-v1",
-  "asOf": "2026-12-10T08:40:00-05:00",
+  "asOf": "2026-12-11T08:40:00-05:00",
   "cadence": "morning",
-  "hook": "Broadcom reported AI chip revenue of $22.3 billion last night, and NVIDIA filed its delayed 10-Q on the last day of its extension.",
+  "hook": "NVIDIA fell 5.46% on Thursday, and the House Intelligence chair said he was disappointed Huang could not answer some questions at the closed hearing.",
   "door": "/ai",
   "essayWorthy": false,
   "chronicleWorthy": false,
   "ticker": [
     {
-      "date": "2026-12-09",
-      "tag": "News",
-      "line": "Broadcom says Q4 AI semiconductor revenue was $22.3 billion, up 245%; expects $26.0 billion next quarter",
-      "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html"
+      "date": "2026-12-10",
+      "tag": "Policy",
+      "line": "Huang at House Intelligence: chair says he was disappointed Huang could not answer some questions",
+      "url": "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tag": "News",
-      "line": "NVIDIA files its delayed 10-Q within the extension and says disclosure controls were not effective",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      "line": "NVIDIA closes Thursday at $125.57, down 5.46%; premarket $126.50, up 0.74%, at 8:32 AM ET",
+      "url": "https://finance.yahoo.com/quote/NVDA/"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tag": "News",
-      "line": "ANT closes Wednesday at $118.47, up 1.43%, $35.47 above IPO; premarket $121.26, up 2.36%, at 8:29 AM ET",
-      "url": "https://finance.yahoo.com/quote/ANT/"
+      "line": "Broadcom closes Thursday at $322.66, up 1.99% after earnings; premarket $327.13, up 1.39%, at 8:32 AM ET",
+      "url": "https://finance.yahoo.com/quote/AVGO/"
     }
   ],
   "calendar": [
-    "Thu 10 Dec 2026. NVIDIA CEO Jensen Huang appears at a closed House Intelligence Committee hearing at 2:00 PM, per the official House committee calendar.",
-    "NeurIPS 2026 continues in Sydney through 12 Dec. Atlanta and Paris programs are listed from 9 to 13 Dec.",
+    "NeurIPS 2026 wraps in Sydney on 12 Dec. Atlanta and Paris programs run through 13 Dec.",
+    "Mon 14 Dec 2026. Oracle reports fiscal second-quarter results after the close, per secondary earnings calendars (not checked on Oracle's site).",
     "Mon 15 Dec 2026. Google DeepMind Humanity's First Exam Kaggle competition runs through this date.",
+    "Thu 17 Dec 2026. Micron reports fiscal first-quarter results after the close, per secondary earnings calendars (not checked on Micron's site).",
     "Fri 1 Jan 2027. New York RAISE Act registration deadline for large frontier developers.",
     "Thu 14 Jan 2027. OpenAI says ChatGPT Enterprise billing for dots begins, after a no-additional-charge trial through 13 Jan."
   ],
   "watch": [
-    "What comes out of Huang's closed House Intelligence hearing at 2:00 PM ET today.",
-    "Any further update on NVIDIA's Taiwan export-compliance review and board investigation.",
-    "How Broadcom and NVIDIA trade after Broadcom's AI chip results and NVIDIA's 10-Q."
+    "Next steps from the House Intelligence Committee after Huang's testimony.",
+    "Whether NVIDIA gives more detail on its planned compliance model for overseas cloud sales.",
+    "AI financing risks at neocloud data-center partners, and Oracle and Micron results next week."
   ],
   "sources": [
-    "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html",
+    "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/",
+    "https://finance.yahoo.com/quote/NVDA/",
+    "https://finance.yahoo.com/quote/AVGO/",
+    "https://finance.yahoo.com/quote/ANT/",
+    "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
-    "https://finance.yahoo.com/quote/NVDA/",
-    "https://finance.yahoo.com/quote/ANT/",
-    "https://docs.house.gov/Committee/Calendar/ByDay.aspx?DayID=12102026",
-    "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/"
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html"
   ],
   "chatPosted": false,
   "feed": [
     {
-      "id": "2026-12-10-01",
-      "date": "2026-12-09",
-      "tag": "News",
-      "headline": "Broadcom says Q4 AI semiconductor revenue was $22.3 billion, up 245%; expects $26.0 billion next quarter",
-      "why": "Company figures in the official Dec 9 release. Q4 revenue was $35.4 billion, up 97%. Q1 fiscal 2027 revenue guidance is about $38.7 billion.",
-      "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html",
-      "source": "Broadcom via PR Newswire",
+      "id": "2026-12-11-01",
+      "date": "2026-12-10",
+      "tag": "Policy",
+      "headline": "Huang at House Intelligence: chair says he was disappointed Huang could not answer some questions",
+      "why": "Crawford's official Dec 10 statement says the committee gathered new, important information and will assess possible impacts to U.S. national security.",
+      "url": "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/",
+      "source": "House Intelligence Committee",
       "status": "confirmed"
     },
     {
-      "id": "2026-12-10-02",
-      "date": "2026-12-09",
+      "id": "2026-12-11-02",
+      "date": "2026-12-10",
       "tag": "News",
-      "headline": "NVIDIA files its delayed 10-Q within the extension and says disclosure controls were not effective",
-      "why": "EDGAR shows the 10-Q accepted at 4:41 PM ET on Dec 9, the last day of the extension. The 10-Q says disclosure controls were not effective as of Oct 25, 2026.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
-      "source": "SEC EDGAR",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-10-03",
-      "date": "2026-12-09",
-      "tag": "News",
-      "headline": "ANT closes Wednesday at $118.47, up 1.43%, $35.47 above IPO; premarket $121.26, up 2.36%, at 8:29 AM ET",
-      "why": "The Wednesday close was up $1.67 from Tuesday's $116.80. Premarket, as of 8:29 AM ET, is up $2.79 or 2.36%, and $38.26 above the $83 IPO price.",
-      "url": "https://finance.yahoo.com/quote/ANT/",
-      "source": "Yahoo Finance",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-10-04",
-      "date": "2026-12-09",
-      "tag": "News",
-      "headline": "NVIDIA closes Wednesday at $132.82, up 2.28%; premarket is $133.36, up 0.41%, at 8:29 AM ET",
-      "why": "The Wednesday close was up $2.96 from Tuesday's $129.86. NVIDIA filed its delayed 10-Q and an 8-K after Wednesday's close.",
+      "headline": "NVIDIA closes Thursday at $125.57, down 5.46%; premarket $126.50, up 0.74%, at 8:32 AM ET",
+      "why": "The Thursday close was down $7.25 from Wednesday's $132.82. New NVIDIA SEC filings since then are insider Form 4s and a Form 144, with no new 8-K.",
       "url": "https://finance.yahoo.com/quote/NVDA/",
       "source": "Yahoo Finance",
       "status": "confirmed"
     },
     {
-      "id": "2026-12-10-05",
-      "date": "2026-12-09",
+      "id": "2026-12-11-03",
+      "date": "2026-12-10",
       "tag": "News",
-      "headline": "NVIDIA 8-K: CEO Huang's salary cut to $1 through fiscal 2028, plus retention awards for other executives",
-      "why": "The 8-K, filed Dec 9, says Huang forfeited unvested equity worth about $189 million when he resigned Nov 11, and will get no new equity awards next March.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
-      "source": "SEC EDGAR",
+      "headline": "Broadcom closes Thursday at $322.66, up 1.99% after earnings; premarket $327.13, up 1.39%, at 8:32 AM ET",
+      "why": "The Thursday close was up $6.29 from Wednesday's $316.37, the day after Broadcom reported AI chip revenue of $22.3 billion.",
+      "url": "https://finance.yahoo.com/quote/AVGO/",
+      "source": "Yahoo Finance",
       "status": "confirmed"
     },
     {
-      "id": "2026-12-10-06",
-      "date": "2026-12-09",
+      "id": "2026-12-11-04",
+      "date": "2026-12-10",
+      "tag": "News",
+      "headline": "ANT closes Thursday at $116.20, down 1.92%, $33.20 above IPO; premarket $117.84, up 1.41%, at 8:31 AM ET",
+      "why": "The Thursday close was down $2.27 from Wednesday's $118.47. Premarket, as of 8:31 AM ET, is up $1.64 or 1.41%, and $34.84 above the $83 IPO price.",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "source": "Yahoo Finance",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-11-05",
+      "date": "2026-12-10",
       "tag": "Policy",
-      "headline": "NVIDIA 10-Q: review of certain Taiwan deliveries to one customer continues; fines could be material",
-      "why": "The 10-Q says NVIDIA would self-report if it violated export rules and that potential fines are reasonably possible and could be material.",
+      "headline": "Huang written testimony outlines compliance model where NVIDIA keeps ownership of cloud AI systems",
+      "why": "CNBC, citing a copy of the testimony, says NVIDIA would supply complete systems and keep ownership for their useful life, to track where each system is.",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+      "source": "CNBC",
+      "status": "reported"
+    },
+    {
+      "id": "2026-12-11-06",
+      "date": "2026-12-09",
+      "tag": "Infra",
+      "headline": "NVIDIA 10-Q says neoclouds have had delays in capital raising and trouble securing land and power",
+      "why": "The Dec 9 10-Q says these challenges have elevated recently. Thursday's card covered the 10-Q's controls and export review but not this financing risk.",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
       "source": "SEC EDGAR",
       "status": "confirmed"
     },
     {
-      "id": "2026-12-10-07",
+      "id": "2026-12-11-07",
       "date": "2026-12-10",
-      "tag": "Policy",
-      "headline": "House calendar lists Huang's closed House Intelligence hearing today at 2:00 PM",
-      "why": "The official House committee calendar lists the closed hearing, Foreign CI Threats to Advanced U.S. Technology Companies, at 2:00 PM on Thursday, Dec 10.",
-      "url": "https://docs.house.gov/Committee/Calendar/ByDay.aspx?DayID=12102026",
-      "source": "U.S. House committee calendar",
+      "tag": "Release",
+      "headline": "Google launches Gemini Transcribe 1 and Gemini Transcribe Live 1 speech-to-text models",
+      "why": "The official Google blog, dated Dec 10, says Live 1 is built for real-time voice agents and Transcribe 1 handles audio up to 8 hours, via the Gemini API.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source": "Google Blog",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-11-08",
+      "date": "2026-12-09",
+      "tag": "News",
+      "headline": "NVIDIA 8-K: CEO Huang's salary cut to $1 through fiscal 2028, plus retention awards for other executives",
+      "why": "The 8-K says Huang resigned as CEO on Nov 11 and was later reinstated, forfeiting unvested equity worth about $189 million, with no new awards in March.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+      "source": "SEC EDGAR",
       "status": "confirmed"
     }
   ],
-  "updated": "2026-12-10T08:40:00-05:00",
-  "asOfLabel": "Thu 10 Dec · morning",
+  "updated": "2026-12-11T08:40:00-05:00",
+  "asOfLabel": "Fri 11 Dec · morning",
   "lines": [
     {
-      "tag": "News",
-      "text": "Broadcom says Q4 AI semiconductor revenue was $22.3 billion, up 245%; expects $26.0 billion next quarter"
+      "tag": "Policy",
+      "text": "Huang at House Intelligence: chair says he was disappointed Huang could not answer some questions"
     },
     {
       "tag": "News",
-      "text": "NVIDIA files its delayed 10-Q within the extension and says disclosure controls were not effective"
+      "text": "NVIDIA closes Thursday at $125.57, down 5.46%; premarket $126.50, up 0.74%, at 8:32 AM ET"
     },
     {
       "tag": "News",
-      "text": "ANT closes Wednesday at $118.47, up 1.43%, $35.47 above IPO; premarket $121.26, up 2.36%, at 8:29 AM ET"
+      "text": "Broadcom closes Thursday at $322.66, up 1.99% after earnings; premarket $327.13, up 1.39%, at 8:32 AM ET"
     }
   ],
   "doorHref": "/ai",
-  "date": "2026-12-10"
+  "date": "2026-12-11"
 }
