@@ -1,6 +1,6 @@
 {
   "schema": "debt-refi-v1",
-  "updated": "2026-12-14T21:12:27.492Z",
+  "updated": "2026-12-14T22:44:51.703Z",
   "note": "Feed for the Debt refinancing row on /risk/. Refresh with node scripts/update-debt-refi.mjs. Not part of the tape ship. Final values only: borrowing points carry estimate or actual.",
   "series": [
     {
@@ -309,14 +309,6 @@
           "status": "reopening",
           "cusip": "91282CRF0",
           "term": "9-Year 10-Month"
-        },
-        {
-          "date": "2026-12-08",
-          "bidToCover": 2.64,
-          "highYield": 4.977,
-          "status": "reopening",
-          "cusip": "91282CRX1",
-          "term": "9-Year 11-Month"
         }
       ]
     },
