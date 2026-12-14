@@ -1,6 +1,6 @@
 {
   "schema": "economics-rail-v1",
-  "updated": "2026-12-11T22:46:39.098Z",
+  "updated": "2026-12-14T21:12:27.510Z",
   "append": "node scripts/update-economics-rail.mjs (after-close push) appends each new date and corrects a recent date only when its source value changed (for example a final futures close). It never rewrites points outside the fetched window, does not rebuild weekly/monthly/yearly, and does not edit essay pages. Those tabs are views of points. Oil points are the Yahoo bar. Do not splice the after-close tape over them.",
   "series": [
     {
@@ -55490,6 +55490,12 @@
           "y2": 4.74,
           "y10": 4.88,
           "y30": 5.26
+        },
+        {
+          "date": "2026-12-14",
+          "y2": 4.72,
+          "y10": 4.86,
+          "y30": 5.24
         }
       ]
     },
@@ -88541,6 +88547,16 @@
           "date": "2026-12-10",
           "wti": 81.91,
           "brent": 90.18
+        },
+        {
+          "date": "2026-12-11",
+          "wti": 77.2,
+          "brent": 84.77
+        },
+        {
+          "date": "2026-12-14",
+          "wti": 77.45,
+          "brent": 84.7
         }
       ]
     },
@@ -135504,6 +135520,10 @@
         {
           "date": "2026-12-09",
           "tga": 823025000000
+        },
+        {
+          "date": "2026-12-10",
+          "tga": 805541000000
         }
       ]
     }
