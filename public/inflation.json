@@ -1,6 +1,6 @@
 {
   "schema": "inflation-v1",
-  "updated": "2026-12-10T21:09:37.891Z",
+  "updated": "2026-12-15T21:10:57.079Z",
   "note": "Inflation feed for the Economics watch list. Refresh with node scripts/update-inflation.mjs (after-close push). mom and yoy are percent changes, one decimal, as published. The Fed's inflation target is 2% on PCE. Each point carries status preliminary, revised, or final; a revision overwrites the value and keeps revisedFrom. Never hand-edit.",
   "series": [
     {
@@ -2517,46 +2517,58 @@
         },
         {
           "date": "2026-07-01",
-          "index": 156.834,
-          "indexNsa": 157.205,
-          "mom": 0.1,
+          "index": 156.915,
+          "indexNsa": 157.286,
+          "mom": 0.2,
           "yoy": 4.9,
-          "status": "preliminary",
+          "status": "revised",
           "revisedFrom": {
-            "index": 156.924,
-            "indexNsa": 157.297
+            "index": 156.834,
+            "indexNsa": 157.205
           }
         },
         {
           "date": "2026-08-01",
-          "index": 157.482,
-          "indexNsa": 157.673,
+          "index": 157.55,
+          "indexNsa": 157.741,
           "mom": 0.4,
           "yoy": 5.5,
           "status": "preliminary",
           "revisedFrom": {
-            "index": 157.662,
-            "indexNsa": 157.855
+            "index": 157.482,
+            "indexNsa": 157.673
           }
         },
         {
           "date": "2026-09-01",
-          "index": 159.699,
-          "indexNsa": 159.535,
+          "index": 159.792,
+          "indexNsa": 159.628,
           "mom": 1.4,
           "yoy": 6.3,
           "status": "preliminary",
           "revisedFrom": {
-            "index": 159.78,
-            "indexNsa": 159.613
+            "index": 159.699,
+            "indexNsa": 159.535
           }
         },
         {
           "date": "2026-10-01",
-          "index": 160.254,
-          "indexNsa": 160.248,
-          "mom": 0.3,
-          "yoy": 6.5,
+          "index": 159.931,
+          "indexNsa": 159.923,
+          "mom": 0.1,
+          "yoy": 6.3,
+          "status": "preliminary",
+          "revisedFrom": {
+            "index": 160.254,
+            "indexNsa": 160.248
+          }
+        },
+        {
+          "date": "2026-11-01",
+          "index": 159.731,
+          "indexNsa": 159.184,
+          "mom": -0.1,
+          "yoy": 5.7,
           "status": "preliminary"
         }
       ]
@@ -3391,46 +3403,58 @@
         },
         {
           "date": "2026-07-01",
-          "index": 154.664,
-          "indexNsa": 154.666,
+          "index": 154.746,
+          "indexNsa": 154.748,
           "mom": 0.3,
-          "yoy": 4.3,
-          "status": "preliminary",
+          "yoy": 4.4,
+          "status": "revised",
           "revisedFrom": {
-            "index": 154.735,
-            "indexNsa": 154.738
+            "index": 154.664,
+            "indexNsa": 154.666
           }
         },
         {
           "date": "2026-08-01",
-          "index": 154.96,
-          "indexNsa": 154.865,
+          "index": 155.02,
+          "indexNsa": 154.925,
           "mom": 0.2,
           "yoy": 4.7,
           "status": "preliminary",
           "revisedFrom": {
-            "index": 155.115,
-            "indexNsa": 155.02
+            "index": 154.96,
+            "indexNsa": 154.865
           }
         },
         {
           "date": "2026-09-01",
-          "index": 156.23,
-          "indexNsa": 155.986,
+          "index": 156.315,
+          "indexNsa": 156.071,
           "mom": 0.8,
-          "yoy": 5,
+          "yoy": 5.1,
           "status": "preliminary",
           "revisedFrom": {
-            "index": 156.172,
-            "indexNsa": 155.924
+            "index": 156.23,
+            "indexNsa": 155.986
           }
         },
         {
           "date": "2026-10-01",
-          "index": 156.74,
-          "indexNsa": 156.893,
-          "mom": 0.3,
-          "yoy": 5,
+          "index": 156.299,
+          "indexNsa": 156.449,
+          "mom": 0,
+          "yoy": 4.7,
+          "status": "preliminary",
+          "revisedFrom": {
+            "index": 156.74,
+            "indexNsa": 156.893
+          }
+        },
+        {
+          "date": "2026-11-01",
+          "index": 156.991,
+          "indexNsa": 156.654,
+          "mom": 0.4,
+          "yoy": 4.9,
           "status": "preliminary"
         }
       ]
