@@ -1,155 +1,166 @@
 {
   "schema": "ai-tape-v1",
-  "asOf": "2026-12-14T08:40:00-05:00",
+  "asOf": "2026-12-15T08:40:00-05:00",
   "cadence": "morning",
-  "hook": "Broadcom jumped 8.72% on Friday and OpenAI launched GPT-6.3 Astra Friday afternoon; Friday's card missed Anthropic's Dec 10 risk report updates.",
+  "hook": "Oracle beat on cloud growth and is up 6.24% in premarket, while four senators want NVIDIA's China export licenses suspended before Thursday's Lutnick hearing.",
   "door": "/ai",
   "essayWorthy": false,
   "chronicleWorthy": false,
   "ticker": [
     {
-      "date": "2026-12-11",
-      "tag": "Release",
-      "line": "OpenAI launches GPT-6.3 Astra, its new flagship, on Friday afternoon",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
-    },
-    {
-      "date": "2026-12-10",
-      "tag": "Labs",
-      "line": "Missed Friday: Anthropic updates its risk report; AI R&D risk now \"uncertain\", next pretraining delayed",
-      "url": "https://www.anthropic.com/news/risk-report-updates"
-    },
-    {
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "tag": "News",
-      "line": "Broadcom closes Friday at $350.80, up 8.72%; premarket $350.43, down 0.11%, at 8:30 AM ET",
-      "url": "https://finance.yahoo.com/quote/AVGO/"
+      "line": "Oracle Q2: revenue $22.1B, up 38%; cloud $14.3B, up 80%; RPO $638B, per Oracle",
+      "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "Release",
+      "line": "DeepSeek updates V4.1 Flash to 1214 on web, app and API; API pricing unchanged",
+      "url": "https://api-docs.deepseek.com/updates"
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "Policy",
+      "line": "Four senators ask Lutnick to suspend NVIDIA China and Southeast Asia chip export licenses",
+      "url": "https://www.morningstar.com/news/marketwatch/2026121493/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia"
     }
   ],
   "calendar": [
-    "Mon 14 Dec 2026. Oracle reports fiscal second-quarter results after the close; call at 4:00 p.m. Central (5:00 PM ET), per Oracle's Dec 7 investor notice.",
-    "Tue 15 Dec 2026. Google DeepMind Humanity's First Exam Kaggle competition runs through this date.",
-    "Thu 17 Dec 2026. Micron holds its fiscal first-quarter earnings call at 2:30 p.m. Mountain (4:30 PM ET), per Micron's Nov 19 investor release.",
-    "Thu 17 Dec 2026. Commerce Secretary Lutnick is due before the Senate Banking Committee, per Newsweek.",
+    "Tue 15 Dec 2026. Google DeepMind Humanity's First Exam Kaggle competition ends today, per Google's Nov 24 blog post.",
+    "Tue 15 Dec 2026. BIS interim final rule adding export licensing for certain quantum and semiconductor technologies takes effect; comments due 16 Feb 2027.",
+    "Thu 17 Dec 2026. Commerce Secretary Lutnick testifies before Senate Banking at 9:00 AM ET, per Morningstar (Dow Jones).",
+    "Thu 17 Dec 2026. Micron holds its fiscal first-quarter earnings call at 2:30 p.m. Mountain (4:30 PM ET), per Micron's Nov 19 release.",
     "Fri 1 Jan 2027. New York RAISE Act registration deadline for large frontier developers.",
     "Thu 14 Jan 2027. OpenAI says ChatGPT Enterprise billing for dots begins, after a no-additional-charge trial through 13 Jan."
   ],
   "watch": [
-    "Oracle's fiscal second-quarter results after the close today.",
-    "Next steps from the House Intelligence Committee after Huang's testimony.",
+    "Lutnick's Senate Banking hearing on Thursday and whether Commerce answers the senators' letter.",
+    "Oracle's stock at the open after the results, and its financing and capital spending plans.",
     "Whether Anthropic starts its next frontier pretraining run in January as planned."
   ],
   "sources": [
-    "https://openai.com/index/introducing-gpt-6-3-astra",
-    "https://www.anthropic.com/news/risk-report-updates",
-    "https://www.anthropic.com/dec-2026-aird-risk-update",
+    "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+    "https://finance.yahoo.com/quote/ORCL/",
     "https://finance.yahoo.com/quote/NVDA/",
     "https://finance.yahoo.com/quote/AVGO/",
     "https://finance.yahoo.com/quote/ANT/",
-    "https://blog.neurips.cc/2026/12/12/neurips-2026-test-of-time-paper-award/",
-    "https://www.semafor.com/article/12/13/2026/openai-plans-new-texas-data-centers-on-land-owned-by-billionaire-fracking-family",
-    "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/",
+    "https://www.morningstar.com/news/marketwatch/2026121493/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia",
+    "https://api-docs.deepseek.com/updates",
+    "https://openai.com/index/meet-skydive",
+    "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
     "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026"
   ],
   "chatPosted": false,
   "feed": [
     {
-      "id": "2026-12-14-01",
-      "date": "2026-12-11",
-      "tag": "Release",
-      "headline": "OpenAI launches GPT-6.3 Astra, its new flagship, on Friday afternoon",
-      "why": "OpenAI calls it its new flagship and adds persistent mode in Codex and the Responses API, which can work on one request for hours, sometimes more than a day.",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-14-02",
-      "date": "2026-12-10",
-      "tag": "Labs",
-      "headline": "Missed Friday: Anthropic updates its risk report; AI R&D risk now \"uncertain\", next pretraining delayed",
-      "why": "Dec 10 post: misalignment risk still \"low\" but higher; AI R&D risk now \"uncertain\"; pretraining for its next frontier model delayed until January.",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "source": "Anthropic",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-14-03",
-      "date": "2026-12-11",
+      "id": "2026-12-15-01",
+      "date": "2026-12-14",
       "tag": "News",
-      "headline": "Broadcom closes Friday at $350.80, up 8.72%; premarket $350.43, down 0.11%, at 8:30 AM ET",
-      "why": "The Friday close was up $28.14 from Thursday's $322.66, two days after Broadcom's earnings. Premarket is down $0.37 from the Friday close.",
-      "url": "https://finance.yahoo.com/quote/AVGO/",
+      "headline": "Oracle Q2: revenue $22.1B up 38%, cloud $14.3B up 80%, RPO $638B, free cash flow negative $24.4B",
+      "why": "Oracle says it signed $42B of new cloud infrastructure contracts, finished its Abilene AI campus, and kept FY27 capex guidance at $90B to $95B.",
+      "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+      "source": "Oracle",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-15-02",
+      "date": "2026-12-14",
+      "tag": "News",
+      "headline": "Oracle closes Monday at $98.60, up 1.46%; premarket $104.78, up 6.24%, at 8:34 AM ET",
+      "why": "Results came after the close. Yahoo's premarket change implies a $98.63 base, $0.03 off its labeled $98.60 close; the percent matches the base.",
+      "url": "https://finance.yahoo.com/quote/ORCL/",
       "source": "Yahoo Finance",
       "status": "confirmed"
     },
     {
-      "id": "2026-12-14-04",
-      "date": "2026-12-11",
+      "id": "2026-12-15-03",
+      "date": "2026-12-14",
       "tag": "News",
-      "headline": "NVIDIA closes Friday at $127.53, up 1.56%; premarket $127.30, down 0.18%, at 8:30 AM ET",
-      "why": "The Friday close was up $1.96 from Thursday's $125.57. New NVIDIA SEC filings since then are five insider Form 4s on Dec 11, with no new 8-K.",
+      "headline": "NVIDIA closes Monday at $123.62, down 3.07%; premarket $123.99, up 0.30%, at 8:34 AM ET",
+      "why": "The close was down $3.91 from Friday's $127.53. New NVIDIA SEC filings are a Form 144 on Dec 14 and five Form 4s on Dec 11, with no new 8-K.",
       "url": "https://finance.yahoo.com/quote/NVDA/",
       "source": "Yahoo Finance",
       "status": "confirmed"
     },
     {
-      "id": "2026-12-14-05",
-      "date": "2026-12-11",
+      "id": "2026-12-15-04",
+      "date": "2026-12-14",
       "tag": "News",
-      "headline": "ANT closes Friday at $121.64, up 4.68%, $38.64 above IPO; premarket $116.87, down 3.92%, at 8:30 AM ET",
-      "why": "The Friday close was up $5.44 from Thursday's $116.20. Premarket is $33.87 above the $83.00 IPO price. No new Anthropic filing is on EDGAR since Dec 1.",
+      "headline": "Broadcom closes Monday at $348.12, down 0.76%; premarket $354.84, up 1.93%, at 8:34 AM ET",
+      "why": "The close was down $2.68 from Friday's $350.80, which followed an 8.72% Friday jump. Premarket is up $6.72 from Monday's close.",
+      "url": "https://finance.yahoo.com/quote/AVGO/",
+      "source": "Yahoo Finance",
+      "status": "confirmed"
+    },
+    {
+      "id": "2026-12-15-05",
+      "date": "2026-12-14",
+      "tag": "News",
+      "headline": "ANT closes Monday at $123.21, up 1.29%, $40.21 above IPO; premarket $124.50, up 1.05%, at 8:34 AM ET",
+      "why": "The close was up $1.57 from Friday's $121.64. Premarket is $41.50 above the $83.00 IPO price. No new Anthropic filing is on EDGAR since Dec 1.",
       "url": "https://finance.yahoo.com/quote/ANT/",
       "source": "Yahoo Finance",
       "status": "confirmed"
     },
     {
-      "id": "2026-12-14-06",
-      "date": "2026-12-10",
-      "tag": "Policy",
-      "headline": "Huang at House Intelligence: chair says he was disappointed Huang could not answer some questions",
-      "why": "Crawford's official Dec 10 statement says the committee gathered new, important information and will assess possible impacts to U.S. national security.",
-      "url": "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/",
-      "source": "House Intelligence Committee",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-14-07",
-      "date": "2026-12-12",
-      "tag": "News",
-      "headline": "NeurIPS 2026 Test of Time award goes to the 2016 paper \"Equality of Opportunity in Supervised Learning\"",
-      "why": "The NeurIPS blog post, dated Dec 12, credits Hardt, Price, and Srebro for equality of opportunity and equalized odds, now core ideas in fairness.",
-      "url": "https://blog.neurips.cc/2026/12/12/neurips-2026-test-of-time-paper-award/",
-      "source": "NeurIPS Blog",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-14-08",
+      "id": "2026-12-15-06",
       "date": "2026-12-14",
-      "tag": "Infra",
-      "headline": "Semafor: OpenAI plans Texas data centers on land leased from a billionaire fracking family",
-      "why": "Semafor reports Project Primrose would add at least two data centers in Eastland County, each at least a $4 billion investment, per government records.",
-      "url": "https://www.semafor.com/article/12/13/2026/openai-plans-new-texas-data-centers-on-land-owned-by-billionaire-fracking-family",
-      "source": "Semafor",
+      "tag": "Policy",
+      "headline": "Four senators ask Lutnick to suspend NVIDIA China and Southeast Asia chip export licenses",
+      "why": "Warren, Kim, Banks and Kennedy wrote Monday, ahead of Lutnick's Thursday hearing, per Dow Jones. Commerce has not responded in anything we found.",
+      "url": "https://www.morningstar.com/news/marketwatch/2026121493/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia",
+      "source": "Morningstar (Dow Jones)",
       "status": "reported"
+    },
+    {
+      "id": "2026-12-15-07",
+      "date": "2026-12-14",
+      "tag": "Release",
+      "headline": "DeepSeek updates V4.1 Flash to 1214 on web, app and API; API pricing unchanged",
+      "why": "DeepSeek's changelog says it was trained on NVIDIA and Ascend 950DT GPUs and lists its own benchmark scores, such as Terminal Bench 4.1 at 61.1. Company claims.",
+      "url": "https://api-docs.deepseek.com/updates",
+      "source": "DeepSeek",
+      "status": "claim"
+    },
+    {
+      "id": "2026-12-15-08",
+      "date": "2026-12-14",
+      "tag": "Release",
+      "headline": "OpenAI launches Skydive, a real-time computer control mode in the ChatGPT Mac app",
+      "why": "OpenAI says it runs over 10x faster than ChatGPT's earlier computer use. Rolling out to Pro users outside the EEA, Switzerland and UK, and Business Premium.",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "status": "claim"
+    },
+    {
+      "id": "2026-12-15-09",
+      "date": "2026-12-15",
+      "tag": "Policy",
+      "headline": "BIS adds worldwide licensing for helium refrigeration, cryo-ECAD, resonator and backside power software",
+      "why": "Interim final rule in the Federal Register, effective Dec 15; comments due 16 Feb 2027. It covers quantum and chip-design technology, not AI accelerators.",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+      "source": "Federal Register",
+      "status": "confirmed"
     }
   ],
-  "updated": "2026-12-14T08:40:00-05:00",
-  "asOfLabel": "Mon 14 Dec · morning",
+  "updated": "2026-12-15T08:40:00-05:00",
+  "asOfLabel": "Tue 15 Dec · morning",
   "lines": [
     {
-      "tag": "Release",
-      "text": "OpenAI launches GPT-6.3 Astra, its new flagship, on Friday afternoon"
-    },
-    {
-      "tag": "Labs",
-      "text": "Missed Friday: Anthropic updates its risk report; AI R&D risk now \"uncertain\", next pretraining delayed"
-    },
-    {
       "tag": "News",
-      "text": "Broadcom closes Friday at $350.80, up 8.72%; premarket $350.43, down 0.11%, at 8:30 AM ET"
+      "text": "Oracle Q2: revenue $22.1B, up 38%; cloud $14.3B, up 80%; RPO $638B, per Oracle"
+    },
+    {
+      "tag": "Release",
+      "text": "DeepSeek updates V4.1 Flash to 1214 on web, app and API; API pricing unchanged"
+    },
+    {
+      "tag": "Policy",
+      "text": "Four senators ask Lutnick to suspend NVIDIA China and Southeast Asia chip export licenses"
     }
   ],
   "doorHref": "/ai",
-  "date": "2026-12-14"
+  "date": "2026-12-15"
 }
