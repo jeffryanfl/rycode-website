@@ -1,6 +1,6 @@
 {
   "schema": "ai-feed-history-v1",
-  "updated": "2026-12-15T13:47:27.422Z",
+  "updated": "2026-12-16T13:56:06.637Z",
   "items": [
     {
       "id": "2026-12-15-09",
@@ -11,6 +11,86 @@
       "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
       "source": "Federal Register",
       "status": "confirmed"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "News",
+      "headline": "Oracle closes Tuesday at $108.32, up 9.86% after results; premarket $111.00, up 2.45%, at 8:35 AM ET",
+      "why": "The close was up $9.72 from Monday's $98.60, the first full session after fiscal Q2 results. Premarket math is off: $111.00 minus $2.65 is $108.35.",
+      "url": "https://finance.yahoo.com/quote/ORCL/",
+      "source": "Yahoo Finance",
+      "status": "confirmed",
+      "id": "2026-12-16-01"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "News",
+      "headline": "NVIDIA closes Tuesday at $119.22, down 3.56%; premarket $121.41, up 1.84%, at 8:35 AM ET",
+      "why": "The close was down $4.40 from Monday's $123.62. Press calls it NVIDIA's lowest close since May 2025. No new NVIDIA SEC filing since the Dec 14 Form 144.",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "source": "Yahoo Finance",
+      "status": "confirmed",
+      "id": "2026-12-16-02"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "News",
+      "headline": "Broadcom closes Tuesday at $349.95, up 0.53%; premarket $361.10, up 3.19%, at 8:35 AM ET",
+      "why": "The close was up $1.83 from Monday's $348.12. Premarket is up $11.15 from Tuesday's close.",
+      "url": "https://finance.yahoo.com/quote/AVGO/",
+      "source": "Yahoo Finance",
+      "status": "confirmed",
+      "id": "2026-12-16-03"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "News",
+      "headline": "ANT closes Tuesday at $129.22, up 4.88%, $46.22 above IPO; premarket $134.47, up 4.06%, at 8:35 AM ET",
+      "why": "The close was up $6.01 from Monday's $123.21. Premarket is $51.47 above the $83.00 IPO price. No new Anthropic filing is on EDGAR since Dec 1.",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "source": "Yahoo Finance",
+      "status": "confirmed",
+      "id": "2026-12-16-04"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "Policy",
+      "headline": "Reuters: NVIDIA told Chinese customers it is suspending shipments of several export-compliant AI chips",
+      "why": "Reuters, via CNBC, cites two unnamed sources; the halt covers four products, including the L20, and NVIDIA did not comment. Reported, not confirmed.",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+      "source": "CNBC (Reuters)",
+      "status": "reported",
+      "id": "2026-12-16-05"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "Policy",
+      "headline": "Sen. Kennedy posts the four senators' letter asking Lutnick to act on AI chip diversion",
+      "why": "Kennedy's Dec 15 release quotes the letter on Commerce delays over Megaspeed. No public Commerce response to the Dec 14 letter was found.",
+      "url": "https://www.kennedy.senate.gov/2026/12/15/kennedy-bipartisan-banking-committee-members-call-on-lutnick-to-address-diversion-of-advanced-ai-chips/",
+      "source": "Sen. John Kennedy",
+      "status": "confirmed",
+      "id": "2026-12-16-06"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "Labs",
+      "headline": "Anthropic publishes policy principles for embedding independent evaluators in frontier AI companies",
+      "why": "Anthropic says it embedded a METR team, wants embedded evaluation required across the industry, and urges policymakers to pass such laws in 2027.",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "source": "Anthropic",
+      "status": "confirmed",
+      "id": "2026-12-16-07"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "Release",
+      "headline": "Google DeepMind releases Gemini Decision 2, its latest decision model",
+      "why": "DeepMind says it runs faster than Gemini Decision 1 and is available in the Gemini Decisions API in Google AI Studio. Ranking claims are DeepMind's own.",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source": "Google DeepMind",
+      "status": "claim",
+      "id": "2026-12-16-08"
     },
     {
       "id": "2026-12-14-08",
@@ -240,86 +320,6 @@
       "why": "Crawford's official Dec 10 statement says the committee gathered new, important information and will assess possible impacts to U.S. national security.",
       "url": "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/",
       "source": "House Intelligence Committee",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-10-01",
-      "date": "2026-12-09",
-      "tag": "News",
-      "headline": "Broadcom says Q4 AI semiconductor revenue was $22.3 billion, up 245%; expects $26.0 billion next quarter",
-      "why": "Company figures in the official Dec 9 release. Q4 revenue was $35.4 billion, up 97%. Q1 fiscal 2027 revenue guidance is about $38.7 billion.",
-      "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html",
-      "source": "Broadcom via PR Newswire",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-10-02",
-      "date": "2026-12-09",
-      "tag": "News",
-      "headline": "NVIDIA files its delayed 10-Q within the extension and says disclosure controls were not effective",
-      "why": "EDGAR shows the 10-Q accepted at 4:41 PM ET on Dec 9, the last day of the extension. The 10-Q says disclosure controls were not effective as of Oct 25, 2026.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
-      "source": "SEC EDGAR",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-10-03",
-      "date": "2026-12-09",
-      "tag": "News",
-      "headline": "ANT closes Wednesday at $118.47, up 1.43%, $35.47 above IPO; premarket $121.26, up 2.36%, at 8:29 AM ET",
-      "why": "The Wednesday close was up $1.67 from Tuesday's $116.80. Premarket, as of 8:29 AM ET, is up $2.79 or 2.36%, and $38.26 above the $83 IPO price.",
-      "url": "https://finance.yahoo.com/quote/ANT/",
-      "source": "Yahoo Finance",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-10-04",
-      "date": "2026-12-09",
-      "tag": "News",
-      "headline": "NVIDIA closes Wednesday at $132.82, up 2.28%; premarket is $133.36, up 0.41%, at 8:29 AM ET",
-      "why": "The Wednesday close was up $2.96 from Tuesday's $129.86. NVIDIA filed its delayed 10-Q and an 8-K after Wednesday's close.",
-      "url": "https://finance.yahoo.com/quote/NVDA/",
-      "source": "Yahoo Finance",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-10-05",
-      "date": "2026-12-09",
-      "tag": "News",
-      "headline": "NVIDIA 8-K: CEO Huang's salary cut to $1 through fiscal 2028, plus retention awards for other executives",
-      "why": "The 8-K, filed Dec 9, says Huang forfeited unvested equity worth about $189 million when he resigned Nov 11, and will get no new equity awards next March.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
-      "source": "SEC EDGAR",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-10-06",
-      "date": "2026-12-09",
-      "tag": "Policy",
-      "headline": "NVIDIA 10-Q: review of certain Taiwan deliveries to one customer continues; fines could be material",
-      "why": "The 10-Q says NVIDIA would self-report if it violated export rules and that potential fines are reasonably possible and could be material.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
-      "source": "SEC EDGAR",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-11-06",
-      "date": "2026-12-09",
-      "tag": "Infra",
-      "headline": "NVIDIA 10-Q says neoclouds have had delays in capital raising and trouble securing land and power",
-      "why": "The Dec 9 10-Q says these challenges have elevated recently. Thursday's card covered the 10-Q's controls and export review but not this financing risk.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
-      "source": "SEC EDGAR",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-11-08",
-      "date": "2026-12-09",
-      "tag": "News",
-      "headline": "NVIDIA 8-K: CEO Huang's salary cut to $1 through fiscal 2028, plus retention awards for other executives",
-      "why": "The 8-K says Huang resigned as CEO on Nov 11 and was later reinstated, forfeiting unvested equity worth about $189 million, with no new awards in March.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
-      "source": "SEC EDGAR",
       "status": "confirmed"
     }
   ]
