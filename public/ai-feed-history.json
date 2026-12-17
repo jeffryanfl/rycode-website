@@ -1,7 +1,97 @@
 {
   "schema": "ai-feed-history-v1",
-  "updated": "2026-12-16T13:56:06.637Z",
+  "updated": "2026-12-17T13:54:07.347Z",
   "items": [
+    {
+      "date": "2026-12-17",
+      "tag": "Policy",
+      "headline": "Lutnick testifies to Senate Banking today at 9:00 AM ET in \"Oversight of U.S. Export Controls\"",
+      "why": "The committee page lists Lutnick as the only witness. No prepared testimony was posted on the page when checked this morning.",
+      "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
+      "source": "Senate Banking Committee",
+      "status": "confirmed",
+      "id": "2026-12-17-01"
+    },
+    {
+      "date": "2026-12-16",
+      "tag": "News",
+      "headline": "NVIDIA closes Wednesday at $123.28, up 3.41%; premarket $129.15, up 4.76%, at 8:31 AM ET",
+      "why": "The close was up $4.06 from Tuesday's $119.22. New NVIDIA SEC filing: one insider Form 4 on Dec 16. No new 8-K.",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "source": "Yahoo Finance",
+      "status": "confirmed",
+      "id": "2026-12-17-02"
+    },
+    {
+      "date": "2026-12-16",
+      "tag": "News",
+      "headline": "Broadcom closes Wednesday at $360.68, up 3.07%; premarket $367.00, up 1.75%, at 8:31 AM ET",
+      "why": "The close was up $10.73 from Tuesday's $349.95. Premarket is up $6.32 from Wednesday's close.",
+      "url": "https://finance.yahoo.com/quote/AVGO/",
+      "source": "Yahoo Finance",
+      "status": "confirmed",
+      "id": "2026-12-17-03"
+    },
+    {
+      "date": "2026-12-16",
+      "tag": "News",
+      "headline": "ANT closes Wednesday at $131.40, up 1.69%, $48.40 above IPO; premarket $134.80, up 2.59%, at 8:31 AM ET",
+      "why": "The close was up $2.18 from Tuesday's $129.22. Premarket is $51.80 above the $83.00 IPO price. No new Anthropic filing is on EDGAR since Dec 1.",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "source": "Yahoo Finance",
+      "status": "confirmed",
+      "id": "2026-12-17-04"
+    },
+    {
+      "date": "2026-12-16",
+      "tag": "News",
+      "headline": "Oracle closes Wednesday at $112.42, up 3.79%; premarket $115.93, up 3.12%, at 8:31 AM ET",
+      "why": "The close was up $4.10 from Tuesday's $108.32, a second straight gain after fiscal Q2 results. Premarket is up $3.51.",
+      "url": "https://finance.yahoo.com/quote/ORCL/",
+      "source": "Yahoo Finance",
+      "status": "confirmed",
+      "id": "2026-12-17-05"
+    },
+    {
+      "date": "2026-12-16",
+      "tag": "News",
+      "headline": "Micron closes Wednesday at $801.79, up 7.87%, ahead of earnings tonight; premarket $808.43, up 0.83%",
+      "why": "The close was up $58.53 from Tuesday's $743.26. Micron reports fiscal Q1 results after the close, with the call at 4:30 PM ET.",
+      "url": "https://finance.yahoo.com/quote/MU/",
+      "source": "Yahoo Finance",
+      "status": "confirmed",
+      "id": "2026-12-17-06"
+    },
+    {
+      "date": "2026-12-16",
+      "tag": "Policy",
+      "headline": "China says both sides agreed to cooperate in the chip sector after a G20 dinner, per Yahoo Finance",
+      "why": "Yahoo says Chinese state media reported the agreement after a Trump-Xi dinner, with few details, and the White House had not released its own account.",
+      "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
+      "source": "Yahoo Finance",
+      "status": "reported",
+      "id": "2026-12-17-07"
+    },
+    {
+      "date": "2026-12-16",
+      "tag": "Labs",
+      "headline": "Anthropic works with Arm to bring its Model Hardware Standard to more devices, from sensors to robots",
+      "why": "Anthropic says MHS, in research preview, lets AI agents control devices from one interface with safety limits set for each device.",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "source": "Anthropic",
+      "status": "confirmed",
+      "id": "2026-12-17-08"
+    },
+    {
+      "date": "2026-12-16",
+      "tag": "Release",
+      "headline": "Google introduces Gemini Titanium, a cybersecurity model for approved defense partners",
+      "why": "Google says Titanium is available to approved partners through a new, more tightly governed Fairwind Beacon tier. Performance claims are Google's own.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google Blog",
+      "status": "claim",
+      "id": "2026-12-17-09"
+    },
     {
       "id": "2026-12-15-09",
       "date": "2026-12-15",
@@ -91,6 +181,16 @@
       "source": "Google DeepMind",
       "status": "claim",
       "id": "2026-12-16-08"
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "Policy",
+      "headline": "Reuters: NVIDIA told Chinese customers it is suspending shipments of several export-compliant AI chips",
+      "why": "Still no NVIDIA confirmation or denial found. Reuters cited two unnamed sources, and NVIDIA did not comment. Reported, not confirmed.",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+      "source": "CNBC (Reuters)",
+      "status": "reported",
+      "id": "2026-12-17-10"
     },
     {
       "id": "2026-12-14-08",
@@ -230,96 +330,6 @@
       "why": "The Friday close was up $5.44 from Thursday's $116.20. Premarket is $33.87 above the $83.00 IPO price. No new Anthropic filing is on EDGAR since Dec 1.",
       "url": "https://finance.yahoo.com/quote/ANT/",
       "source": "Yahoo Finance",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-10-07",
-      "date": "2026-12-10",
-      "tag": "Policy",
-      "headline": "House calendar lists Huang's closed House Intelligence hearing today at 2:00 PM",
-      "why": "The official House committee calendar lists the closed hearing, Foreign CI Threats to Advanced U.S. Technology Companies, at 2:00 PM on Thursday, Dec 10.",
-      "url": "https://docs.house.gov/Committee/Calendar/ByDay.aspx?DayID=12102026",
-      "source": "U.S. House committee calendar",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-11-01",
-      "date": "2026-12-10",
-      "tag": "Policy",
-      "headline": "Huang at House Intelligence: chair says he was disappointed Huang could not answer some questions",
-      "why": "Crawford's official Dec 10 statement says the committee gathered new, important information and will assess possible impacts to U.S. national security.",
-      "url": "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/",
-      "source": "House Intelligence Committee",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-11-02",
-      "date": "2026-12-10",
-      "tag": "News",
-      "headline": "NVIDIA closes Thursday at $125.57, down 5.46%; premarket $126.50, up 0.74%, at 8:32 AM ET",
-      "why": "The Thursday close was down $7.25 from Wednesday's $132.82. New NVIDIA SEC filings since then are insider Form 4s and a Form 144, with no new 8-K.",
-      "url": "https://finance.yahoo.com/quote/NVDA/",
-      "source": "Yahoo Finance",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-11-03",
-      "date": "2026-12-10",
-      "tag": "News",
-      "headline": "Broadcom closes Thursday at $322.66, up 1.99% after earnings; premarket $327.13, up 1.39%, at 8:32 AM ET",
-      "why": "The Thursday close was up $6.29 from Wednesday's $316.37, the day after Broadcom reported AI chip revenue of $22.3 billion.",
-      "url": "https://finance.yahoo.com/quote/AVGO/",
-      "source": "Yahoo Finance",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-11-04",
-      "date": "2026-12-10",
-      "tag": "News",
-      "headline": "ANT closes Thursday at $116.20, down 1.92%, $33.20 above IPO; premarket $117.84, up 1.41%, at 8:31 AM ET",
-      "why": "The Thursday close was down $2.27 from Wednesday's $118.47. Premarket, as of 8:31 AM ET, is up $1.64 or 1.41%, and $34.84 above the $83 IPO price.",
-      "url": "https://finance.yahoo.com/quote/ANT/",
-      "source": "Yahoo Finance",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-11-05",
-      "date": "2026-12-10",
-      "tag": "Policy",
-      "headline": "Huang written testimony outlines compliance model where NVIDIA keeps ownership of cloud AI systems",
-      "why": "CNBC, citing a copy of the testimony, says NVIDIA would supply complete systems and keep ownership for their useful life, to track where each system is.",
-      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-      "source": "CNBC",
-      "status": "reported"
-    },
-    {
-      "id": "2026-12-11-07",
-      "date": "2026-12-10",
-      "tag": "Release",
-      "headline": "Google launches Gemini Transcribe 1 and Gemini Transcribe Live 1 speech-to-text models",
-      "why": "The official Google blog, dated Dec 10, says Live 1 is built for real-time voice agents and Transcribe 1 handles audio up to 8 hours, via the Gemini API.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "source": "Google Blog",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-14-02",
-      "date": "2026-12-10",
-      "tag": "Labs",
-      "headline": "Missed Friday: Anthropic updates its risk report; AI R&D risk now \"uncertain\", next pretraining delayed",
-      "why": "Dec 10 post: misalignment risk still \"low\" but higher; AI R&D risk now \"uncertain\"; pretraining for its next frontier model delayed until January.",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "source": "Anthropic",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-14-06",
-      "date": "2026-12-10",
-      "tag": "Policy",
-      "headline": "Huang at House Intelligence: chair says he was disappointed Huang could not answer some questions",
-      "why": "Crawford's official Dec 10 statement says the committee gathered new, important information and will assess possible impacts to U.S. national security.",
-      "url": "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/",
-      "source": "House Intelligence Committee",
       "status": "confirmed"
     }
   ]

@@ -1,153 +1,174 @@
 {
   "schema": "ai-tape-v1",
-  "asOf": "2026-12-16T08:40:00-05:00",
+  "asOf": "2026-12-17T08:40:00-05:00",
   "cadence": "morning",
-  "hook": "Oracle jumped 9.86% on Tuesday after its results, while NVIDIA fell 3.56% to its lowest close in over a year after a Reuters report that it halted some China chip shipments.",
+  "hook": "Chip stocks rallied Wednesday after Beijing said Trump was willing to export more chips to China, with NVIDIA up 3.41% and Micron up 7.87% ahead of earnings tonight.",
   "door": "/ai",
   "essayWorthy": false,
   "chronicleWorthy": false,
   "ticker": [
     {
-      "date": "2026-12-15",
-      "tag": "News",
-      "line": "Oracle closes Tuesday at $108.32, up 9.86% after results; premarket $111.00, up 2.45%, at 8:35 AM ET",
-      "url": "https://finance.yahoo.com/quote/ORCL/"
-    },
-    {
-      "date": "2026-12-15",
+      "date": "2026-12-17",
       "tag": "Policy",
-      "line": "Reuters: NVIDIA told Chinese customers it is suspending shipments of several export-compliant AI chips",
-      "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+      "line": "Lutnick testifies to Senate Banking today at 9:00 AM ET in \"Oversight of U.S. Export Controls\"",
+      "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
     },
     {
-      "date": "2026-12-15",
-      "tag": "Release",
-      "line": "Google DeepMind releases Gemini Decision 2, its latest decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+      "date": "2026-12-16",
+      "tag": "News",
+      "line": "NVIDIA closes Wednesday at $123.28, up 3.41%; premarket $129.15, up 4.76%, at 8:31 AM ET",
+      "url": "https://finance.yahoo.com/quote/NVDA/"
+    },
+    {
+      "date": "2026-12-16",
+      "tag": "News",
+      "line": "Micron closes Wednesday at $801.79, up 7.87%, ahead of earnings tonight; premarket up 0.83%",
+      "url": "https://finance.yahoo.com/quote/MU/"
     }
   ],
   "calendar": [
-    "Thu 17 Dec 2026. Commerce Secretary Lutnick testifies before Senate Banking at 9:00 AM ET, per Morningstar (Dow Jones).",
-    "Thu 17 Dec 2026. Micron holds its fiscal first-quarter earnings call at 2:30 p.m. Mountain (4:30 PM ET), per Micron's Nov 19 release.",
+    "Thu 17 Dec 2026, 9:00 AM ET. Commerce Secretary Lutnick testifies before Senate Banking in \"Oversight of U.S. Export Controls,\" per the committee's hearing page.",
+    "Thu 17 Dec 2026, 4:30 PM ET. Micron holds its fiscal first-quarter earnings call, per Micron's Nov 19 release.",
     "Fri 1 Jan 2027. New York RAISE Act registration deadline for large frontier developers.",
     "Thu 14 Jan 2027. OpenAI says ChatGPT Enterprise billing for dots begins, after a no-additional-charge trial through 13 Jan."
   ],
   "watch": [
-    "Lutnick's Senate Banking testimony on Thursday and any Commerce answer to the senators' letter.",
-    "Whether NVIDIA confirms the China shipment halt and says how long it lasts.",
-    "NVIDIA's stock after Tuesday's low close, and Oracle's follow-through after the results."
+    "What Lutnick says about NVIDIA licenses, Megaspeed and the four senators' letter.",
+    "Micron's results and guidance tonight, including HBM and memory pricing.",
+    "Whether NVIDIA confirms or denies the reported halt to some China chip shipments."
   ],
   "sources": [
+    "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
     "https://finance.yahoo.com/quote/NVDA/",
     "https://finance.yahoo.com/quote/AVGO/",
     "https://finance.yahoo.com/quote/ANT/",
     "https://finance.yahoo.com/quote/ORCL/",
+    "https://finance.yahoo.com/quote/MU/",
+    "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
     "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
-    "https://www.kennedy.senate.gov/2026/12/15/kennedy-bipartisan-banking-committee-members-call-on-lutnick-to-address-diversion-of-advanced-ai-chips/",
-    "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-    "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-    "https://www.kaggle.com/benchmarks/deepmind/hfe",
+    "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026"
   ],
   "chatPosted": false,
   "feed": [
     {
-      "date": "2026-12-15",
-      "tag": "News",
-      "headline": "Oracle closes Tuesday at $108.32, up 9.86% after results; premarket $111.00, up 2.45%, at 8:35 AM ET",
-      "why": "The close was up $9.72 from Monday's $98.60, the first full session after fiscal Q2 results. Premarket math is off: $111.00 minus $2.65 is $108.35.",
-      "url": "https://finance.yahoo.com/quote/ORCL/",
-      "source": "Yahoo Finance",
+      "date": "2026-12-17",
+      "tag": "Policy",
+      "headline": "Lutnick testifies to Senate Banking today at 9:00 AM ET in \"Oversight of U.S. Export Controls\"",
+      "why": "The committee page lists Lutnick as the only witness. No prepared testimony was posted on the page when checked this morning.",
+      "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
+      "source": "Senate Banking Committee",
       "status": "confirmed",
-      "id": "2026-12-16-01"
+      "id": "2026-12-17-01"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "tag": "News",
-      "headline": "NVIDIA closes Tuesday at $119.22, down 3.56%; premarket $121.41, up 1.84%, at 8:35 AM ET",
-      "why": "The close was down $4.40 from Monday's $123.62. Press calls it NVIDIA's lowest close since May 2025. No new NVIDIA SEC filing since the Dec 14 Form 144.",
+      "headline": "NVIDIA closes Wednesday at $123.28, up 3.41%; premarket $129.15, up 4.76%, at 8:31 AM ET",
+      "why": "The close was up $4.06 from Tuesday's $119.22. New NVIDIA SEC filing: one insider Form 4 on Dec 16. No new 8-K.",
       "url": "https://finance.yahoo.com/quote/NVDA/",
       "source": "Yahoo Finance",
       "status": "confirmed",
-      "id": "2026-12-16-02"
+      "id": "2026-12-17-02"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "tag": "News",
-      "headline": "Broadcom closes Tuesday at $349.95, up 0.53%; premarket $361.10, up 3.19%, at 8:35 AM ET",
-      "why": "The close was up $1.83 from Monday's $348.12. Premarket is up $11.15 from Tuesday's close.",
+      "headline": "Broadcom closes Wednesday at $360.68, up 3.07%; premarket $367.00, up 1.75%, at 8:31 AM ET",
+      "why": "The close was up $10.73 from Tuesday's $349.95. Premarket is up $6.32 from Wednesday's close.",
       "url": "https://finance.yahoo.com/quote/AVGO/",
       "source": "Yahoo Finance",
       "status": "confirmed",
-      "id": "2026-12-16-03"
+      "id": "2026-12-17-03"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "tag": "News",
-      "headline": "ANT closes Tuesday at $129.22, up 4.88%, $46.22 above IPO; premarket $134.47, up 4.06%, at 8:35 AM ET",
-      "why": "The close was up $6.01 from Monday's $123.21. Premarket is $51.47 above the $83.00 IPO price. No new Anthropic filing is on EDGAR since Dec 1.",
+      "headline": "ANT closes Wednesday at $131.40, up 1.69%, $48.40 above IPO; premarket $134.80, up 2.59%, at 8:31 AM ET",
+      "why": "The close was up $2.18 from Tuesday's $129.22. Premarket is $51.80 above the $83.00 IPO price. No new Anthropic filing is on EDGAR since Dec 1.",
       "url": "https://finance.yahoo.com/quote/ANT/",
       "source": "Yahoo Finance",
       "status": "confirmed",
-      "id": "2026-12-16-04"
+      "id": "2026-12-17-04"
+    },
+    {
+      "date": "2026-12-16",
+      "tag": "News",
+      "headline": "Oracle closes Wednesday at $112.42, up 3.79%; premarket $115.93, up 3.12%, at 8:31 AM ET",
+      "why": "The close was up $4.10 from Tuesday's $108.32, a second straight gain after fiscal Q2 results. Premarket is up $3.51.",
+      "url": "https://finance.yahoo.com/quote/ORCL/",
+      "source": "Yahoo Finance",
+      "status": "confirmed",
+      "id": "2026-12-17-05"
+    },
+    {
+      "date": "2026-12-16",
+      "tag": "News",
+      "headline": "Micron closes Wednesday at $801.79, up 7.87%, ahead of earnings tonight; premarket $808.43, up 0.83%",
+      "why": "The close was up $58.53 from Tuesday's $743.26. Micron reports fiscal Q1 results after the close, with the call at 4:30 PM ET.",
+      "url": "https://finance.yahoo.com/quote/MU/",
+      "source": "Yahoo Finance",
+      "status": "confirmed",
+      "id": "2026-12-17-06"
+    },
+    {
+      "date": "2026-12-16",
+      "tag": "Policy",
+      "headline": "China says both sides agreed to cooperate in the chip sector after a G20 dinner, per Yahoo Finance",
+      "why": "Yahoo says Chinese state media reported the agreement after a Trump-Xi dinner, with few details, and the White House had not released its own account.",
+      "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
+      "source": "Yahoo Finance",
+      "status": "reported",
+      "id": "2026-12-17-07"
+    },
+    {
+      "date": "2026-12-16",
+      "tag": "Labs",
+      "headline": "Anthropic works with Arm to bring its Model Hardware Standard to more devices, from sensors to robots",
+      "why": "Anthropic says MHS, in research preview, lets AI agents control devices from one interface with safety limits set for each device.",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "source": "Anthropic",
+      "status": "confirmed",
+      "id": "2026-12-17-08"
+    },
+    {
+      "date": "2026-12-16",
+      "tag": "Release",
+      "headline": "Google introduces Gemini Titanium, a cybersecurity model for approved defense partners",
+      "why": "Google says Titanium is available to approved partners through a new, more tightly governed Fairwind Beacon tier. Performance claims are Google's own.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google Blog",
+      "status": "claim",
+      "id": "2026-12-17-09"
     },
     {
       "date": "2026-12-15",
       "tag": "Policy",
       "headline": "Reuters: NVIDIA told Chinese customers it is suspending shipments of several export-compliant AI chips",
-      "why": "Reuters, via CNBC, cites two unnamed sources; the halt covers four products, including the L20, and NVIDIA did not comment. Reported, not confirmed.",
+      "why": "Still no NVIDIA confirmation or denial found. Reuters cited two unnamed sources, and NVIDIA did not comment. Reported, not confirmed.",
       "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
       "source": "CNBC (Reuters)",
       "status": "reported",
-      "id": "2026-12-16-05"
-    },
-    {
-      "date": "2026-12-15",
-      "tag": "Policy",
-      "headline": "Sen. Kennedy posts the four senators' letter asking Lutnick to act on AI chip diversion",
-      "why": "Kennedy's Dec 15 release quotes the letter on Commerce delays over Megaspeed. No public Commerce response to the Dec 14 letter was found.",
-      "url": "https://www.kennedy.senate.gov/2026/12/15/kennedy-bipartisan-banking-committee-members-call-on-lutnick-to-address-diversion-of-advanced-ai-chips/",
-      "source": "Sen. John Kennedy",
-      "status": "confirmed",
-      "id": "2026-12-16-06"
-    },
-    {
-      "date": "2026-12-15",
-      "tag": "Labs",
-      "headline": "Anthropic publishes policy principles for embedding independent evaluators in frontier AI companies",
-      "why": "Anthropic says it embedded a METR team, wants embedded evaluation required across the industry, and urges policymakers to pass such laws in 2027.",
-      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-      "source": "Anthropic",
-      "status": "confirmed",
-      "id": "2026-12-16-07"
-    },
-    {
-      "date": "2026-12-15",
-      "tag": "Release",
-      "headline": "Google DeepMind releases Gemini Decision 2, its latest decision model",
-      "why": "DeepMind says it runs faster than Gemini Decision 1 and is available in the Gemini Decisions API in Google AI Studio. Ranking claims are DeepMind's own.",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "source": "Google DeepMind",
-      "status": "claim",
-      "id": "2026-12-16-08"
+      "id": "2026-12-17-10"
     }
   ],
-  "updated": "2026-12-16T08:40:00-05:00",
-  "asOfLabel": "Wed 16 Dec · morning",
+  "updated": "2026-12-17T08:40:00-05:00",
+  "asOfLabel": "Thu 17 Dec · morning",
   "lines": [
     {
-      "tag": "News",
-      "text": "Oracle closes Tuesday at $108.32, up 9.86% after results; premarket $111.00, up 2.45%, at 8:35 AM ET"
-    },
-    {
       "tag": "Policy",
-      "text": "Reuters: NVIDIA told Chinese customers it is suspending shipments of several export-compliant AI chips"
+      "text": "Lutnick testifies to Senate Banking today at 9:00 AM ET in \"Oversight of U.S. Export Controls\""
     },
     {
-      "tag": "Release",
-      "text": "Google DeepMind releases Gemini Decision 2, its latest decision model"
+      "tag": "News",
+      "text": "NVIDIA closes Wednesday at $123.28, up 3.41%; premarket $129.15, up 4.76%, at 8:31 AM ET"
+    },
+    {
+      "tag": "News",
+      "text": "Micron closes Wednesday at $801.79, up 7.87%, ahead of earnings tonight; premarket up 0.83%"
     }
   ],
   "doorHref": "/ai",
-  "date": "2026-12-16"
+  "date": "2026-12-17"
 }
