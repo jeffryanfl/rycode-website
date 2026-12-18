@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-17T17:42:41-05:00",
-  "asOfLabel": "Thu 17 Dec · after-close",
+  "updated": "2026-12-18T16:20:00-05:00",
+  "asOfLabel": "Fri 18 Dec · after-close",
   "lines": [
     {
       "tag": "Tape",
-      "text": "S&P 7,196.60 (+3.19%), back above 7,037. Dow 48,973.79 (+2.21%), Nasdaq 24,420.18 (+4.14%)."
+      "text": "S&P 7,301.33 (+1.46%), Dow 49,574.63 (+1.23%), Nasdaq 24,888.18 (+1.92%). MU 806.37 (-6.2%)."
     },
     {
       "tag": "Rates",
-      "text": "Official CMT 2y 4.81 (+10bp) / 10y 4.99 (+9bp) / 30y 5.38 (+8bp). DXY 106.04 (-0.5%)."
+      "text": "Official CMT 2y 4.81 (0bp) / 10y 4.98 (-1bp) / 30y 5.37 (-1bp). DXY 106.43 (+0.4%)."
     },
     {
       "tag": "Oil",
-      "text": "WTI 80.64 (+2.9%). NVDA 137.77 (+11.8%). SMH 468.28 (+8.3%). MU 859.81 (+7.2%)."
+      "text": "WTI Feb 80.96 (+0.1%, provisional; CL=F rolled). ANT 155.07 (+12.8%). UMich 56.4."
     }
   ],
   "doorHref": "/economics",
-  "date": "2026-12-17"
+  "date": "2026-12-18"
 }
