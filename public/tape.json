@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T16:20:00-05:00",
-  "asOfLabel": "Fri 18 Dec · after-close",
+  "updated": "2026-12-18T17:42:50-05:00",
+  "asOfLabel": "Fri 18 Dec \u00b7 after-close",
   "lines": [
     {
       "tag": "Tape",
@@ -12,7 +12,7 @@
     },
     {
       "tag": "Oil",
-      "text": "WTI Feb 80.96 (+0.1%, provisional; CL=F rolled). ANT 155.07 (+12.8%). UMich 56.4."
+      "text": "WTI Feb 81.05 (+0.2%; CL=F rolled). ANT 155.07 (+12.8%). UMich 56.4."
     }
   ],
   "doorHref": "/economics",
