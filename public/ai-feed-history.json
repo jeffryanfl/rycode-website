@@ -1,6 +1,6 @@
 {
   "schema": "ai-feed-history-v1",
-  "updated": "2026-12-17T13:54:07.347Z",
+  "updated": "2026-12-18T13:49:39.889Z",
   "items": [
     {
       "date": "2026-12-17",
@@ -290,46 +290,6 @@
       "why": "The NeurIPS blog post, dated Dec 12, credits Hardt, Price, and Srebro for equality of opportunity and equalized odds, now core ideas in fairness.",
       "url": "https://blog.neurips.cc/2026/12/12/neurips-2026-test-of-time-paper-award/",
       "source": "NeurIPS Blog",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-14-01",
-      "date": "2026-12-11",
-      "tag": "Release",
-      "headline": "OpenAI launches GPT-6.3 Astra, its new flagship, on Friday afternoon",
-      "why": "OpenAI calls it its new flagship and adds persistent mode in Codex and the Responses API, which can work on one request for hours, sometimes more than a day.",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-14-03",
-      "date": "2026-12-11",
-      "tag": "News",
-      "headline": "Broadcom closes Friday at $350.80, up 8.72%; premarket $350.43, down 0.11%, at 8:30 AM ET",
-      "why": "The Friday close was up $28.14 from Thursday's $322.66, two days after Broadcom's earnings. Premarket is down $0.37 from the Friday close.",
-      "url": "https://finance.yahoo.com/quote/AVGO/",
-      "source": "Yahoo Finance",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-14-04",
-      "date": "2026-12-11",
-      "tag": "News",
-      "headline": "NVIDIA closes Friday at $127.53, up 1.56%; premarket $127.30, down 0.18%, at 8:30 AM ET",
-      "why": "The Friday close was up $1.96 from Thursday's $125.57. New NVIDIA SEC filings since then are five insider Form 4s on Dec 11, with no new 8-K.",
-      "url": "https://finance.yahoo.com/quote/NVDA/",
-      "source": "Yahoo Finance",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-14-05",
-      "date": "2026-12-11",
-      "tag": "News",
-      "headline": "ANT closes Friday at $121.64, up 4.68%, $38.64 above IPO; premarket $116.87, down 3.92%, at 8:30 AM ET",
-      "why": "The Friday close was up $5.44 from Thursday's $116.20. Premarket is $33.87 above the $83.00 IPO price. No new Anthropic filing is on EDGAR since Dec 1.",
-      "url": "https://finance.yahoo.com/quote/ANT/",
-      "source": "Yahoo Finance",
       "status": "confirmed"
     }
   ]
