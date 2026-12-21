@@ -17,6 +17,12 @@ const rows = [
     meta: ['gemini-4-argon · $2 / $10 per million tokens through 30 Nov 2026, then $4 / $20'],
   },
   {
+    href: '/ai/models/google/gemini-helium/',
+    title: 'Gemini Helium',
+    dek: 'Google’s fast Gemini model for high-volume coding and agentic work.',
+    meta: ['gemini-helium · $1.50 / $7.50 per million tokens · 1M'],
+  },
+  {
     href: '/ai/models/google/gemini-4-neon/',
     title: 'Gemini 4 Neon',
     dek: 'Google says Neon balances depth and efficiency, between Carbon and Hydrogen.',
@@ -25,13 +31,13 @@ const rows = [
   {
     href: '/ai/models/google/gemini-4-hydrogen/',
     title: 'Gemini 4 Hydrogen',
-    dek: 'Google says Hydrogen is built for rapid execution across diverse agentic workflows.',
+    dek: 'Archived. Replaced by Gemini Helium on 18 Dec 2026.',
     meta: ['gemini-4-hydrogen · $1.50 / $7.50 per million tokens'],
   },
   {
     href: '/ai/models/google/gemini-flash/',
     title: 'Gemini 3.8 Flash',
-    dek: 'Previous-generation Flash model. Google now recommends Gemini 4 Hydrogen.',
+    dek: 'Previous-generation Flash model. Google now recommends Gemini Helium.',
     meta: ['gemini-3.8-flash · $0.75 / $3.75 through 31 Dec 2026'],
   },
   {
@@ -68,7 +74,7 @@ const rows = [
 >
   <div class="ai-lab-head">
     <h1 class="ai-lab-title">Google</h1>
-    <p class="ai-lab-dek">Google DeepMind’s Gemini family: hosted multimodal models, plus a short door for open-weight Gemma 4. Current models are Gemini 4 Carbon (now available on the paid Gemini API, announced 28 October 2026), Gemini 4 Neon (introduced 18 November 2026), Gemini 4 Hydrogen (introduced 12 November 2026), Gemini 3.5 Flash-Lite, and the video model Gemini Omni 1.2 Flash. Gemini 4 Argon, which Google deprecated on 1 December 2026 in favor of Carbon, Gemini 3.8 Flash, which Google now calls its previous-generation Flash model, and Gemini 3.1 Pro Preview are in the archive.</p>
+    <p class="ai-lab-dek">Google DeepMind’s Gemini family: hosted multimodal models, plus a short door for open-weight Gemma 4. Current models include Gemini Helium (introduced 18 December 2026), Gemini 4 Carbon, Gemini 4 Neon, Gemini 3.5 Flash-Lite, and the video model Gemini Omni 1.2 Flash. Gemini 4 Hydrogen, Gemini 4 Argon, Gemini 3.8 Flash, and Gemini 3.1 Pro Preview are archived or previous-generation.</p>
   </div>
 
   <LabTable rows={rows} />
@@ -77,6 +83,10 @@ const rows = [
   <h2 class="ai-lab-lane">Products and features</h2>
   <p class="ai-lab-note">Google apps, product features, open specialty models, and Live API models. These sit outside the main model table above.</p>
   <ul class="ai-lab-note">
+    <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Nano Banana 3</a> (Google, 8 Dec 2026): image model with object isolation, layers, transparent backgrounds, and SVG output in Flow and the Gemini API.</li>
+    <li><a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/">Gemini agent</a> (Google, 14 Dec 2026): proactive consumer agent tab in the Gemini app; Helium is the default model from 18 Dec 2026.</li>
+    <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Gemini Titanium</a> (Google, 16 Dec 2026): cybersecurity model for approved Fairwind Beacon partners.</li>
+    <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">Gemini Live 1</a> and <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">Gemini Live Duplex 1</a> (Google, 16 Dec 2026): real-time voice models on the Live Interactions API; Duplex 1 sees, listens, and talks at once.</li>
     <li><a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/">MedGemma 2</a> (Google Research, 3 Dec 2026): open health model built on Gemma 4, with native medical tool calling, in a 26B mixture-of-experts (MoE) server size and an E4B edge size.</li>
     <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/">Gemini 4 Live</a> (Google, 2 Dec 2026): cuts time to first audio by over 3x versus Gemini 3.8 Live and adds optional high thinking, custom voice replication, and proactive video for developers. Rolling out in Google AI Studio and the Gemini Live API.</li>
     <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/">Gemini 4 Live Translate</a> (Google, 2 Dec 2026): live speech translation across more than 70 languages, with initial start time cut nearly in half versus the prior generation. Rolling out in Google AI Studio and the Gemini Live API.</li>

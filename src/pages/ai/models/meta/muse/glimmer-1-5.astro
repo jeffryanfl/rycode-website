@@ -1,0 +1,35 @@
+---
+import ModelFacts from '../../../../../components/ModelFacts.astro';
+import Layout from '../../../../../layouts/Layout.astro';
+import '../../../../../styles/ai.css';
+---
+
+<Layout
+  title="Muse Glimmer 1.5 - Meta - A.I. - Rycode"
+  description="Muse Glimmer 1.5 is Meta’s 30B Apache 2.0 multimodal model for local agentic coding, released 18 December 2026."
+  variant="ai"
+>
+  <article class="ai-model">
+    <p class="ai-model-kicker">Meta · Muse</p>
+    <h1 class="ai-model-title">Muse Glimmer 1.5</h1>
+    <p class="ai-model-dek">Muse Glimmer 1.5 is Meta’s 30-billion-parameter dense multimodal model for agentic coding and local deployment, released 18 December 2026 under Apache License 2.0. Meta says it keeps the same efficient architecture as <a href="/ai/models/meta/muse/glimmer/">Muse Glimmer</a> while delivering much stronger agentic and coding capability on a single consumer GPU (<a href="https://research.meta.ai/blog/muse-glimmer-1-5">Muse Glimmer 1.5</a> [1]). Weights are on Hugging Face as <code>meta-models/Muse-Glimmer-1.5-30B</code> [1][2].</p>
+    <hr class="ai-model-rule" />
+    <ModelFacts />
+    <h2 class="ai-model-section">Training</h2>
+    <p>The Hugging Face model card lists a knowledge cutoff of 28 February 2026 and multimodal training data from publicly available sources, third parties, and Meta products [2]. Full dataset mix and training FLOPs are not published on the pages cited here.</p>
+    <h2 class="ai-model-section">Inference</h2>
+    <p>Text, image, and video in; text out. Meta documents controllable reasoning effort from low through xhigh, 1M+ context with quantized KV-cache options, and runtimes including llama.cpp, ExecuTorch, vLLM, and SGLang [1][2]. Audio input and output are not supported [2].</p>
+    <h2 class="ai-model-section">Context</h2>
+    <p>Meta and the model card describe 1M+ token context with extended-context training for long coding and agent workflows [1][2]. Meta publishes INT4 and NVFP4 quantized checkpoints aimed at about 22 GB device memory for shorter contexts [1].</p>
+    <h2 class="ai-model-section">Benchmarking</h2>
+    <p>Artificial Analysis scores Muse Glimmer 1.5 31 on its Intelligence Index v5.1 at xhigh effort, fetched 21 December 2026, the highest score among open-weight models under 40B parameters on that index at the time of fetch [3]. Meta’s blog table lists agentic and coding benchmarks; those are Meta’s claims [1].</p>
+    <h2 class="ai-model-section">Access</h2>
+    <p>Hugging Face: <code>meta-models/Muse-Glimmer-1.5-30B</code> plus quantized and drafter variants per Meta’s release post [1]. Apache 2.0.</p>
+    <h2 class="ai-model-section">Sources</h2>
+    <ol class="ai-model-sources">
+      <li><a href="https://research.meta.ai/blog/muse-glimmer-1-5">Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models</a> (Meta, 18 Dec 2026)</li>
+      <li><a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B">Muse-Glimmer-1.5-30B</a> (Hugging Face model card)</li>
+      <li><a href="https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5">Meta's Muse Glimmer 1.5</a> (Artificial Analysis, 18 Dec 2026)</li>
+    </ol>
+  </article>
+</Layout>
