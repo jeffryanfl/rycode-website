@@ -1,0 +1,87 @@
+---
+import ModelFacts from '../../../../components/ModelFacts.astro';
+import Layout from '../../../../layouts/Layout.astro';
+import '../../../../styles/ai.css';
+---
+
+<Layout
+  title="Claude Opus 5.6 - A.I. - Rycode"
+  description="Claude Opus 5.6 is Anthropic’s Opus flagship for agents, coding, and research, released 21 December 2026 at $4 input and $20 output per million tokens."
+  variant="ai"
+>
+  <article class="ai-model">
+    <p class="ai-model-kicker">Frontier models</p>
+    <h1 class="ai-model-title">Claude Opus 5.6</h1>
+    <p class="ai-model-dek">Claude Opus 5.6 is Anthropic’s Opus flagship for agentic coding, computer use, research, and long professional work, released 21 December 2026, per <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Claude Opus 5.6 and Claude Sonnet 5.6</a>. It succeeds <a href="/ai/models/anthropic/claude-opus-5-5/">Claude Opus 5.5</a> at the same list price. The API id is <code>claude-opus-5-6</code>. Token prices are $4 input and $20 output per million, with 5-minute cache reads at $0.20 and cache writes at $5 per million. Context is 1 million tokens for text and image input.</p>
+    <hr class="ai-model-rule" />
+    <ModelFacts />
+    <h2 class="ai-model-section">Training</h2>
+    <p>Parameter count, training FLOPs, and the full post-training recipe are not published on the announce page or Claude Opus product pages used here. Anthropic’s <a href="https://www.anthropic.com/claude/opus">Claude Opus</a> lineup page and the <a href="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6">changelog</a> are the primary sources for release facts on this page.</p>
+    <h2 class="ai-model-section">Inference</h2>
+    <p>Thinking is always on; API requests that try to disable thinking error. Effort supports <code>low</code>, <code>medium</code>, <code>high</code>, <code>xhigh</code>, and <code>max</code>. Anthropic documents preserved and summarized thinking: full thinking is retained for the account that created it, while thinking summaries no longer stream. Structured outputs no longer guarantee a JSON schema match; callers should validate outputs. Fast mode on Google Cloud promises up to 2.5× speed at $8 input and $40 output per million tokens and is coming soon to the Claude Platform.</p>
+    <h2 class="ai-model-section">Context</h2>
+    <p>Context window is 1 million tokens. Inputs are text and images. Output is text. Anthropic reports a major upgrade in vision and spatial reasoning versus Opus 5.5.</p>
+    <h2 class="ai-model-section">Methods</h2>
+    <p>Opus 5.6 ships with stronger safeguards across biology, cybersecurity, cryptography, and frontier LLM-pretraining misuse. Anthropic says some riskier requests may be redirected to earlier models while policies stabilize. <strong>Claude 3D Builds</strong> is a new artifact type for generating, refining, and exporting 3D models for CAD or 3D printing, rolling out with this release. Opus 5.6 is also rolling out in <a href="/ai/agents/claude-duet/">Claude Duet</a>.</p>
+    <h2 class="ai-model-section">Benchmarking</h2>
+    <p>Independent Artificial Analysis Intelligence Index v5.1 (not a lab announce score): Claude Opus 5.6 (max effort) scores <strong>65</strong> on Intelligence Index v5.1 (<a href="https://artificialanalysis.ai/models/claude-opus-5-6">AA model page</a>, fetched 21 Dec 2026). That is +3 over Claude Fable 5.2 at 62 and +10 over Opus 5.5 at 55 on the same index. This is the aaIndex cell on <a href="/ai/#aiBench">#aiBench</a>. Do not paste Index into coding-bench or agent-bench cells below.</p>
+    <p>Numbers in the table mix Artificial Analysis and Anthropic primary scores named in the sources. AA and Anthropic often use different harnesses or versions; each column header names the source.</p>
+    <div class="ai-model-table-wrap">
+      <table class="ai-model-table ai-model-table--prose">
+        <thead>
+          <tr>
+            <th scope="col">Eval</th>
+            <th scope="col">Opus 5.6</th>
+            <th scope="col">Opus 5.5</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Terminal-Bench 4.1 (AA)</td><td>73.0%</td><td>-</td></tr>
+          <tr><td>FrontierCode-AA 2.0 (AA)</td><td>51%</td><td>-</td></tr>
+          <tr><td>FrontierCode 2.0 Main (Anthropic, xhigh)</td><td>57.6%</td><td>-</td></tr>
+          <tr><td>AutomationBench-AA 1.5 (AA)</td><td>92%</td><td>-</td></tr>
+          <tr><td>AutomationBench 1.5 (Anthropic)</td><td>63.0%</td><td>-</td></tr>
+          <tr><td>Terminal-Bench-Science (AA)</td><td>78%</td><td>-</td></tr>
+          <tr><td>Terminal-Bench-Science (Anthropic)</td><td>79.3%</td><td>-</td></tr>
+          <tr><td>FrontierPhysics (AA)</td><td>34%</td><td>24%</td></tr>
+          <tr><td>Harvey LAB 2.0 Elo</td><td>2219</td><td>-</td></tr>
+          <tr><td>HealthBench Professional</td><td>76.7%</td><td>-</td></tr>
+          <tr><td>BenchCAD 2.1</td><td>91.4%</td><td>-</td></tr>
+          <tr><td>AA Coding Agent Index (Claude Code)</td><td>60</td><td>-</td></tr>
+          <tr><td>AA-Briefcase Elo</td><td>1758</td><td>1789</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>AA reports Opus 5.6 (xhigh) ties Fable 5.2 (max) at 62 on Index v5.1 at roughly 10% of Fable’s cost per task ($3.35 vs $32.63). Opus 5.6 (low) scores 59 on the Index, ahead of Opus 5.5 (max) at 55. AA-Briefcase for Opus 5.6 is below Opus 5.5; treat Briefcase and GDP-style office evals separately from the Intelligence Index.</p>
+    <h2 class="ai-model-section">Access and pricing</h2>
+    <div class="ai-model-table-wrap">
+      <table class="ai-model-table">
+        <thead>
+          <tr>
+            <th scope="col"></th>
+            <th scope="col">Opus 5.6</th>
+            <th scope="col">Opus 5.5</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Input / MTok</td><td>$4</td><td>$4</td></tr>
+          <tr><td>Output / MTok</td><td>$20</td><td>$20</td></tr>
+          <tr><td>5m cache read / MTok</td><td>$0.20</td><td>$0.20</td></tr>
+          <tr><td>5m cache write / MTok</td><td>$5</td><td>$5</td></tr>
+          <tr><td>Fast mode in / out / MTok</td><td>$8 / $40</td><td>$8 / $40</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Available on Claude Platform, Claude Code, Claude Duet, AWS, Google Cloud, and Microsoft Foundry per the announce and changelog.</p>
+    <h2 class="ai-model-section">Hardware</h2>
+    <p>Anthropic trains and runs Claude on AWS Trainium, Google TPUs, and NVIDIA GPUs. Per-SKU serving silicon for Opus 5.6 is not published.</p>
+    <h2 class="ai-model-section">Sources</h2>
+    <ul class="ai-model-sources">
+      <li><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Claude Opus 5.6 and Claude Sonnet 5.6</a> (Anthropic)</li>
+      <li><a href="https://www.anthropic.com/claude/opus">Claude Opus</a> (Anthropic)</li>
+      <li><a href="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6">Changelog: Claude Opus 5.6 and Claude Sonnet 5.6</a></li>
+      <li><a href="https://artificialanalysis.ai/models/claude-opus-5-6">Claude Opus 5.6</a> (Artificial Analysis, secondary)</li>
+      <li><a href="https://x.com/ArtificialAnlys/status/2135099271913594881">Artificial Analysis on Opus 5.6 and Sonnet 5.6</a> (secondary)</li>
+    </ul>
+  </article>
+</Layout>

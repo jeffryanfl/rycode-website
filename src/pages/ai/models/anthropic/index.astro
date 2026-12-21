@@ -5,16 +5,28 @@ import '../../../../styles/ai.css';
 
 const rows = [
   {
+    href: '/ai/models/anthropic/claude-opus-5-6/',
+    title: 'Claude Opus 5.6',
+    dek: 'Opus flagship, released 21 Dec 2026.',
+    meta: ['1M · thinking always on · $4/$20 · claude-opus-5-6'],
+  },
+  {
+    href: '/ai/models/anthropic/claude-sonnet-5-6/',
+    title: 'Claude Sonnet 5.6',
+    dek: 'Default on Claude Free; mid-tier Claude.',
+    meta: ['1M · thinking always on · $2/$10 · claude-sonnet-5-6'],
+  },
+  {
     href: '/ai/models/anthropic/claude-opus-5-5/',
     title: 'Claude Opus 5.5',
-    dek: 'First Claude 5.5 model.',
-    meta: ['1M · 128K · $4/$20 · adaptive · claude-opus-5-5'],
+    dek: 'Prior Opus. Anthropic now recommends Opus 5.6.',
+    meta: ['1M · 128K · $4/$20 · claude-opus-5-5'],
   },
   {
     href: '/ai/models/anthropic/claude-sonnet-5-5/',
     title: 'Claude Sonnet 5.5',
-    dek: 'Second Claude 5.5 model.',
-    meta: ['1M · 128K · $2/$10 · adaptive · claude-sonnet-5-5'],
+    dek: 'Prior Sonnet. Anthropic now recommends Sonnet 5.6.',
+    meta: ['1M · 128K · $2/$10 · claude-sonnet-5-5'],
   },
   {
     href: '/ai/models/anthropic/claude-haiku-5-5/',
@@ -67,12 +79,12 @@ const rows = [
 
 <Layout
   title="Anthropic - A.I. - Rycode"
-  description="Claude frontier lineup"
+  description="Claude Opus 5.6 and Sonnet 5.6 are the current Opus and Sonnet frontiers, released 21 December 2026."
   variant="ai"
 >
   <div class="ai-lab-head">
     <h1 class="ai-lab-title">Anthropic</h1>
-    <p class="ai-lab-dek">Claude frontier lineup</p>
+    <p class="ai-lab-dek">Claude Opus 5.6 and Sonnet 5.6 lead the lineup as of 21 December 2026. Older 5.5 models sit in the <a href="/ai/models/archive/">archive</a>.</p>
   </div>
 
   <LabTable rows={rows} />
@@ -80,6 +92,7 @@ const rows = [
   <h2 class="ai-lab-lane">Products and features</h2>
   <p class="ai-lab-note">Apps and agents from Anthropic. They run on Claude but are not API models.</p>
   <ul class="ai-lab-note">
+    <li><strong>Claude 3D Builds</strong> (21 Dec 2026): artifact type for generating, refining, and exporting 3D models for CAD or 3D printing.</li>
     <li><a href="/ai/agents/claude-duet/">Claude Duet</a>: always-on personal agent research preview.</li>
     <li><a href="https://claude.com/resources/articles/introducing-claude-ship">Claude Ship</a>: a developer suite in beta on Claude Team and Enterprise plans for GitHub repositories. It includes Code Review, which is generally available, and two beta agents: PR Steward, which works on failing checks, merge conflicts, and review feedback, and Claude Approvals, which can approve routine changes when a team's policy allows it.</li>
   </ul>

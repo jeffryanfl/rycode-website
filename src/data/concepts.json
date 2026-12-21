@@ -38,6 +38,8 @@
       "label": "Frontier pricing",
       "blurb": "What a closed lab charges for tokens, and how an open-weight price pulls that number down.",
       "articles": [
+        "/ai/models/anthropic/claude-opus-5-6/",
+        "/ai/models/anthropic/claude-sonnet-5-6/",
         "/ai/models/anthropic/claude-opus-5-5/",
         "/ai/models/anthropic/claude-sonnet-5-5/",
         "/ai/models/anthropic/claude-haiku-5-5/",
@@ -103,6 +105,8 @@
         "/ai/models/openai/gpt-6-cyber/",
         "/ai/models/openai/gpt-6-astra/",
         "/ai/models/openai/gpt-6.1-terra/",
+        "/ai/models/anthropic/claude-opus-5-6/",
+        "/ai/models/anthropic/claude-sonnet-5-6/",
         "/ai/models/anthropic/claude-opus-5-5/",
         "/ai/models/anthropic/claude-sonnet-5-5/",
         "/ai/models/anthropic/claude-haiku-5-5/",
@@ -300,6 +304,8 @@
       "label": "Model releases",
       "blurb": "The models and product surfaces the labs have shipped, and what each one is for.",
       "articles": [
+        "/ai/models/anthropic/claude-opus-5-6/",
+        "/ai/models/anthropic/claude-sonnet-5-6/",
         "/ai/models/anthropic/claude-opus-5-5/",
         "/ai/models/anthropic/claude-sonnet-5-5/",
         "/ai/models/anthropic/claude-haiku-5-5/",

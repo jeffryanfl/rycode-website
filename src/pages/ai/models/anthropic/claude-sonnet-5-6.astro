@@ -1,0 +1,81 @@
+---
+import ModelFacts from '../../../../components/ModelFacts.astro';
+import Layout from '../../../../layouts/Layout.astro';
+import '../../../../styles/ai.css';
+---
+
+<Layout
+  title="Claude Sonnet 5.6 - A.I. - Rycode"
+  description="Claude Sonnet 5.6 is Anthropic’s mid-tier Claude model and the new default on Claude Free, released 21 December 2026 at $2 input and $10 output per million tokens."
+  variant="ai"
+>
+  <article class="ai-model">
+    <p class="ai-model-kicker">Frontier models</p>
+    <h1 class="ai-model-title">Claude Sonnet 5.6</h1>
+    <p class="ai-model-dek">Claude Sonnet 5.6 is Anthropic’s faster mid-tier Claude model, released 21 December 2026, per <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Claude Opus 5.6 and Claude Sonnet 5.6</a>. It succeeds <a href="/ai/models/anthropic/claude-sonnet-5-5/">Claude Sonnet 5.5</a> at the same list price and becomes the default model on the Claude Free plan. The API id is <code>claude-sonnet-5-6</code>. Token prices are $2 input and $10 output per million, with 5-minute cache reads at $0.10 and cache writes at $2.50 per million. Context is 1 million tokens.</p>
+    <hr class="ai-model-rule" />
+    <ModelFacts />
+    <h2 class="ai-model-section">Training</h2>
+    <p>Parameter count, training FLOPs, and the full post-training recipe are not published on the announce page or Claude Sonnet product pages used here. Anthropic’s <a href="https://www.anthropic.com/claude/sonnet">Claude Sonnet</a> lineup page and the <a href="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6">changelog</a> are the primary sources for release facts on this page.</p>
+    <h2 class="ai-model-section">Inference</h2>
+    <p>Thinking is always on; API requests that try to disable thinking error. Effort supports <code>low</code>, <code>medium</code>, <code>high</code>, <code>xhigh</code>, and <code>max</code>. Anthropic documents preserved and summarized thinking with the same no-streaming rule for summaries as Opus 5.6. Structured outputs no longer guarantee a JSON schema match.</p>
+    <h2 class="ai-model-section">Context</h2>
+    <p>Context window is 1 million tokens. Inputs are text and images. Output is text.</p>
+    <h2 class="ai-model-section">Methods</h2>
+    <p>Sonnet 5.6 is the everyday complement to Opus 5.6: paid Claude plans, Claude Code, Claude Duet, Claude Platform, AWS, Google Cloud, and Microsoft Foundry. Safeguards tighten versus Sonnet 5.5 in the same policy areas as Opus 5.6. <strong>Claude 3D Builds</strong> rolls out with this release for generating and exporting 3D models.</p>
+    <h2 class="ai-model-section">Benchmarking</h2>
+    <p>Independent Artificial Analysis Intelligence Index v5.1 (not a lab announce score): Claude Sonnet 5.6 (max effort) scores <strong>59</strong> on Intelligence Index v5.1 (<a href="https://artificialanalysis.ai/models/claude-sonnet-5-6">AA model page</a>, fetched 21 Dec 2026). That ties Gemini 4 Neon at 59, is +7 over Sonnet 5.5 at 52, and is +4 over Opus 5.5 at 55. This is the aaIndex cell on <a href="/ai/#aiBench">#aiBench</a>.</p>
+    <p>AA reports Sonnet 5.6 (xhigh) at 57 with about $2.80 cost per task versus Opus 5.5 (max) at $12.22, and Sonnet 5.6 (high) at 54 with about $1.40 per task. Numbers below are Anthropic and AA primary scores from the release sources.</p>
+    <div class="ai-model-table-wrap">
+      <table class="ai-model-table ai-model-table--prose">
+        <thead>
+          <tr>
+            <th scope="col">Eval</th>
+            <th scope="col">Sonnet 5.6</th>
+            <th scope="col">Sonnet 5.5</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>FrontierCode 2.0 Main (Anthropic, xhigh)</td><td>52.1%</td><td>-</td></tr>
+          <tr><td>Terminal-Bench 4.1</td><td>67.9%</td><td>-</td></tr>
+          <tr><td>Terminal-Bench-Science 0.1</td><td>74.9%</td><td>-</td></tr>
+          <tr><td>Harvey LAB 2.0 Elo</td><td>2109</td><td>-</td></tr>
+          <tr><td>AutomationBench 1.5 (Anthropic)</td><td>50.0%</td><td>-</td></tr>
+          <tr><td>HealthBench Professional</td><td>76.1%</td><td>-</td></tr>
+          <tr><td>BenchCAD 2.1</td><td>82.0%</td><td>-</td></tr>
+          <tr><td>AA Coding Agent Index (Claude Code)</td><td>57</td><td>-</td></tr>
+          <tr><td>AA-Briefcase Elo</td><td>1732</td><td>1804</td></tr>
+          <tr><td>GDP.pdf (AA)</td><td>39%</td><td>44%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>AA-Briefcase and GDP.pdf moved down versus Sonnet 5.5 even as the Intelligence Index rose; office-document evals are not the same as the Index composite.</p>
+    <h2 class="ai-model-section">Access and pricing</h2>
+    <div class="ai-model-table-wrap">
+      <table class="ai-model-table">
+        <thead>
+          <tr>
+            <th scope="col"></th>
+            <th scope="col">Sonnet 5.6</th>
+            <th scope="col">Sonnet 5.5</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Input / MTok</td><td>$2</td><td>$2</td></tr>
+          <tr><td>Output / MTok</td><td>$10</td><td>$10</td></tr>
+          <tr><td>5m cache read / MTok</td><td>$0.10</td><td>$0.10</td></tr>
+          <tr><td>5m cache write / MTok</td><td>$2.50</td><td>$2.50</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Default on Claude Free; also on paid Claude plans, Claude Code, Claude Duet, Claude Platform, AWS, Google Cloud, and Microsoft Foundry.</p>
+    <h2 class="ai-model-section">Sources</h2>
+    <ul class="ai-model-sources">
+      <li><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Claude Opus 5.6 and Claude Sonnet 5.6</a> (Anthropic)</li>
+      <li><a href="https://www.anthropic.com/claude/sonnet">Claude Sonnet</a> (Anthropic)</li>
+      <li><a href="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6">Changelog: Claude Opus 5.6 and Claude Sonnet 5.6</a></li>
+      <li><a href="https://artificialanalysis.ai/models/claude-sonnet-5-6">Claude Sonnet 5.6</a> (Artificial Analysis, secondary)</li>
+      <li><a href="https://x.com/ArtificialAnlys/status/2135099271913594881">Artificial Analysis on Opus 5.6 and Sonnet 5.6</a> (secondary)</li>
+    </ul>
+  </article>
+</Layout>

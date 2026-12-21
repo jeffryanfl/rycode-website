@@ -13,7 +13,7 @@
       "lastChecked": "22 Oct 2026",
       "updated": "22 Oct 2026",
       "compare": {
-        "underlyingModels": "Claude Opus 5.5 (fixed)",
+        "underlyingModels": "Claude Opus 5.6 (fixed)",
         "modalities": "In: text, voice messages. Out: text, files",
         "whereRuns": "iOS, Android, claude.ai; cloud VM",
         "price": "US Pro and Max, no extra cost in preview"
@@ -58,7 +58,7 @@
           "label": "Underlying models",
           "parts": [
             {
-              "text": "Claude Opus 5.5 for all work. You cannot choose a model; Duet decides how much effort a job needs.",
+              "text": "Claude Opus 5.6 for all work. You cannot choose a model; Duet decides how much effort a job needs.",
               "sourceKey": "D2"
             }
           ]
