@@ -1,7 +1,87 @@
 {
   "schema": "ai-feed-history-v1",
-  "updated": "2026-12-18T13:49:39.889Z",
+  "updated": "2026-12-21T13:49:15.083Z",
   "items": [
+    {
+      "date": "2026-12-20",
+      "tag": "Policy",
+      "headline": "Senate passes Export Controls Modernization Act by unanimous consent early Sunday; House to vote Monday",
+      "why": "Roll Call says the House package needs a two-thirds majority under suspension of the rules. Engadget says it would require chipmakers to track chip locations.",
+      "url": "https://www.rollcall.com/2026/12/21/this-week-house-seeks-to-wrap-up-its-year-with-curbs-on-chip-exports-to-china/",
+      "source": "Roll Call",
+      "status": "reported",
+      "id": "2026-12-21-04"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "News",
+      "headline": "ANT closes Friday at $155.07, up 12.78%, a record, ahead of Nasdaq-100 entry; premarket down 1.95%",
+      "why": "The close was up $17.57 from Thursday's $137.50, $72.07 above the $83 IPO price. Press ties the jump to index funds buying before today's entry.",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "source": "Yahoo Finance",
+      "status": "confirmed",
+      "id": "2026-12-21-01"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "News",
+      "headline": "Micron closes Friday at $806.37, down 6.22% after earnings; premarket $802.08, down 0.53%, at 8:32 AM ET",
+      "why": "The close was down $53.44 from Thursday's $859.81, the first session after Micron's record fiscal Q1 results and higher guidance.",
+      "url": "https://finance.yahoo.com/quote/MU/",
+      "source": "Yahoo Finance",
+      "status": "confirmed",
+      "id": "2026-12-21-02"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "News",
+      "headline": "NVIDIA closes Friday at $141.22, up 2.50%; premarket $143.52, up 1.63%, at 8:32 AM ET",
+      "why": "The close was up $3.45 from Thursday's $137.77. No new NVIDIA SEC filing since the Dec 16 Form 4, and no new 8-K.",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "source": "Yahoo Finance",
+      "status": "confirmed",
+      "id": "2026-12-21-03"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "Policy",
+      "headline": "NVIDIA board tells Sen. Booker it spoke with Bessent and DNI Clayton before reinstating Huang as CEO",
+      "why": "Booker's office says NVIDIA's response omitted President Trump, who has said he \"made the deal.\" Booker is demanding answers from Board Chair Harvey C. Jones.",
+      "url": "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation",
+      "source": "Office of Sen. Cory Booker",
+      "status": "confirmed",
+      "id": "2026-12-21-06"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "Release",
+      "headline": "OpenAI introduces GPT-Live-1.2, a voice model with full-duplex video",
+      "why": "OpenAI calls it \"our smartest and most natural-sounding voice model yet\" and says ChatGPT can listen, speak, and see all at once. Company claim.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "status": "claim",
+      "id": "2026-12-21-07"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "Release",
+      "headline": "Anthropic: starting with its next Opus model, it will block research on LLM pretraining",
+      "why": "Company post by Sam McCandlish says blocks will be visible and users can continue blocked work on an earlier Claude model.",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Anthropic",
+      "status": "claim",
+      "id": "2026-12-21-08"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "Release",
+      "headline": "Google introduces Gemini Helium, a faster, cheaper model replacing Gemini Hydrogen",
+      "why": "Google says Helium matches Hydrogen's top intelligence score while using over 40% fewer output tokens at its default thinking setting. Company claim.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "Google",
+      "status": "claim",
+      "id": "2026-12-21-09"
+    },
     {
       "date": "2026-12-17",
       "tag": "Policy",
@@ -11,6 +91,26 @@
       "source": "Senate Banking Committee",
       "status": "confirmed",
       "id": "2026-12-17-01"
+    },
+    {
+      "date": "2026-12-17",
+      "tag": "Policy",
+      "headline": "Lutnick's written Senate testimony is now posted; it stresses US chip production and enforcement",
+      "why": "The testimony says export control penalties grew from $16 million in 2024 to $324 million in 2025. It does not name Megaspeed or the senators' letter.",
+      "url": "https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf",
+      "source": "Senate Banking Committee",
+      "status": "confirmed",
+      "id": "2026-12-21-05"
+    },
+    {
+      "date": "2026-12-17",
+      "tag": "OpenWeight",
+      "headline": "Mistral unveils Mistral 5 Nano and Flash, open models it calls the NemoChonks, developed with NVIDIA",
+      "why": "Mistral says the two open models deliver frontier-class performance at a fraction of the size and cost. Company claim.",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "Mistral AI",
+      "status": "claim",
+      "id": "2026-12-21-10"
     },
     {
       "date": "2026-12-16",
@@ -191,106 +291,6 @@
       "source": "CNBC (Reuters)",
       "status": "reported",
       "id": "2026-12-17-10"
-    },
-    {
-      "id": "2026-12-14-08",
-      "date": "2026-12-14",
-      "tag": "Infra",
-      "headline": "Semafor: OpenAI plans Texas data centers on land leased from a billionaire fracking family",
-      "why": "Semafor reports Project Primrose would add at least two data centers in Eastland County, each at least a $4 billion investment, per government records.",
-      "url": "https://www.semafor.com/article/12/13/2026/openai-plans-new-texas-data-centers-on-land-owned-by-billionaire-fracking-family",
-      "source": "Semafor",
-      "status": "reported"
-    },
-    {
-      "id": "2026-12-15-01",
-      "date": "2026-12-14",
-      "tag": "News",
-      "headline": "Oracle Q2: revenue $22.1B up 38%, cloud $14.3B up 80%, RPO $638B, free cash flow negative $24.4B",
-      "why": "Oracle says it signed $42B of new cloud infrastructure contracts, finished its Abilene AI campus, and kept FY27 capex guidance at $90B to $95B.",
-      "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
-      "source": "Oracle",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-15-02",
-      "date": "2026-12-14",
-      "tag": "News",
-      "headline": "Oracle closes Monday at $98.60, up 1.46%; premarket $104.78, up 6.24%, at 8:34 AM ET",
-      "why": "Results came after the close. Yahoo's premarket change implies a $98.63 base, $0.03 off its labeled $98.60 close; the percent matches the base.",
-      "url": "https://finance.yahoo.com/quote/ORCL/",
-      "source": "Yahoo Finance",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-15-03",
-      "date": "2026-12-14",
-      "tag": "News",
-      "headline": "NVIDIA closes Monday at $123.62, down 3.07%; premarket $123.99, up 0.30%, at 8:34 AM ET",
-      "why": "The close was down $3.91 from Friday's $127.53. New NVIDIA SEC filings are a Form 144 on Dec 14 and five Form 4s on Dec 11, with no new 8-K.",
-      "url": "https://finance.yahoo.com/quote/NVDA/",
-      "source": "Yahoo Finance",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-15-04",
-      "date": "2026-12-14",
-      "tag": "News",
-      "headline": "Broadcom closes Monday at $348.12, down 0.76%; premarket $354.84, up 1.93%, at 8:34 AM ET",
-      "why": "The close was down $2.68 from Friday's $350.80, which followed an 8.72% Friday jump. Premarket is up $6.72 from Monday's close.",
-      "url": "https://finance.yahoo.com/quote/AVGO/",
-      "source": "Yahoo Finance",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-15-05",
-      "date": "2026-12-14",
-      "tag": "News",
-      "headline": "ANT closes Monday at $123.21, up 1.29%, $40.21 above IPO; premarket $124.50, up 1.05%, at 8:34 AM ET",
-      "why": "The close was up $1.57 from Friday's $121.64. Premarket is $41.50 above the $83.00 IPO price. No new Anthropic filing is on EDGAR since Dec 1.",
-      "url": "https://finance.yahoo.com/quote/ANT/",
-      "source": "Yahoo Finance",
-      "status": "confirmed"
-    },
-    {
-      "id": "2026-12-15-06",
-      "date": "2026-12-14",
-      "tag": "Policy",
-      "headline": "Four senators ask Lutnick to suspend NVIDIA China and Southeast Asia chip export licenses",
-      "why": "Warren, Kim, Banks and Kennedy wrote Monday, ahead of Lutnick's Thursday hearing, per Dow Jones. Commerce has not responded in anything we found.",
-      "url": "https://www.morningstar.com/news/marketwatch/2026121493/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia",
-      "source": "Morningstar (Dow Jones)",
-      "status": "reported"
-    },
-    {
-      "id": "2026-12-15-07",
-      "date": "2026-12-14",
-      "tag": "Release",
-      "headline": "DeepSeek updates V4.1 Flash to 1214 on web, app and API; API pricing unchanged",
-      "why": "DeepSeek's changelog says it was trained on NVIDIA and Ascend 950DT GPUs and lists its own benchmark scores, such as Terminal Bench 4.1 at 61.1. Company claims.",
-      "url": "https://api-docs.deepseek.com/updates",
-      "source": "DeepSeek",
-      "status": "claim"
-    },
-    {
-      "id": "2026-12-15-08",
-      "date": "2026-12-14",
-      "tag": "Release",
-      "headline": "OpenAI launches Skydive, a real-time computer control mode in the ChatGPT Mac app",
-      "why": "OpenAI says it runs over 10x faster than ChatGPT's earlier computer use. Rolling out to Pro users outside the EEA, Switzerland and UK, and Business Premium.",
-      "url": "https://openai.com/index/meet-skydive",
-      "source": "OpenAI",
-      "status": "claim"
-    },
-    {
-      "id": "2026-12-14-07",
-      "date": "2026-12-12",
-      "tag": "News",
-      "headline": "NeurIPS 2026 Test of Time award goes to the 2016 paper \"Equality of Opportunity in Supervised Learning\"",
-      "why": "The NeurIPS blog post, dated Dec 12, credits Hardt, Price, and Srebro for equality of opportunity and equalized odds, now core ideas in fairness.",
-      "url": "https://blog.neurips.cc/2026/12/12/neurips-2026-test-of-time-paper-award/",
-      "source": "NeurIPS Blog",
-      "status": "confirmed"
     }
   ]
 }

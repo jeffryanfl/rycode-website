@@ -1,174 +1,184 @@
 {
   "schema": "ai-tape-v1",
-  "asOf": "2026-12-18T08:40:00-05:00",
+  "asOf": "2026-12-21T08:40:00-05:00",
   "cadence": "morning",
-  "hook": "Micron posted record results and guided higher, but is down 6.37% in premarket; NVIDIA jumped 11.75% on Thursday, and Lutnick defended Commerce at Senate Banking.",
+  "hook": "The Senate passed a China chip export package early Sunday and the House votes today, while Anthropic jumped 12.78% on Friday ahead of joining the Nasdaq-100 and Micron fell 6.22% after earnings.",
   "door": "/ai",
   "essayWorthy": false,
   "chronicleWorthy": false,
   "ticker": [
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "tag": "News",
-      "line": "Micron FQ1: record revenue $63.61B, non-GAAP EPS $39.93; FQ2 revenue guide about $68.0B, per Micron",
-      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/"
+      "line": "ANT closes Friday at $155.07, up 12.78%, a record, ahead of Nasdaq-100 entry; premarket down 1.95%",
+      "url": "https://finance.yahoo.com/quote/ANT/"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "tag": "News",
-      "line": "Micron closes Thursday at $859.81, up 7.24% before results; premarket $805.03, down 6.37%, at 8:28 AM ET",
+      "line": "Micron closes Friday at $806.37, down 6.22% after earnings; premarket $802.08, down 0.53%, at 8:32 AM ET",
       "url": "https://finance.yahoo.com/quote/MU/"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-20",
       "tag": "Policy",
-      "line": "Lutnick tells Senate Banking NVIDIA's no-sell list and the Entity List are \"effectively the same,\" per NPR",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
+      "line": "Senate passes Export Controls Modernization Act by unanimous consent early Sunday; House to vote Monday",
+      "url": "https://www.rollcall.com/2026/12/21/this-week-house-seeks-to-wrap-up-its-year-with-curbs-on-chip-exports-to-china/"
     }
   ],
   "calendar": [
+    "Mon 21 Dec 2026. House votes on the Senate-passed Export Controls Modernization Act under suspension of the rules, per Roll Call; an independent publication says votes are expected at 4 PM.",
+    "Mon 21 Dec 2026. Anthropic joins the Nasdaq-100 before the open, per Motley Fool, CNBC and Benzinga.",
+    "Thu 24 Dec 2026. NYSE closes early at 1:00 PM ET, per NYSE's holiday calendar; Nasdaq early close at 1:00 PM ET per Nasdaq's schedule as shown in search results.",
+    "Thu 24 Dec 2026, noon. Lutnick must answer Senate Banking follow-up questions, per Forbes.",
+    "Fri 25 Dec 2026. US stock markets closed for Christmas Day, per NYSE.",
     "Fri 1 Jan 2027. New York RAISE Act registration deadline for large frontier developers.",
     "Wed 13 Jan 2027. Micron dividend payable, to shareholders of record 28 Dec 2026, per Micron's Dec 17 release.",
     "Thu 14 Jan 2027. OpenAI says ChatGPT Enterprise billing for dots begins, after a no-additional-charge trial through 13 Jan."
   ],
   "watch": [
-    "Micron's stock at the open after the earnings drop, and whether memory pricing holds.",
-    "Follow-up from Lutnick's hearing, including the chip-disable rule he said could come \"over the next month.\"",
+    "Whether the House passes the Senate chip export package by the two-thirds vote needed under suspension of the rules.",
+    "How ANT trades on its first day in the Nasdaq-100.",
+    "Whether Commerce publishes the chip location-verification rule Lutnick described.",
     "Whether NVIDIA confirms or denies the reported halt to some China chip shipments."
   ],
   "sources": [
-    "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/",
-    "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
-    "https://finance.yahoo.com/quote/MU/",
     "https://finance.yahoo.com/quote/NVDA/",
     "https://finance.yahoo.com/quote/AVGO/",
     "https://finance.yahoo.com/quote/ANT/",
     "https://finance.yahoo.com/quote/ORCL/",
-    "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
-    "https://www.nbcnews.com/world/china/us-denies-shift-chips-taiwan-trump-xi-dinner-readout-g20-rcna615119",
-    "https://intelligence.house.gov/2026/12/17/chairman-crawford-statement-on-media-reporting-on-house-intel-classified-hearing/",
-    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-    "https://www.anthropic.com/conjectures"
+    "https://finance.yahoo.com/quote/MU/",
+    "https://www.fool.com/investing/2026/12/18/why-anthropic-stock-is-up-again/",
+    "https://openai.com/index/introducing-gpt-live-1-2",
+    "https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf",
+    "https://www.nyse.com/markets/hours-calendars",
+    "https://www.rollcall.com/2026/12/21/this-week-house-seeks-to-wrap-up-its-year-with-curbs-on-chip-exports-to-china/",
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "https://mistral.ai/news/mistral-5/",
+    "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation",
+    "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
+    "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/"
   ],
   "chatPosted": false,
   "feed": [
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "tag": "News",
-      "headline": "Micron FQ1: record revenue $63.61B, non-GAAP EPS $39.93; FQ2 revenue guide about $68.0B, per Micron",
-      "why": "Micron says results beat the high end of its guidance. Gross margin was 86.7% GAAP and 87.0% non-GAAP; FQ2 guide is $68.0B plus or minus $1.5B.",
-      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/",
-      "source": "Micron",
-      "status": "confirmed",
-      "id": "2026-12-18-01"
-    },
-    {
-      "date": "2026-12-17",
-      "tag": "News",
-      "headline": "Micron closes Thursday at $859.81, up 7.24% before results; premarket $805.03, down 6.37%, at 8:28 AM ET",
-      "why": "The close was up $58.02 from Wednesday's $801.79. Premarket is down $54.78 after results, per Yahoo's labeled figures.",
-      "url": "https://finance.yahoo.com/quote/MU/",
-      "source": "Yahoo Finance",
-      "status": "confirmed",
-      "id": "2026-12-18-02"
-    },
-    {
-      "date": "2026-12-17",
-      "tag": "News",
-      "headline": "NVIDIA closes Thursday at $137.77, up 11.75%; premarket $135.75, down 1.47%, at 8:29 AM ET",
-      "why": "The close was up $14.49 from Wednesday's $123.28. No new NVIDIA SEC filing since the Dec 16 Form 4, and no new 8-K.",
-      "url": "https://finance.yahoo.com/quote/NVDA/",
-      "source": "Yahoo Finance",
-      "status": "confirmed",
-      "id": "2026-12-18-03"
-    },
-    {
-      "date": "2026-12-17",
-      "tag": "News",
-      "headline": "Broadcom closes Thursday at $389.05, up 7.87%; premarket $383.36, down 1.46%, at 8:28 AM ET",
-      "why": "The close was up $28.37 from Wednesday's $360.68. Premarket is down $5.69 from Thursday's close.",
-      "url": "https://finance.yahoo.com/quote/AVGO/",
-      "source": "Yahoo Finance",
-      "status": "confirmed",
-      "id": "2026-12-18-04"
-    },
-    {
-      "date": "2026-12-17",
-      "tag": "News",
-      "headline": "ANT closes Thursday at $137.50, up 4.64%, $54.50 above IPO; premarket $139.36, up 1.35%, at 8:28 AM ET",
-      "why": "The close was up $6.10 from Wednesday's $131.40. Premarket is $56.36 above the $83.00 IPO price. No new Anthropic filing is on EDGAR since Dec 1.",
+      "headline": "ANT closes Friday at $155.07, up 12.78%, a record, ahead of Nasdaq-100 entry; premarket down 1.95%",
+      "why": "The close was up $17.57 from Thursday's $137.50, $72.07 above the $83 IPO price. Press ties the jump to index funds buying before today's entry.",
       "url": "https://finance.yahoo.com/quote/ANT/",
       "source": "Yahoo Finance",
       "status": "confirmed",
-      "id": "2026-12-18-05"
+      "id": "2026-12-21-01"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "tag": "News",
-      "headline": "Oracle closes Thursday at $120.01, up 6.75%; premarket $118.91, down 0.97%, at 8:28 AM ET",
-      "why": "The close was up $7.59 from Wednesday's $112.42. Premarket math is off: $120.01 minus $1.17 is $118.84, not the labeled $118.91.",
-      "url": "https://finance.yahoo.com/quote/ORCL/",
+      "headline": "Micron closes Friday at $806.37, down 6.22% after earnings; premarket $802.08, down 0.53%, at 8:32 AM ET",
+      "why": "The close was down $53.44 from Thursday's $859.81, the first session after Micron's record fiscal Q1 results and higher guidance.",
+      "url": "https://finance.yahoo.com/quote/MU/",
       "source": "Yahoo Finance",
       "status": "confirmed",
-      "id": "2026-12-18-06"
+      "id": "2026-12-21-02"
     },
     {
-      "date": "2026-12-17",
-      "tag": "Policy",
-      "headline": "Lutnick tells Senate Banking NVIDIA's no-sell list and the Entity List are \"effectively the same,\" per NPR",
-      "why": "NPR says senators disputed that view. Lutnick also described a coming rule to disable chips taken to China, \"over the next month.\"",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
-      "source": "NPR",
-      "status": "reported",
-      "id": "2026-12-18-07"
-    },
-    {
-      "date": "2026-12-17",
-      "tag": "Policy",
-      "headline": "US official says there is no change to chip export policy after Beijing's account of Trump-Xi dinner",
-      "why": "NBC News quotes a U.S. official: \"There is no change to our chip or semiconductor export policy.\" The White House released no formal readout.",
-      "url": "https://www.nbcnews.com/world/china/us-denies-shift-chips-taiwan-trump-xi-dinner-readout-g20-rcna615119",
-      "source": "NBC News",
-      "status": "reported",
-      "id": "2026-12-18-08"
-    },
-    {
-      "date": "2026-12-17",
-      "tag": "Policy",
-      "headline": "House Intel chair says reporting on alleged comments in Huang's classified hearing lacks context",
-      "why": "Crawford's Dec 17 statement says the reporting \"does not accurately capture the context\" and warns of consequences for unauthorized disclosure.",
-      "url": "https://intelligence.house.gov/2026/12/17/chairman-crawford-statement-on-media-reporting-on-house-intel-classified-hearing/",
-      "source": "House Intelligence Committee",
+      "date": "2026-12-18",
+      "tag": "News",
+      "headline": "NVIDIA closes Friday at $141.22, up 2.50%; premarket $143.52, up 1.63%, at 8:32 AM ET",
+      "why": "The close was up $3.45 from Thursday's $137.77. No new NVIDIA SEC filing since the Dec 16 Form 4, and no new 8-K.",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "source": "Yahoo Finance",
       "status": "confirmed",
-      "id": "2026-12-18-09"
+      "id": "2026-12-21-03"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-20",
+      "tag": "Policy",
+      "headline": "Senate passes Export Controls Modernization Act by unanimous consent early Sunday; House to vote Monday",
+      "why": "Roll Call says the House package needs a two-thirds majority under suspension of the rules. Engadget says it would require chipmakers to track chip locations.",
+      "url": "https://www.rollcall.com/2026/12/21/this-week-house-seeks-to-wrap-up-its-year-with-curbs-on-chip-exports-to-china/",
+      "source": "Roll Call",
+      "status": "reported",
+      "id": "2026-12-21-04"
+    },
+    {
+      "date": "2026-12-17",
+      "tag": "Policy",
+      "headline": "Lutnick's written Senate testimony is now posted; it stresses US chip production and enforcement",
+      "why": "The testimony says export control penalties grew from $16 million in 2024 to $324 million in 2025. It does not name Megaspeed or the senators' letter.",
+      "url": "https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf",
+      "source": "Senate Banking Committee",
+      "status": "confirmed",
+      "id": "2026-12-21-05"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "Policy",
+      "headline": "NVIDIA board tells Sen. Booker it spoke with Bessent and DNI Clayton before reinstating Huang as CEO",
+      "why": "Booker's office says NVIDIA's response omitted President Trump, who has said he \"made the deal.\" Booker is demanding answers from Board Chair Harvey C. Jones.",
+      "url": "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation",
+      "source": "Office of Sen. Cory Booker",
+      "status": "confirmed",
+      "id": "2026-12-21-06"
+    },
+    {
+      "date": "2026-12-18",
       "tag": "Release",
-      "headline": "Google DeepMind announces Gemini Live 1 and Gemini Live Duplex 1 for real-time audio-visual dialogue",
-      "why": "DeepMind says Duplex 1 is its full-duplex model that can see, listen and talk at once. Missed on Thursday's card.",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "Google DeepMind",
-      "status": "confirmed",
-      "id": "2026-12-18-10"
+      "headline": "OpenAI introduces GPT-Live-1.2, a voice model with full-duplex video",
+      "why": "OpenAI calls it \"our smartest and most natural-sounding voice model yet\" and says ChatGPT can listen, speak, and see all at once. Company claim.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "status": "claim",
+      "id": "2026-12-21-07"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "Release",
+      "headline": "Anthropic: starting with its next Opus model, it will block research on LLM pretraining",
+      "why": "Company post by Sam McCandlish says blocks will be visible and users can continue blocked work on an earlier Claude model.",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Anthropic",
+      "status": "claim",
+      "id": "2026-12-21-08"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "Release",
+      "headline": "Google introduces Gemini Helium, a faster, cheaper model replacing Gemini Hydrogen",
+      "why": "Google says Helium matches Hydrogen's top intelligence score while using over 40% fewer output tokens at its default thinking setting. Company claim.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "Google",
+      "status": "claim",
+      "id": "2026-12-21-09"
+    },
+    {
+      "date": "2026-12-17",
+      "tag": "OpenWeight",
+      "headline": "Mistral unveils Mistral 5 Nano and Flash, open models it calls the NemoChonks, developed with NVIDIA",
+      "why": "Mistral says the two open models deliver frontier-class performance at a fraction of the size and cost. Company claim.",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "Mistral AI",
+      "status": "claim",
+      "id": "2026-12-21-10"
     }
   ],
-  "updated": "2026-12-18T08:40:00-05:00",
-  "asOfLabel": "Fri 18 Dec · morning",
+  "updated": "2026-12-21T08:40:00-05:00",
+  "asOfLabel": "Mon 21 Dec · morning",
   "lines": [
     {
       "tag": "News",
-      "text": "Micron FQ1: record revenue $63.61B, non-GAAP EPS $39.93; FQ2 revenue guide about $68.0B, per Micron"
+      "text": "ANT closes Friday at $155.07, up 12.78%, a record, ahead of Nasdaq-100 entry; premarket down 1.95%"
     },
     {
       "tag": "News",
-      "text": "Micron closes Thursday at $859.81, up 7.24% before results; premarket $805.03, down 6.37%, at 8:28 AM ET"
+      "text": "Micron closes Friday at $806.37, down 6.22% after earnings; premarket $802.08, down 0.53%, at 8:32 AM ET"
     },
     {
       "tag": "Policy",
-      "text": "Lutnick tells Senate Banking NVIDIA's no-sell list and the Entity List are \"effectively the same,\" per NPR"
+      "text": "Senate passes Export Controls Modernization Act by unanimous consent early Sunday; House to vote Monday"
     }
   ],
   "doorHref": "/ai",
-  "date": "2026-12-18"
+  "date": "2026-12-21"
 }
