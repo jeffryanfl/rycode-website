@@ -220,6 +220,46 @@
     "slug": "ai-models-anthropic-claude-sonnet-5-6"
   },
   {
+    "href": "/ai/models/openai/gpt-ada/",
+    "title": "GPT-Ada",
+    "description": "First OpenAI Voyager model; limited partner access.",
+    "date": "2026-12-21",
+    "section": "ai",
+    "series": "ai-openai",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/openai/",
+        "label": "OpenAI"
+      }
+    ],
+    "file": "src/pages/ai/models/openai/gpt-ada.astro",
+    "slug": "ai-models-openai-gpt-ada"
+  },
+  {
+    "href": "/ai/models/reflection/beam-2-0-base/",
+    "title": "Beam 2.0 Base",
+    "description": "Reflection pretrained base MoE; Trusted Access Program only.",
+    "date": "2026-12-21",
+    "section": "ai",
+    "series": "ai-reflection",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/reflection/",
+        "label": "Reflection"
+      }
+    ],
+    "file": "src/pages/ai/models/reflection/beam-2-0-base.astro",
+    "slug": "ai-models-reflection-beam-2-0-base"
+  },
+  {
     "href": "/ai/models/open-weight/qwen4-35b-a3b/",
     "title": "Qwen4-35B-A3B",
     "description": "Alibaba. First Qwen4 open weight. ~35B / ~3.8B active, multimodal MoE, 1M context, Apache 2.0, released 4 Dec 2026.",

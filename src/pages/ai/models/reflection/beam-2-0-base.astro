@@ -1,0 +1,46 @@
+---
+import ModelFacts from '../../../../components/ModelFacts.astro';
+import Layout from '../../../../layouts/Layout.astro';
+import '../../../../styles/ai.css';
+---
+
+<Layout
+  title="Beam 2.0 Base (Reflection) - A.I. - Rycode"
+  description="Beam 2.0 Base is Reflection's pretrained base mixture-of-experts model, 839B total and 39B active, available through the Trusted Access Program announced 21 December 2026."
+  variant="ai"
+>
+  <article class="ai-model">
+    <p class="ai-model-kicker">Reflection · Beam 2.0</p>
+    <h1 class="ai-model-title">Beam 2.0 Base</h1>
+    <p class="ai-model-dek">Beam 2.0 Base is the pretrained foundation for Reflection’s second-generation Beam model, announced 21 December 2026 in <a href="https://reflection.ai/blog/beam2-base-access">Announcing trusted customer access to the Beam 2.0 Base model</a>. It is a <strong>base model</strong>: pretraining is complete and post-training for the finished Beam 2.0 product is still in progress. Access is <strong>limited</strong> through Reflection’s <strong>Trusted Access Program</strong> for companies with in-house AI research teams. Approved partners receive licensed copies of the base weights under a proprietary license once Beam 2.0 launches early next year, after safety reviews under Reflection’s Open Safety Framework. List pricing is not published.</p>
+    <hr class="ai-model-rule" />
+    <ModelFacts />
+    <h2 class="ai-model-section">Architecture</h2>
+    <p>Reflection describes Beam 2.0 as a mixture-of-experts model with <strong>839 billion</strong> total parameters and <strong>39 billion</strong> active parameters per token. Open-weight <a href="/ai/models/open-weight/beam/">Beam 1.0</a> remains Apache 2.0 at 501B total and 23B active; Beam 2.0 Base is not that release and is not broadly downloadable weights today.</p>
+    <h2 class="ai-model-section">Training status</h2>
+    <p>Pretraining is complete. Reflection says Beam 2.0 is in post-training toward an end-to-end finished model expected early next year. The Trusted Access Program distributes the <em>base</em> checkpoint so partners can run their own post-training, midtraining on private data, and alignment rather than waiting for Reflection’s finished instruct model.</p>
+    <h2 class="ai-model-section">Reflection’s pretraining claims</h2>
+    <div class="ai-model-table-wrap">
+      <table class="ai-model-table ai-model-table--prose">
+        <thead>
+          <tr>
+            <th scope="col">Claim</th>
+            <th scope="col">Beam 2.0 Base</th>
+            <th scope="col">Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Pretraining compute efficiency</td><td>2×</td><td>vs Beam 1.0 Base · Reflection eval</td></tr>
+          <tr><td>Multi-token prediction rollout speed</td><td>30–50% faster</td><td>RL and inference rollouts · Reflection claim</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Reflection positions the base for coding, knowledge work, and agentic post-training targets. Artificial Analysis has no public Intelligence Index score for Beam 2.0 Base, and it is not on <a href="/ai/#aiBench">#aiBench</a>.</p>
+    <h2 class="ai-model-section">Access</h2>
+    <p>Companies apply through Reflection’s Trusted Access Program. Reflection reviews applicants for in-house expertise to post-train and align safely. Weight delivery follows Beam 2.0’s broader launch and safety gates, not at general availability on Hugging Face like Beam 1.0.</p>
+    <h2 class="ai-model-section">Sources</h2>
+    <ol class="ai-model-sources">
+      <li><a href="https://reflection.ai/blog/beam2-base-access">Announcing trusted customer access to the Beam 2.0 Base model</a> (Reflection, 21 Dec 2026)</li>
+    </ol>
+  </article>
+</Layout>

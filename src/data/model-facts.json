@@ -242,6 +242,20 @@
       "released": "5 Nov 2026",
       "checked": "5 Nov 2026"
     },
+    "/ai/models/openai/gpt-ada/": {
+      "name": "GPT-Ada",
+      "status": "limited",
+      "statusNote": "OpenAI Voyager partner program only",
+      "released": "21 Dec 2026",
+      "checked": "21 Dec 2026"
+    },
+    "/ai/models/reflection/beam-2-0-base/": {
+      "name": "Beam 2.0 Base",
+      "status": "limited",
+      "statusNote": "Reflection Trusted Access Program; licensed base weights after Beam 2.0 ships",
+      "released": "21 Dec 2026",
+      "checked": "21 Dec 2026"
+    },
     "/ai/models/xai/grok-4-7/": {
       "name": "Grok 4.7",
       "status": "current",

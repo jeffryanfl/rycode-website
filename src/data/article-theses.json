@@ -10,6 +10,8 @@
   "/ai/models/typesafe/jev/": "Jev returns a typed decision a program can branch on.",
   "/ai/models/anthropic/claude-opus-5-6/": "Claude Opus 5.6 is Anthropic's Opus flagship for agents and coding, released 21 December 2026 at $4 and $20 per million tokens, and leads Artificial Analysis Intelligence Index v5.1 at 65.",
   "/ai/models/anthropic/claude-sonnet-5-6/": "Claude Sonnet 5.6 is Anthropic's mid-tier Claude model and the new default on Claude Free, released 21 December 2026 at $2 and $10 per million tokens.",
+  "/ai/models/openai/gpt-ada/": "GPT-Ada is OpenAI's first Voyager program model, named after Ada Lovelace, with limited access for partner companies through Codex, the API, and partner platforms announced 21 December 2026.",
+  "/ai/models/reflection/beam-2-0-base/": "Beam 2.0 Base is Reflection's 839B-parameter pretrained MoE foundation with 39B active, available through the Trusted Access Program for in-house post-training teams, announced 21 December 2026.",
   "/ai/models/anthropic/claude-opus-5-5/": "Claude Opus 5.5 was the first Claude 5.5 model, released 22 September 2026; Anthropic now recommends Claude Opus 5.6.",
   "/ai/models/anthropic/claude-sonnet-5-5/": "Claude Sonnet 5.5 was the second Claude 5.5 model, released 28 September 2026; Anthropic now recommends Claude Sonnet 5.6.",
   "/ai/models/anthropic/claude-haiku-5-5/": "Claude Haiku 5.5 is the third Claude 5.5 model, released 7 October 2026, and Anthropic's fastest, priced from $0.10 per million input tokens and $0.50 per million output tokens.",

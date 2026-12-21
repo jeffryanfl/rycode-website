@@ -220,6 +220,9 @@ def article_from(row: dict, section: str, series: str, crumbs: list[dict]) -> di
     elif target.name == "gemini-4-neon.astro":
         # Model card date is locked. A later catalog rebuild must not use the commit day.
         date = "2026-11-18"
+    elif target.name in {"claude-opus-5-6.astro", "claude-sonnet-5-6.astro", "gpt-ada.astro", "beam-2-0-base.astro"}:
+        # Model card date is locked. A later catalog rebuild must not use the commit day.
+        date = "2026-12-21"
     elif target.name == "gpt-6-intelligent-ui.astro":
         # Model card date is locked. A later catalog rebuild must not use the commit day.
         date = "2026-10-08"
@@ -300,6 +303,7 @@ def build_catalog_real() -> list[dict]:
         ("google", "Google", "/ai/models/google/", "src/pages/ai/models/google/index.astro"),
         ("meta", "Meta", "/ai/models/meta/", "src/pages/ai/models/meta/index.astro"),
         ("deepseek", "DeepSeek", "/ai/models/deepseek/", "src/pages/ai/models/deepseek/index.astro"),
+        ("reflection", "Reflection", "/ai/models/reflection/", "src/pages/ai/models/reflection/index.astro"),
         ("open-weight", "Open weight", "/ai/models/open-weight/", "src/pages/ai/models/open-weight/index.astro"),
     ]
     for series, label, href, index in labs:
