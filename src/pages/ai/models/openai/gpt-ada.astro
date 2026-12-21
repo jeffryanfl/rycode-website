@@ -1,0 +1,48 @@
+---
+import ModelFacts from '../../../../components/ModelFacts.astro';
+import Layout from '../../../../layouts/Layout.astro';
+import '../../../../styles/ai.css';
+---
+
+<Layout
+  title="GPT-Ada - A.I. - Rycode"
+  description="GPT-Ada is OpenAI's first Voyager program model, named after Ada Lovelace, with limited access for partner companies and research organizations announced 21 December 2026."
+  variant="ai"
+>
+  <article class="ai-model">
+    <p class="ai-model-kicker">OpenAI · Voyager</p>
+    <h1 class="ai-model-title">GPT-Ada</h1>
+    <p class="ai-model-dek">GPT-Ada is the first model OpenAI ships through <strong>OpenAI Voyager</strong>, a partner program announced 21 December 2026 per <a href="https://openai.com/index/voyager/">Introducing OpenAI Voyager</a>. OpenAI names the model after Ada Lovelace. Access is <strong>limited</strong>: a small group of partner companies and research organizations, not the broad ChatGPT or API lineup that includes <a href="/ai/models/openai/gpt-6-3-astra/">GPT-6.3 Astra</a>. Delivery paths named on the announce include Codex, the OpenAI API, and partner platforms for Voyager partners. List pricing is not published on the announce.</p>
+    <hr class="ai-model-rule" />
+    <ModelFacts />
+    <h2 class="ai-model-section">Access</h2>
+    <p>Voyager gives selected organizations access to emerging capabilities and joint development with OpenAI. GPT-Ada is the first model in the program. Early partners named on the announce are AMD, Shopify, Higgsfield, Epic Games, and Diode Computers. OpenAI asks other organizations to get in touch through the Voyager page if they want to participate. This card does not mark any public GPT-6.x model as replaced.</p>
+    <h2 class="ai-model-section">Capabilities OpenAI highlights</h2>
+    <p>OpenAI groups early Voyager work into chip design, kernel optimization, animation and game development, robotics, physical engineering, forecasting, and large-scale software engineering. Partner quotes on the announce describe silicon design (AMD), ambitious engineering problems (Shopify), 3D and filmmaking workflows (Higgsfield), game development iteration (Epic Games), and PCB layout speed (Diode Computers).</p>
+    <p>Inside OpenAI, the announce says GPT-Ada improved heavily optimized software beyond what a new hardware generation would typically deliver, and that one engineer built a JavaScript engine in two days that is used internally and being prepared for production.</p>
+    <h2 class="ai-model-section">Benchmarking</h2>
+    <p>Scores below are OpenAI's own from the Voyager announce unless noted. Artificial Analysis has no public Intelligence Index entry for GPT-Ada as of 21 December 2026, and the model is not on <a href="/ai/#aiBench">#aiBench</a>.</p>
+    <div class="ai-model-table-wrap">
+      <table class="ai-model-table ai-model-table--prose">
+        <thead>
+          <tr>
+            <th scope="col">Eval or claim</th>
+            <th scope="col">GPT-Ada</th>
+            <th scope="col">Comparison</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>GDPx chip design (persistent)</td><td>37.1</td><td>Claude Fable 5.2 max 15.6 · lab claim</td></tr>
+          <tr><td>64-bit OoO RISC-V core designs passing criteria</td><td>90%</td><td>of designs at max effort · lab claim</td></tr>
+          <tr><td>Estimated throughput vs reference core</td><td>5.0× avg</td><td>passing designs · GPT-6.3 Astra 2.1× · GPT-6.2 Astra 1.6×</td></tr>
+          <tr><td>Codex GPT-6.3 Astra throughput</td><td>+30%</td><td>agent workflow at similar latency · lab claim</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>OpenAI also publishes partner-validated kernel work on Kimi K3.1-Pro for AMD MI355X and NVIDIA GB300 NVL72 in the announce. Those figures reach readers as OpenAI and SemiAnalysis-backed claims, not independent Rycode checks.</p>
+    <h2 class="ai-model-section">Sources</h2>
+    <ol class="ai-model-sources">
+      <li><a href="https://openai.com/index/voyager/">Introducing OpenAI Voyager</a> (OpenAI, 21 Dec 2026)</li>
+    </ol>
+  </article>
+</Layout>

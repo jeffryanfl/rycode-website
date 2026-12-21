@@ -180,6 +180,86 @@
     "slug": "ai-models-openai-gpt-6-3-astra"
   },
   {
+    "href": "/ai/models/anthropic/claude-opus-5-6/",
+    "title": "Claude Opus 5.6",
+    "description": "Opus flagship for agents and coding, released 21 Dec 2026.",
+    "date": "2026-12-21",
+    "section": "ai",
+    "series": "ai-anthropic",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/anthropic/",
+        "label": "Anthropic"
+      }
+    ],
+    "file": "src/pages/ai/models/anthropic/claude-opus-5-6.astro",
+    "slug": "ai-models-anthropic-claude-opus-5-6"
+  },
+  {
+    "href": "/ai/models/anthropic/claude-sonnet-5-6/",
+    "title": "Claude Sonnet 5.6",
+    "description": "Mid-tier Claude; default on Claude Free from 21 Dec 2026.",
+    "date": "2026-12-21",
+    "section": "ai",
+    "series": "ai-anthropic",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/anthropic/",
+        "label": "Anthropic"
+      }
+    ],
+    "file": "src/pages/ai/models/anthropic/claude-sonnet-5-6.astro",
+    "slug": "ai-models-anthropic-claude-sonnet-5-6"
+  },
+  {
+    "href": "/ai/models/openai/gpt-ada/",
+    "title": "GPT-Ada",
+    "description": "First OpenAI Voyager model; limited partner access.",
+    "date": "2026-12-21",
+    "section": "ai",
+    "series": "ai-openai",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/openai/",
+        "label": "OpenAI"
+      }
+    ],
+    "file": "src/pages/ai/models/openai/gpt-ada.astro",
+    "slug": "ai-models-openai-gpt-ada"
+  },
+  {
+    "href": "/ai/models/reflection/beam-2-0-base/",
+    "title": "Beam 2.0 Base",
+    "description": "Reflection pretrained base MoE; Trusted Access Program only.",
+    "date": "2026-12-21",
+    "section": "ai",
+    "series": "ai-reflection",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/reflection/",
+        "label": "Reflection"
+      }
+    ],
+    "file": "src/pages/ai/models/reflection/beam-2-0-base.astro",
+    "slug": "ai-models-reflection-beam-2-0-base"
+  },
+  {
     "href": "/ai/models/open-weight/qwen4-35b-a3b/",
     "title": "Qwen4-35B-A3B",
     "description": "Alibaba. First Qwen4 open weight. ~35B / ~3.8B active, multimodal MoE, 1M context, Apache 2.0, released 4 Dec 2026.",
@@ -1569,7 +1649,7 @@
   {
     "href": "/ai/models/anthropic/claude-sonnet-5-5/",
     "title": "Claude Sonnet 5.5",
-    "description": "Second Claude 5.5 model.",
+    "description": "Older Sonnet; Anthropic now recommends Sonnet 5.6.",
     "date": "2026-09-29",
     "section": "ai",
     "series": "ai-anthropic",
@@ -1645,7 +1725,7 @@
   {
     "href": "/ai/models/anthropic/claude-opus-5-5/",
     "title": "Claude Opus 5.5",
-    "description": "First Claude 5.5 model.",
+    "description": "Older Opus; Anthropic now recommends Opus 5.6.",
     "date": "2026-09-23",
     "section": "ai",
     "series": "ai-anthropic",

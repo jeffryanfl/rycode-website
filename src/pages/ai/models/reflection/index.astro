@@ -1,0 +1,27 @@
+---
+import LabTable from '../../../../components/LabTable.astro';
+import Layout from '../../../../layouts/Layout.astro';
+import '../../../../styles/ai.css';
+
+const rows = [
+  {
+    href: '/ai/models/reflection/beam-2-0-base/',
+    title: 'Beam 2.0 Base',
+    dek: 'Pretrained base MoE; Trusted Access Program only.',
+    meta: ['839B · 39B active · base weights · not instruction-tuned'],
+  },
+];
+---
+
+<Layout
+  title="Reflection - A.I. - Rycode"
+  description="Reflection AI models. Beam 2.0 Base is available through the Trusted Access Program as of 21 December 2026."
+  variant="ai"
+>
+  <div class="ai-lab-head">
+    <h1 class="ai-lab-title">Reflection</h1>
+    <p class="ai-lab-dek">Reflection builds the Beam model family. <a href="/ai/models/open-weight/beam/">Beam 1.0</a> shipped 16 October 2026 as Apache 2.0 open weights on the open-weight hub. Beam 2.0 Base is a separate, limited-access pretrained checkpoint for in-house post-training teams.</p>
+  </div>
+
+  <LabTable rows={rows} />
+</Layout>

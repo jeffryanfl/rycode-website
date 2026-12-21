@@ -120,11 +120,12 @@ const MODEL_STYLE: Record<
   string,
   { color: string; mark: LabMarkId; disc: string; glyph: string; ring?: string }
 > = {
-  'Claude Opus 5.5': { color: '#D97757', mark: 'claude', disc: '#D97757', glyph: '#ffffff' },
-  'Claude Sonnet 5.5': { color: '#6A9BCC', mark: 'claude', disc: '#6A9BCC', glyph: '#ffffff' },
+  'Claude Opus 5.6': { color: '#D97757', mark: 'claude', disc: '#D97757', glyph: '#ffffff' },
+  'Claude Sonnet 5.6': { color: '#6A9BCC', mark: 'claude', disc: '#6A9BCC', glyph: '#ffffff' },
   'Claude Haiku 5.5': { color: '#B0AEA5', mark: 'claude', disc: '#B0AEA5', glyph: '#141413' },
   'Claude Fable 5.2': { color: '#788C5D', mark: 'claude', disc: '#788C5D', glyph: '#ffffff' },
-  'GPT-6.2 Astra': { color: '#F4F4F5', mark: 'openai', disc: '#F4F4F5', glyph: '#141413' },
+  'GPT-6.3 Astra': { color: '#F4F4F5', mark: 'openai', disc: '#F4F4F5', glyph: '#141413' },
+  'GPT-6.2 Astra': { color: '#E4E4E7', mark: 'openai', disc: '#E4E4E7', glyph: '#141413' },
   'GPT-6.2 Sol': { color: '#B4B4BC', mark: 'openai', disc: '#D4D4D8', glyph: '#141413' },
   'GPT-6.1 Terra': { color: '#71717A', mark: 'openai', disc: '#A1A1AA', glyph: '#141413' },
   'Grok 4.7': { color: '#F8FAFC', mark: 'xai', disc: '#141413', glyph: '#ffffff', ring: '#F8FAFC' },
@@ -134,10 +135,13 @@ const MODEL_STYLE: Record<
 };
 
 function shortModel(model: string): string {
+  if (model.includes('Opus 5.6')) return 'Opus 5.6';
+  if (model.includes('Sonnet 5.6')) return 'Sonnet 5.6';
   if (model.includes('Opus 5.5')) return 'Opus 5.5';
   if (model.includes('Sonnet 5.5')) return 'Sonnet 5.5';
   if (model.includes('Haiku 5.5')) return 'Haiku 5.5';
   if (model.includes('Fable')) return 'Fable 5.2';
+  if (model.includes('GPT-6.3 Astra')) return 'Astra 6.3';
   if (model.includes('Astra')) return 'Astra 6.2';
   if (model.includes('Terra')) return 'Terra';
   if (model.includes('Sol')) return 'Sol 6.2';
