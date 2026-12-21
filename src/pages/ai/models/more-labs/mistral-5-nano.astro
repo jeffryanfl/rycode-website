@@ -1,0 +1,28 @@
+---
+import Layout from '../../../../layouts/Layout.astro';
+import ModelFacts from '../../../../components/ModelFacts.astro';
+import '../../../../styles/ai.css';
+---
+
+<Layout
+  title="Mistral 5 Nano - A.I. - Rycode"
+  description="Mistral 5 Nano (NemoChonk), preview open MoE model released 17 December 2026: 95B total, 7B active."
+  variant="ai"
+>
+  <article class="ai-model">
+    <p class="ai-model-kicker">More labs · preview</p>
+    <h1 class="ai-model-title">Mistral 5 Nano</h1>
+    <p class="ai-model-dek">Mistral 5 Nano is the smaller NemoChonk preview model Mistral AI announced 17 December 2026 alongside <a href="/ai/models/more-labs/mistral-5-flash/">Mistral 5 Flash</a> (<a href="https://mistral.ai/news/mistral-5/">Mistral 5. Nano and Flash</a> [1]). Mistral describes 95 billion total parameters with 7 billion active per token, aimed at running on a single NVIDIA Hopper GPU [1]. Weights use the Mistral Ecosystem Open-Weight 5 license [1].</p>
+    <hr class="ai-model-rule" />
+    <ModelFacts />
+    <h2 class="ai-model-section">Access and pricing</h2>
+    <p>Mistral lists preview API pricing at $0.105 per million input tokens, $0.0125 per million cached input tokens, and $0.30 per million output tokens [1].</p>
+    <h2 class="ai-model-section">Benchmarking</h2>
+    <p>Artificial Analysis scores Mistral 5 Nano 33 on its Intelligence Index v5.1 at max effort, fetched 21 December 2026 [2].</p>
+    <h2 class="ai-model-section">Sources</h2>
+    <ol class="ai-model-sources">
+      <li><a href="https://mistral.ai/news/mistral-5/">Mistral 5. Nano and Flash</a> (Mistral AI, 17 Dec 2026)</li>
+      <li><a href="https://artificialanalysis.ai/models/mistral-5-nano">Mistral 5 Nano</a> (Artificial Analysis, checked 21 Dec 2026)</li>
+    </ol>
+  </article>
+</Layout>

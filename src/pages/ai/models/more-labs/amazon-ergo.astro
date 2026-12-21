@@ -1,0 +1,42 @@
+---
+import Layout from '../../../../layouts/Layout.astro';
+import ModelFacts from '../../../../components/ModelFacts.astro';
+import '../../../../styles/ai.css';
+---
+
+<Layout
+  title="Amazon Ergo - A.I. - Rycode"
+  description="Amazon Ergo-1.0 is a 1.1T-parameter open-weight MoE model on Amazon Bedrock from 1 December 2026, with 55B active parameters, 1M context, and $1 input and $3 output per million tokens on Global CRIS."
+  variant="ai"
+>
+  <article class="ai-model">
+    <p class="ai-model-kicker">More labs · open weights</p>
+    <h1 class="ai-model-title">Amazon Ergo</h1>
+    <p class="ai-model-dek">Amazon Ergo-1.0 is Amazon Frontier Model Research’s open-weight agentic reasoning model, available on Amazon Bedrock from 1 December 2026 (<a href="https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html">Amazon Ergo-1.0 model card</a> [1]). Bedrock lists 1.1 trillion total parameters with 55 billion active per token, a 1,048,576-token context window, and 128K max output tokens [1]. The Bedrock model id is <code>amazon.ergo-1.0</code>, invoked through cross-Region inference profiles <code>global.amazon.ergo-1.0</code> or <code>us.amazon.ergo-1.0</code>; in-Region inference is not supported [1]. Weights are on Hugging Face for self-hosting [1].</p>
+    <hr class="ai-model-rule" />
+    <ModelFacts />
+    <h2 class="ai-model-section">Inference</h2>
+    <p>Amazon says Ergo always reasons at a fixed effort level on Bedrock; accepted effort labels do not change behavior, and <code>none</code> returns a 400 error [1]. Bedrock lists text in and text out across Converse, Chat Completions, and Responses-style APIs, with tool use, structured outputs, prompt caching, and Guardrails supported on the paths named in the model card [1]. Knowledge cutoff is June 2026 [1].</p>
+    <h2 class="ai-model-section">Benchmarking</h2>
+    <p>Artificial Analysis scores Amazon Ergo 35 on its Intelligence Index v5.1 at max effort, fetched 21 December 2026 [2].</p>
+    <h2 class="ai-model-section">Access and pricing</h2>
+    <p>Global cross-Region inference (Standard tier) on Bedrock, per the model card [1]:</p>
+    <div class="ai-model-table-wrap">
+      <table class="ai-model-table ai-model-table--prose">
+        <thead><tr><th scope="col"></th><th scope="col">Per million tokens</th></tr></thead>
+        <tbody>
+          <tr><td>Input</td><td>$1.00</td></tr>
+          <tr><td>Output</td><td>$3.00</td></tr>
+          <tr><td>Cache read</td><td>$0.03</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>US cross-Region prices are $1.10 input and $3.30 output per million tokens [1].</p>
+    <h2 class="ai-model-section">Sources</h2>
+    <ol class="ai-model-sources">
+      <li><a href="https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html">Amazon Ergo-1.0</a> (AWS model card)</li>
+      <li><a href="https://artificialanalysis.ai/models/amazon-ergo-1-0">Amazon Ergo 1.0</a> (Artificial Analysis, checked 21 Dec 2026)</li>
+      <li><a href="https://www.aboutamazon.com/amazon-ergo">Introducing Amazon Ergo</a> (Amazon, 1 Dec 2026)</li>
+    </ol>
+  </article>
+</Layout>

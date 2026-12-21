@@ -1,0 +1,54 @@
+---
+import ModelFacts from '../../../../components/ModelFacts.astro';
+import Layout from '../../../../layouts/Layout.astro';
+import '../../../../styles/ai.css';
+---
+
+<Layout
+  title="GPT-6.3 Astra - A.I. - Rycode"
+  description="GPT-6.3 Astra, OpenAI’s flagship model for hard professional work, released 11 December 2026 at $8 input, $0.40 cached input, and $40 output per million tokens, with a 1.05M context window, native audio and video understanding, and persistent mode."
+  variant="ai"
+>
+  <article class="ai-model">
+    <p class="ai-model-kicker">OpenAI · GPT-6.3</p>
+    <h1 class="ai-model-title">GPT-6.3 Astra</h1>
+    <p class="ai-model-dek">GPT-6.3 Astra is OpenAI’s new flagship model “for your hardest work,” released 11 December 2026, per <a href="https://openai.com/index/introducing-gpt-6-3-astra/">Introducing GPT-6.3 Astra</a> [1]. OpenAI says it is smarter, faster, and a better collaborator than <a href="/ai/models/openai/gpt-6-2-astra/">GPT-6.2 Astra</a>, with native perception of motion and sound alongside text and images. The API id is <code>gpt-6.3-astra</code> [1][2]. Context is 1,050,000 tokens, with up to 922,000 input tokens and 128,000 output tokens, per the <a href="https://developers.openai.com/api/docs/models/gpt-6.3-astra">GPT-6.3 Astra API model page</a> [2]. Standard API prices match GPT-6.2 Astra: $8 per million input tokens, $0.40 per million cached input tokens, and $40 per million output tokens [1][2]. Tokens are the word pieces models are billed by.</p>
+    <hr class="ai-model-rule" />
+    <ModelFacts />
+    <h2 class="ai-model-section">Training</h2>
+    <p>Parameter count, training compute, dataset, and training method are not in the sources on this page. The API model page lists a knowledge cutoff of 18 May 2026 [2].</p>
+    <h2 class="ai-model-section">Inference</h2>
+    <p>The API model page lists text, image, and audio input and text output, and supports the video understanding tool on the Responses API [2]. OpenAI also rolls out audio and video understanding in ChatGPT and Codex by dropping in a recording [1]. Reasoning effort supports <code>low</code>, <code>medium</code>, <code>high</code>, <code>xhigh</code>, and <code>max</code>, or persistent reasoning across multiple tool calls when persistent mode is enabled [1][2]. GPT-6.3 Astra supports Fast mode but not Ultrafast mode [2].</p>
+    <h2 class="ai-model-section">Context</h2>
+    <p>Context is how much text the model can take in and write in one job. The API model page lists a 1,050,000-token context window, 922,000 max input tokens, and 128,000 max output tokens [2]. For requests with more than 272K input tokens, input and cache rates double and output costs 1.5 times the short-context rate for the full request [2].</p>
+    <h2 class="ai-model-section">Persistent mode</h2>
+    <p>OpenAI introduces persistent mode in Codex and the Responses API with GPT-6.3 Astra [1]. Persistent mode gives Astra more wall-clock time on a single request than a fixed reasoning effort would, so it can work independently for hours, sometimes more than a day, and use what it learns from each attempt on the next [1].</p>
+    <h2 class="ai-model-section">Benchmarking</h2>
+    <p>Artificial Analysis scores GPT-6.3 Astra 61 on its Intelligence Index v5.1 at max effort, fetched 21 December 2026 [3]. That score is on this site’s <a href="/ai/#aiBench">benchmark table</a>. OpenAI’s announce table lists many lab scores; those are OpenAI’s claims and are not repeated here.</p>
+    <h2 class="ai-model-section">Access and pricing</h2>
+    <p>OpenAI says GPT-6.3 Astra is rolling out starting 11 December 2026 in ChatGPT and Codex for Plus, Pro, Business, Edu, and Enterprise users, and in the API as <code>gpt-6.3-astra</code> [1].</p>
+    <div class="ai-model-table-wrap">
+      <table class="ai-model-table">
+        <thead>
+          <tr>
+            <th scope="col"></th>
+            <th scope="col">Standard, per million tokens</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Input</td><td>$8.00</td></tr>
+          <tr><td>Cached input</td><td>$0.40</td></tr>
+          <tr><td>Cache writes (30 minutes)</td><td>$10.00</td></tr>
+          <tr><td>Output</td><td>$40.00</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>These are short-context Standard rates from the API model page [2]. Batch costs 50% of Standard rates, and Fast mode costs twice the Standard rate for the same context length [2].</p>
+    <h2 class="ai-model-section">Sources</h2>
+    <ol class="ai-model-sources">
+      <li><a href="https://openai.com/index/introducing-gpt-6-3-astra/">Introducing GPT-6.3 Astra</a> (OpenAI)</li>
+      <li><a href="https://developers.openai.com/api/docs/models/gpt-6.3-astra">GPT-6.3 Astra</a> (OpenAI API model page)</li>
+      <li><a href="https://artificialanalysis.ai/models/gpt-6-3-astra">GPT-6.3 Astra</a> (Artificial Analysis model page, checked 21 Dec 2026)</li>
+    </ol>
+  </article>
+</Layout>

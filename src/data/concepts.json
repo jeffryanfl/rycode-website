@@ -19,7 +19,13 @@
         "/ai/glossary/",
         "/ai/models/more-labs/mistral-large-4/",
         "/ai/models/more-labs/cohere-command-a-plus/",
-        "/ai/models/more-labs/inkling/"
+        "/ai/models/more-labs/inkling/",
+        "/ai/models/open-weight/minimax-m4/",
+        "/ai/models/open-weight/glm-5-4/",
+        "/ai/models/meta/muse/glimmer-1-5/",
+        "/ai/models/more-labs/mistral-5-flash/",
+        "/ai/models/more-labs/mistral-5-nano/",
+        "/ai/models/more-labs/amazon-ergo/"
       ],
       "links": [
         "frontier-pricing",
@@ -53,7 +59,15 @@
         "/ai/models/google/gemini-4-hydrogen/",
         "/ai/models/openai/gpt-6-2-astra/",
         "/ai/models/openai/gpt-6-2-sol/",
-        "/ai/models/google/gemini-4-neon/"
+        "/ai/models/google/gemini-4-neon/",
+        "/ai/models/openai/gpt-6-3-astra/",
+        "/ai/models/google/gemini-helium/",
+        "/ai/models/open-weight/minimax-m4/",
+        "/ai/models/open-weight/glm-5-4/",
+        "/ai/models/more-labs/mistral-5-flash/",
+        "/ai/models/more-labs/mistral-5-nano/",
+        "/ai/models/more-labs/amazon-ergo/",
+        "/ai/models/meta/muse/realtime-voice/"
       ],
       "links": [
         "open-weights",
@@ -350,7 +364,16 @@
         "/ai/models/google/gemini-4-hydrogen/",
         "/ai/models/openai/gpt-6-2-astra/",
         "/ai/models/openai/gpt-6-2-sol/",
-        "/ai/models/google/gemini-4-neon/"
+        "/ai/models/google/gemini-4-neon/",
+        "/ai/models/openai/gpt-6-3-astra/",
+        "/ai/models/google/gemini-helium/",
+        "/ai/models/meta/muse/glimmer-1-5/",
+        "/ai/models/meta/muse/realtime-voice/",
+        "/ai/models/meta/muse/image-2/",
+        "/ai/models/meta/muse/video-2/",
+        "/ai/models/more-labs/mistral-5-flash/",
+        "/ai/models/more-labs/mistral-5-nano/",
+        "/ai/models/more-labs/amazon-ergo/"
       ],
       "links": [
         "open-weights",

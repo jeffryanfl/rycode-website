@@ -1,0 +1,48 @@
+---
+import ModelFacts from '../../../../components/ModelFacts.astro';
+import Layout from '../../../../layouts/Layout.astro';
+import '../../../../styles/ai.css';
+---
+
+<Layout
+  title="Gemini Helium - A.I. - Rycode"
+  description="Gemini Helium, Google’s fast Gemini model for high-volume agentic work, introduced 18 December 2026 at $1.50 input and $7.50 output per million tokens with a 1M context window."
+  variant="ai"
+>
+  <article class="ai-model">
+    <p class="ai-model-kicker">Google · Gemini</p>
+    <h1 class="ai-model-title">Gemini Helium</h1>
+    <p class="ai-model-dek">Gemini Helium is a Google DeepMind model introduced 18 December 2026. In <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Introducing Gemini Helium</a>, Google says it replaces <a href="/ai/models/google/gemini-4-hydrogen/">Gemini 4 Hydrogen</a> as the fast execution model in the Gemini 4 lineup, with stronger performance at lower latency and cost for high-volume coding, subagent work, and everyday tasks [1]. Google recommends Helium as the upgrade path from <a href="/ai/models/google/gemini-flash/">Gemini 3.8 Flash</a> and earlier Flash models [1]. The API id is <code>gemini-helium</code> [1]. On the paid tier, the Standard price is $1.50 per million input tokens and $7.50 per million output tokens across a 1,048,576-token unified context window [1]. Output price includes thinking tokens [1]. Tokens are the word pieces models are billed by.</p>
+    <hr class="ai-model-rule" />
+    <ModelFacts />
+    <h2 class="ai-model-section">Training</h2>
+    <p>Parameter count, training compute, dataset, and training method are not in the sources on this page.</p>
+    <h2 class="ai-model-section">Inference</h2>
+    <p>Google says Helium supports thinking at levels including <code>minimal</code> (reintroduced for developers via the API), through <code>xhigh</code> [1]. Inputs include text, image, video, audio, and PDF, and output is text, per Google’s Gemini API materials cited in the launch post [1].</p>
+    <h2 class="ai-model-section">Context</h2>
+    <p>Context is how much text the model can take in and write in one job. Google says Helium has a 1 million-token context window on the Gemini API [1].</p>
+    <h2 class="ai-model-section">Benchmarking</h2>
+    <p>Artificial Analysis scores Gemini Helium 55 on its Intelligence Index v5.1 at xhigh effort, fetched 21 December 2026 [2]. Google’s launch post cites AutomationBench v1.5 at 52.0% and other lab tables; those are Google’s claims, not repeated here [1].</p>
+    <h2 class="ai-model-section">Access and pricing</h2>
+    <p>As of 18 December 2026, Google says Helium is rolling out globally across the Gemini API, Google AI Studio, Google Antigravity, Gemini for business, the Gemini app, and AI Mode in Search for Google AI Pro and Ultra subscribers [1]. Google also makes Helium the default model for the new consumer Gemini agent [1].</p>
+    <div class="ai-model-table-wrap">
+      <table class="ai-model-table">
+        <thead>
+          <tr>
+            <th scope="col"></th>
+            <th scope="col">Paid tier, per million tokens</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Input</td><td>$1.50</td></tr>
+          <tr><td>Output</td><td>$7.50</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h2 class="ai-model-section">Sources</h2>
+    <ol class="ai-model-sources">
+      <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Introducing Gemini Helium</a> (Google, 18 Dec 2026)</li>
+      <li><a href="https://artificialanalysis.ai/models/gemini-helium">Gemini Helium</a> (Artificial Analysis model page, checked 21 Dec 2026)</li>
+    </ol>
+  </article>
+</Layout>

@@ -1,0 +1,42 @@
+---
+import ModelFacts from '../../../../components/ModelFacts.astro';
+import Layout from '../../../../layouts/Layout.astro';
+import '../../../../styles/ai.css';
+---
+
+<Layout
+  title="GLM-5.4 - A.I. - Rycode"
+  description="GLM-5.4 is Z.ai’s Loop Transformer flagship with API access from 2 December 2026 at $1.40 input, $0.26 cached input, and $4.40 output per million tokens; open weights are planned on Hugging Face."
+  variant="ai"
+>
+  <article class="ai-model">
+    <p class="ai-model-kicker">Open weight · API live</p>
+    <h1 class="ai-model-title">GLM-5.4</h1>
+    <p class="ai-model-dek">GLM-5.4 is Z.ai’s flagship model built on a Loop Transformer architecture, with direct API access from 2 December 2026 (<a href="https://docs.z.ai/guides/llm/glm-5.4">GLM-5.4 overview</a> [1]). The Chat Completions model code is <code>glm-5.4</code> at <code>https://api.z.ai/api/paas/v4</code> [1]. Z.ai lists a 1M-token context window, up to 128K output tokens, and video, image, text, and file input with text output [1]. Z.ai publishes weights at <code>zai-org/GLM-5.4</code> on Hugging Face; this card treats weights as planned until Z.ai’s own release post confirms download [1][2].</p>
+    <hr class="ai-model-rule" />
+    <ModelFacts />
+    <h2 class="ai-model-section">Inference</h2>
+    <p>Z.ai recommends <code>temperature: 1</code>, <code>top_p: 0.95</code>, and <code>reasoning_effort: max</code>, with thinking always enabled [1]. Streaming tool calls require both <code>stream</code> and <code>tool_stream</code> [1].</p>
+    <h2 class="ai-model-section">Benchmarking</h2>
+    <p>Artificial Analysis scores GLM-5.4 37 on its Intelligence Index v5.1 at max effort, fetched 21 December 2026 [3].</p>
+    <h2 class="ai-model-section">Access and pricing</h2>
+    <p>Z.ai’s API pricing page lists the same per-token rates for GLM-5.4 as for <a href="/ai/models/open-weight/glm-5-3/">GLM-5.3</a> [1][4]:</p>
+    <div class="ai-model-table-wrap">
+      <table class="ai-model-table ai-model-table--prose">
+        <thead><tr><th scope="col"></th><th scope="col">Per million tokens</th></tr></thead>
+        <tbody>
+          <tr><td>Input</td><td>$1.40</td></tr>
+          <tr><td>Cached input</td><td>$0.26</td></tr>
+          <tr><td>Output</td><td>$4.40</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h2 class="ai-model-section">Sources</h2>
+    <ol class="ai-model-sources">
+      <li><a href="https://docs.z.ai/guides/llm/glm-5.4">GLM-5.4</a> (Z.ai developer docs)</li>
+      <li><a href="https://huggingface.co/zai-org/GLM-5.4">zai-org/GLM-5.4</a> (Hugging Face)</li>
+      <li><a href="https://artificialanalysis.ai/models/glm-5-4">GLM-5.4</a> (Artificial Analysis, checked 21 Dec 2026)</li>
+      <li><a href="https://docs.z.ai/guides/overview/pricing">Z.ai API pricing</a></li>
+    </ol>
+  </article>
+</Layout>

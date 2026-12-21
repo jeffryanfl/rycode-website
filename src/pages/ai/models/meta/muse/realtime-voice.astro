@@ -1,0 +1,30 @@
+---
+import ModelFacts from '../../../../../components/ModelFacts.astro';
+import Layout from '../../../../../layouts/Layout.astro';
+import '../../../../../styles/ai.css';
+---
+
+<Layout
+  title="Muse Realtime Voice - Meta - A.I. - Rycode"
+  description="Muse Realtime Voice is Meta’s speech-to-speech model on the Meta Model API, released 17 December 2026, billed at $0.02 per minute of session time plus backend reasoning tokens."
+  variant="ai"
+>
+  <article class="ai-model">
+    <p class="ai-model-kicker">Meta · Muse</p>
+    <h1 class="ai-model-title">Muse Realtime Voice</h1>
+    <p class="ai-model-dek">Muse Realtime Voice is Meta’s speech-to-speech model for fluid voice agents, released 17 December 2026 (<a href="https://research.meta.ai/blog/muse-realtime-voice">Introducing Muse Realtime Voice</a> [1]). It powers voice in Muse and is available to developers through the Meta Model API, LiveKit, and Pipecat [1]. Sessions use a WebSocket: microphone audio in, spoken audio out, with optional delegation to a Muse text model or your own agent while the voice layer keeps talking [1][2].</p>
+    <hr class="ai-model-rule" />
+    <ModelFacts />
+    <h2 class="ai-model-section">Inference</h2>
+    <p>This is not a text-token chat SKU. The voice model handles turn-taking speech; when a request needs lookup, deeper reasoning, or tool use, it can delegate work to a backend text model while continuing the conversation [1][2]. Meta documents more than 200 preset voices, developer instructions for persona and policy, endpointing settings for how long the model waits after the user stops speaking, and eleven extensively verified languages on the initial release [1][2]. It is audio-only, not full-duplex video [1].</p>
+    <h2 class="ai-model-section">Benchmarking</h2>
+    <p>Meta cites an Artificial Analysis Speech-to-Speech Index score of 87 using a Muse Ember 1.0 (Max) backend, as reported by Artificial Analysis in private evaluation in December 2026 [1]. τ-Voice 2.0 and other tables in Meta’s post are lab or vendor claims [1].</p>
+    <h2 class="ai-model-section">Access and pricing</h2>
+    <p>Meta Model API docs bill connected session time at $0.02 per minute from handshake until the socket closes, including silence, plus separate charges for backend text tokens when delegation is enabled [2]. Maximum session length is 60 minutes [2].</p>
+    <h2 class="ai-model-section">Sources</h2>
+    <ol class="ai-model-sources">
+      <li><a href="https://research.meta.ai/blog/muse-realtime-voice">Introducing Muse Realtime Voice</a> (Meta, 17 Dec 2026)</li>
+      <li><a href="https://dev.meta.ai/docs/muse-realtime-voice">Speech to speech with Muse Realtime Voice</a> (Meta Model API)</li>
+    </ol>
+  </article>
+</Layout>

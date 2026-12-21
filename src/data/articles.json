@@ -1,199 +1,563 @@
 [
   {
-    "href": "/ai/ai-regulation/",
-    "title": "AI regulation - A.I.",
-    "description": "Where AI rules stand: the EU AI Act, enforced from 2 August 2026, and what it asks of model makers and apps.",
-    "date": "2026-10-13",
+    "href": "/ai/models/google/gemini-helium/",
+    "title": "Gemini Helium",
+    "description": "Google fast Gemini model replacing Hydrogen.",
+    "date": "2026-12-18",
     "section": "ai",
-    "series": "ai-dive",
+    "series": "ai-google",
     "crumbs": [
       {
         "href": "/ai/",
         "label": "A.I."
+      },
+      {
+        "href": "/ai/models/google/",
+        "label": "Google"
       }
     ],
-    "file": "src/pages/ai/ai-regulation.astro",
-    "slug": "ai-ai-regulation"
+    "file": "src/pages/ai/models/google/gemini-helium.astro",
+    "slug": "ai-models-google-gemini-helium"
   },
   {
-    "href": "/ai/glossary/",
-    "title": "AI glossary",
-    "description": "Twenty plain terms for models, serving, and agents on this site",
-    "date": "2026-09-28",
+    "href": "/ai/models/meta/muse/glimmer-1-5/",
+    "title": "Muse Glimmer 1.5",
+    "description": "Meta 30B Apache 2.0 local agentic model.",
+    "date": "2026-12-18",
     "section": "ai",
-    "series": "ai-dive",
+    "series": "ai-meta-muse",
     "crumbs": [
       {
         "href": "/ai/",
         "label": "A.I."
+      },
+      {
+        "href": "/ai/models/meta/muse/",
+        "label": "Muse"
       }
     ],
-    "file": "src/pages/ai/glossary.astro",
-    "slug": "ai-glossary"
+    "file": "src/pages/ai/models/meta/muse/glimmer-1-5.astro",
+    "slug": "ai-models-meta-muse-glimmer-1-5"
   },
   {
-    "href": "/ai/hardware/ai-clouds/",
-    "title": "AI cloud providers - Hardware",
-    "description": "AI clouds rent GPUs by the hour to labs and companies. CoreWeave and Nebius, with figures from their Q2 2026 results.",
-    "date": "2026-10-13",
+    "href": "/ai/models/meta/muse/realtime-voice/",
+    "title": "Muse Realtime Voice",
+    "description": "Speech-to-speech on Meta Model API.",
+    "date": "2026-12-17",
     "section": "ai",
-    "series": "ai-hardware",
+    "series": "ai-meta-muse",
     "crumbs": [
       {
         "href": "/ai/",
         "label": "A.I."
       },
       {
-        "href": "/ai/hardware/",
-        "label": "Hardware"
+        "href": "/ai/models/meta/muse/",
+        "label": "Muse"
       }
     ],
-    "file": "src/pages/ai/hardware/ai-clouds.astro",
-    "slug": "ai-hardware-ai-clouds"
+    "file": "src/pages/ai/models/meta/muse/realtime-voice.astro",
+    "slug": "ai-models-meta-muse-realtime-voice"
   },
   {
-    "href": "/ai/hardware/chips/ascend/",
-    "title": "Ascend 910C",
-    "description": "The Ascend 910C is Huawei's current AI chip. Up to 384 of them form the Atlas 900 A3 SuperPoD, rated by Huawei at up to 307.2 PFLOPS of FP16, with 128 GB of memory per chip.",
-    "date": "2026-10-09",
+    "href": "/ai/models/more-labs/mistral-5-flash/",
+    "title": "Mistral 5 Flash",
+    "description": "Mistral NemoChonk preview open model.",
+    "date": "2026-12-17",
     "section": "ai",
-    "series": "ai-hardware",
+    "series": "ai-more-labs",
     "crumbs": [
       {
         "href": "/ai/",
         "label": "A.I."
       },
       {
-        "href": "/ai/hardware/",
-        "label": "Hardware"
-      },
-      {
-        "href": "/ai/hardware/chips/",
-        "label": "Chips"
+        "href": "/ai/models/more-labs/",
+        "label": "More labs"
       }
     ],
-    "file": "src/pages/ai/hardware/chips/ascend.astro",
-    "slug": "ai-hardware-chips-ascend"
+    "file": "src/pages/ai/models/more-labs/mistral-5-flash.astro",
+    "slug": "ai-models-more-labs-mistral-5-flash"
   },
   {
-    "href": "/ai/hardware/chips/blackwell/",
-    "title": "Blackwell",
-    "description": "GB300 NVL72 is 72 Blackwell Ultra GPUs and 36 Grace CPUs, with 20 TB of GPU memory, 130 TB/s NVLink, and 1,440 PFLOPS of FP4 Tensor Core with sparsity.",
-    "date": "2026-10-04",
+    "href": "/ai/models/more-labs/mistral-5-nano/",
+    "title": "Mistral 5 Nano",
+    "description": "Smaller Mistral NemoChonk preview.",
+    "date": "2026-12-17",
     "section": "ai",
-    "series": "ai-hardware",
+    "series": "ai-more-labs",
     "crumbs": [
       {
         "href": "/ai/",
         "label": "A.I."
       },
       {
-        "href": "/ai/hardware/",
-        "label": "Hardware"
-      },
-      {
-        "href": "/ai/hardware/chips/",
-        "label": "Chips"
+        "href": "/ai/models/more-labs/",
+        "label": "More labs"
       }
     ],
-    "file": "src/pages/ai/hardware/chips/blackwell.astro",
-    "slug": "ai-hardware-chips-blackwell"
+    "file": "src/pages/ai/models/more-labs/mistral-5-nano.astro",
+    "slug": "ai-models-more-labs-mistral-5-nano"
   },
   {
-    "href": "/ai/hardware/chips/cerebras-wse/",
-    "title": "Cerebras WSE-3",
-    "description": "The Cerebras WSE-3 is one chip the size of a silicon wafer: 4 trillion transistors, 900,000 AI cores, 44 GB of on-chip SRAM, and 125 PFLOPS of peak AI compute.",
-    "date": "2026-10-09",
+    "href": "/ai/models/meta/muse/image-2/",
+    "title": "Muse Image 2",
+    "description": "Meta image generation and editing model.",
+    "date": "2026-12-16",
     "section": "ai",
-    "series": "ai-hardware",
+    "series": "ai-meta-muse",
     "crumbs": [
       {
         "href": "/ai/",
         "label": "A.I."
       },
       {
-        "href": "/ai/hardware/",
-        "label": "Hardware"
-      },
-      {
-        "href": "/ai/hardware/chips/",
-        "label": "Chips"
+        "href": "/ai/models/meta/muse/",
+        "label": "Muse"
       }
     ],
-    "file": "src/pages/ai/hardware/chips/cerebras-wse.astro",
-    "slug": "ai-hardware-chips-cerebras-wse"
+    "file": "src/pages/ai/models/meta/muse/image-2.astro",
+    "slug": "ai-models-meta-muse-image-2"
   },
   {
-    "href": "/ai/hardware/chips/groq-3-lpx/",
-    "title": "Groq 3 LPX - Hardware",
-    "description": "Nvidia Groq 3 LPX: 256 Groq 3 LPUs in one rack, 500 MB of SRAM per chip, 128 GB of SRAM and 315 PFLOPS of FP8 per rack, built to sit beside Vera Rubin NVL72.",
-    "date": "2026-10-13",
+    "href": "/ai/models/meta/muse/video-2/",
+    "title": "Muse Video 2",
+    "description": "Meta video model with synchronized audio.",
+    "date": "2026-12-16",
     "section": "ai",
-    "series": "ai-hardware",
+    "series": "ai-meta-muse",
     "crumbs": [
       {
         "href": "/ai/",
         "label": "A.I."
       },
       {
-        "href": "/ai/hardware/",
-        "label": "Hardware"
-      },
-      {
-        "href": "/ai/hardware/chips/",
-        "label": "Chips"
+        "href": "/ai/models/meta/muse/",
+        "label": "Muse"
       }
     ],
-    "file": "src/pages/ai/hardware/chips/groq-3-lpx.astro",
-    "slug": "ai-hardware-chips-groq-3-lpx"
+    "file": "src/pages/ai/models/meta/muse/video-2.astro",
+    "slug": "ai-models-meta-muse-video-2"
   },
   {
-    "href": "/ai/hardware/chips/instinct/",
-    "title": "Instinct",
-    "description": "The custom Instinct GPU is based on the MI450 architecture, with Venice EPYC CPUs, ROCm, and Helios. MI300 and MI350 are the series Meta already runs.",
-    "date": "2026-10-04",
+    "href": "/ai/models/deepseek/flash/",
+    "title": "Flash",
+    "description": "Current recommended API model. DeepSeek-V4.1-Flash-1214, released 14 Dec 2026.",
+    "date": "2026-12-14",
     "section": "ai",
-    "series": "ai-hardware",
+    "series": "ai-deepseek",
     "crumbs": [
       {
         "href": "/ai/",
         "label": "A.I."
       },
       {
-        "href": "/ai/hardware/",
-        "label": "Hardware"
-      },
-      {
-        "href": "/ai/hardware/chips/",
-        "label": "Chips"
+        "href": "/ai/models/deepseek/",
+        "label": "DeepSeek"
       }
     ],
-    "file": "src/pages/ai/hardware/chips/instinct.astro",
-    "slug": "ai-hardware-chips-instinct"
+    "file": "src/pages/ai/models/deepseek/flash.astro",
+    "slug": "ai-models-deepseek-flash"
   },
   {
-    "href": "/ai/hardware/chips/ironwood/",
-    "title": "Ironwood",
-    "description": "Ironwood is Google's seventh-generation TPU, listed at $12 per chip-hour on demand and $5.40 on a three-year commitment in us-central1. Trillium (TPU v6e) is the generation before it.",
-    "date": "2026-10-08",
+    "href": "/ai/models/openai/gpt-6-3-astra/",
+    "title": "GPT-6.3 Astra",
+    "description": "OpenAI flagship with native audio and video understanding.",
+    "date": "2026-12-11",
     "section": "ai",
-    "series": "ai-hardware",
+    "series": "ai-openai",
     "crumbs": [
       {
         "href": "/ai/",
         "label": "A.I."
       },
       {
-        "href": "/ai/hardware/",
-        "label": "Hardware"
-      },
-      {
-        "href": "/ai/hardware/chips/",
-        "label": "Chips"
+        "href": "/ai/models/openai/",
+        "label": "OpenAI"
       }
     ],
-    "file": "src/pages/ai/hardware/chips/ironwood.astro",
-    "slug": "ai-hardware-chips-ironwood"
+    "file": "src/pages/ai/models/openai/gpt-6-3-astra.astro",
+    "slug": "ai-models-openai-gpt-6-3-astra"
+  },
+  {
+    "href": "/ai/models/open-weight/qwen4-35b-a3b/",
+    "title": "Qwen4-35B-A3B",
+    "description": "Alibaba. First Qwen4 open weight. ~35B / ~3.8B active, multimodal MoE, 1M context, Apache 2.0, released 4 Dec 2026.",
+    "date": "2026-12-04",
+    "section": "ai",
+    "series": "ai-open-weight",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/open-weight/",
+        "label": "Open weight"
+      }
+    ],
+    "file": "src/pages/ai/models/open-weight/qwen4-35b-a3b.astro",
+    "slug": "ai-models-open-weight-qwen4-35b-a3b"
+  },
+  {
+    "href": "/ai/models/open-weight/minimax-m4/",
+    "title": "MiniMax M4",
+    "description": "2.74T multimodal MoE on MiniMax API.",
+    "date": "2026-12-03",
+    "section": "ai",
+    "series": "ai-open-weight",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/open-weight/",
+        "label": "Open weight"
+      }
+    ],
+    "file": "src/pages/ai/models/open-weight/minimax-m4.astro",
+    "slug": "ai-models-open-weight-minimax-m4"
+  },
+  {
+    "href": "/ai/models/open-weight/glm-5-4/",
+    "title": "GLM-5.4",
+    "description": "Z.ai Loop Transformer flagship on API.",
+    "date": "2026-12-02",
+    "section": "ai",
+    "series": "ai-open-weight",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/open-weight/",
+        "label": "Open weight"
+      }
+    ],
+    "file": "src/pages/ai/models/open-weight/glm-5-4.astro",
+    "slug": "ai-models-open-weight-glm-5-4"
+  },
+  {
+    "href": "/ai/models/more-labs/amazon-ergo/",
+    "title": "Amazon Ergo",
+    "description": "Amazon Ergo-1.0 on Bedrock.",
+    "date": "2026-12-01",
+    "section": "ai",
+    "series": "ai-more-labs",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/more-labs/",
+        "label": "More labs"
+      }
+    ],
+    "file": "src/pages/ai/models/more-labs/amazon-ergo.astro",
+    "slug": "ai-models-more-labs-amazon-ergo"
+  },
+  {
+    "href": "/ai/models/google/gemini-4-neon/",
+    "title": "Gemini 4 Neon",
+    "description": "Google says Neon balances depth and efficiency, between Carbon and Hydrogen.",
+    "date": "2026-11-18",
+    "section": "ai",
+    "series": "ai-google",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/google/",
+        "label": "Google"
+      }
+    ],
+    "file": "src/pages/ai/models/google/gemini-4-neon.astro",
+    "slug": "ai-models-google-gemini-4-neon"
+  },
+  {
+    "href": "/ai/models/openai/gpt-6-2-astra/",
+    "title": "GPT-6.2 Astra",
+    "description": "Earlier frontier Astra. OpenAI now recommends GPT-6.3 Astra.",
+    "date": "2026-11-17",
+    "section": "ai",
+    "series": "ai-openai",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/openai/",
+        "label": "OpenAI"
+      }
+    ],
+    "file": "src/pages/ai/models/openai/gpt-6-2-astra.astro",
+    "slug": "ai-models-openai-gpt-6-2-astra"
+  },
+  {
+    "href": "/ai/models/openai/gpt-6-2-sol/",
+    "title": "GPT-6.2 Sol",
+    "description": "Everyday model at GPT-6.1 Sol prices.",
+    "date": "2026-11-17",
+    "section": "ai",
+    "series": "ai-openai",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/openai/",
+        "label": "OpenAI"
+      }
+    ],
+    "file": "src/pages/ai/models/openai/gpt-6-2-sol.astro",
+    "slug": "ai-models-openai-gpt-6-2-sol"
+  },
+  {
+    "href": "/ai/models/google/gemini-4-hydrogen/",
+    "title": "Gemini 4 Hydrogen",
+    "description": "Archived fast Gemini 4 model; replaced by Gemini Helium.",
+    "date": "2026-11-12",
+    "section": "ai",
+    "series": "ai-google",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/google/",
+        "label": "Google"
+      }
+    ],
+    "file": "src/pages/ai/models/google/gemini-4-hydrogen.astro",
+    "slug": "ai-models-google-gemini-4-hydrogen"
+  },
+  {
+    "href": "/ai/models/anthropic/claude-fable-5-2/",
+    "title": "Claude Fable 5.2",
+    "description": "Fable 5.1 upgrade for demanding, long-horizon work.",
+    "date": "2026-11-09",
+    "section": "ai",
+    "series": "ai-anthropic",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/anthropic/",
+        "label": "Anthropic"
+      }
+    ],
+    "file": "src/pages/ai/models/anthropic/claude-fable-5-2.astro",
+    "slug": "ai-models-anthropic-claude-fable-5-2"
+  },
+  {
+    "href": "/ai/models/anthropic/claude-mythos-5-2/",
+    "title": "Claude Mythos 5.2",
+    "description": "Fable 5.2 with looser cyber and bio safeguards, verified orgs only.",
+    "date": "2026-11-09",
+    "section": "ai",
+    "series": "ai-anthropic",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/anthropic/",
+        "label": "Anthropic"
+      }
+    ],
+    "file": "src/pages/ai/models/anthropic/claude-mythos-5-2.astro",
+    "slug": "ai-models-anthropic-claude-mythos-5-2"
+  },
+  {
+    "href": "/ai/models/google/gemini-omni-1-2-flash/",
+    "title": "Gemini Omni 1.2 Flash",
+    "description": "Video model: 15-second clips with audio, edited in conversation.",
+    "date": "2026-11-05",
+    "section": "ai",
+    "series": "ai-google",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/google/",
+        "label": "Google"
+      }
+    ],
+    "file": "src/pages/ai/models/google/gemini-omni-1-2-flash.astro",
+    "slug": "ai-models-google-gemini-omni-1-2-flash"
+  },
+  {
+    "href": "/ai/models/openai/gpt-6-cyber/",
+    "title": "GPT-6 Cyber",
+    "description": "Security model for authorized exploit work, Daybreak Red only.",
+    "date": "2026-11-05",
+    "section": "ai",
+    "series": "ai-openai",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/openai/",
+        "label": "OpenAI"
+      }
+    ],
+    "file": "src/pages/ai/models/openai/gpt-6-cyber.astro",
+    "slug": "ai-models-openai-gpt-6-cyber"
+  },
+  {
+    "href": "/ai/models/google/gemini-4-carbon/",
+    "title": "Gemini 4 Carbon",
+    "description": "Now available on the paid Gemini API and in Google AI Studio, as of 10 Nov 2026.",
+    "date": "2026-10-28",
+    "section": "ai",
+    "series": "ai-google",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/google/",
+        "label": "Google"
+      }
+    ],
+    "file": "src/pages/ai/models/google/gemini-4-carbon.astro",
+    "slug": "ai-models-google-gemini-4-carbon"
+  },
+  {
+    "href": "/ai/models/openai/gpt-6.1-terra/",
+    "title": "GPT-6.1 Terra",
+    "description": "Fast, lower-cost GPT-6.1 tier for computer use.",
+    "date": "2026-10-26",
+    "section": "ai",
+    "series": "ai-openai",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/openai/",
+        "label": "OpenAI"
+      }
+    ],
+    "file": "src/pages/ai/models/openai/gpt-6.1-terra.astro",
+    "slug": "ai-models-openai-gpt-6.1-terra"
+  },
+  {
+    "href": "/ai/models/open-weight/kimi-k3-1-pro/",
+    "title": "Kimi K3.1 Pro",
+    "description": "Moonshot. Post-trained K3, API only until weights ship by 4 Nov.",
+    "date": "2026-10-23",
+    "section": "ai",
+    "series": "ai-open-weight",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/open-weight/",
+        "label": "Open weight"
+      }
+    ],
+    "file": "src/pages/ai/models/open-weight/kimi-k3-1-pro.astro",
+    "slug": "ai-models-open-weight-kimi-k3-1-pro"
+  },
+  {
+    "href": "/ai/agents/claude-duet/",
+    "title": "Claude Duet",
+    "description": "Anthropic's always-on personal agent on a cloud virtual machine for US Claude Pro and Max.",
+    "date": "2026-10-22",
+    "section": "ai",
+    "series": "ai-agents",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/agents/",
+        "label": "Agent tools"
+      }
+    ],
+    "file": "src/pages/ai/agents/claude-duet.astro",
+    "slug": "ai-agents-claude-duet"
+  },
+  {
+    "href": "/ai/agents/dots/",
+    "title": "dots",
+    "description": "OpenAI's always-on ChatGPT agent powered by GPT-6 Astra, with its own cloud computer.",
+    "date": "2026-10-22",
+    "section": "ai",
+    "series": "ai-agents",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/agents/",
+        "label": "Agent tools"
+      }
+    ],
+    "file": "src/pages/ai/agents/dots.astro",
+    "slug": "ai-agents-dots"
+  },
+  {
+    "href": "/ai/agents/grok-bot/",
+    "title": "Grok Bot",
+    "description": "SpaceXAI named Bots on a persistent cloud computer, with Cursor apps and paid plan access.",
+    "date": "2026-10-22",
+    "section": "ai",
+    "series": "ai-agents",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/agents/",
+        "label": "Agent tools"
+      }
+    ],
+    "file": "src/pages/ai/agents/grok-bot.astro",
+    "slug": "ai-agents-grok-bot"
+  },
+  {
+    "href": "/ai/agents/muse/",
+    "title": "Muse",
+    "description": "Meta's personal agent in an isolated cloud VM, with connectors and optional paid plans.",
+    "date": "2026-10-22",
+    "section": "ai",
+    "series": "ai-agents",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/agents/",
+        "label": "Agent tools"
+      }
+    ],
+    "file": "src/pages/ai/agents/muse.astro",
+    "slug": "ai-agents-muse"
   },
   {
     "href": "/ai/hardware/chips/intel-d270/",
@@ -220,6 +584,159 @@
     "slug": "ai-hardware-chips-intel-d270"
   },
   {
+    "href": "/ai/models/deepseek/v4-1-flash/",
+    "title": "V4.1-Flash-1017",
+    "description": "Archived. DeepSeek-V4.1-Flash-1017, upgraded to V4.1-Flash-1214 on 14 Dec 2026.",
+    "date": "2026-10-17",
+    "section": "ai",
+    "series": "ai-deepseek",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/deepseek/",
+        "label": "DeepSeek"
+      }
+    ],
+    "file": "src/pages/ai/models/deepseek/v4-1-flash.astro",
+    "slug": "ai-models-deepseek-v4-1-flash"
+  },
+  {
+    "href": "/ai/models/archive/",
+    "title": "Model archive",
+    "description": "Older AI models that a newer model from the same lab replaced, or that the lab now steers users away from",
+    "date": "2026-10-16",
+    "section": "ai",
+    "series": "ai-dive",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      }
+    ],
+    "file": "src/pages/ai/models/archive.astro",
+    "slug": "ai-models-archive"
+  },
+  {
+    "href": "/ai/models/open-weight/beam/",
+    "title": "Beam 1.0",
+    "description": "Reflection. First model. 501B total, 23B active, 1M context. Apache 2.0, released 16 Oct 2026.",
+    "date": "2026-10-16",
+    "section": "ai",
+    "series": "ai-open-weight",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/open-weight/",
+        "label": "Open weight"
+      }
+    ],
+    "file": "src/pages/ai/models/open-weight/beam.astro",
+    "slug": "ai-models-open-weight-beam"
+  },
+  {
+    "href": "/ai/models/meta/muse/spark-open/",
+    "title": "Muse Spark Open",
+    "description": "Open-weight Spark: 816B total, 42B active, 1M context. Released 15 Oct 2026.",
+    "date": "2026-10-15",
+    "section": "ai",
+    "series": "ai-meta",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/meta/",
+        "label": "Meta"
+      }
+    ],
+    "file": "src/pages/ai/models/meta/muse/spark-open.astro",
+    "slug": "ai-models-meta-muse-spark-open"
+  },
+  {
+    "href": "/economics/saas/",
+    "title": "SaaS tracker",
+    "description": "Twenty-three public subscription software companies by sector: weekly Friday closes, market value, and the numbers from their SEC filings.",
+    "date": "2026-10-15",
+    "section": "economics",
+    "series": "economics",
+    "crumbs": [
+      {
+        "href": "/economics/",
+        "label": "Economics"
+      }
+    ],
+    "file": "src/pages/economics/saas.astro",
+    "slug": "economics-saas",
+    "minutes": 3
+  },
+  {
+    "href": "/ai/ai-regulation/",
+    "title": "AI regulation - A.I.",
+    "description": "Where AI rules stand: the EU AI Act, enforced from 2 August 2026, and what it asks of model makers and apps.",
+    "date": "2026-10-13",
+    "section": "ai",
+    "series": "ai-dive",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      }
+    ],
+    "file": "src/pages/ai/ai-regulation.astro",
+    "slug": "ai-ai-regulation"
+  },
+  {
+    "href": "/ai/hardware/ai-clouds/",
+    "title": "AI cloud providers - Hardware",
+    "description": "AI clouds rent GPUs by the hour to labs and companies. CoreWeave and Nebius, with figures from their Q2 2026 results.",
+    "date": "2026-10-13",
+    "section": "ai",
+    "series": "ai-hardware",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/hardware/",
+        "label": "Hardware"
+      }
+    ],
+    "file": "src/pages/ai/hardware/ai-clouds.astro",
+    "slug": "ai-hardware-ai-clouds"
+  },
+  {
+    "href": "/ai/hardware/chips/groq-3-lpx/",
+    "title": "Groq 3 LPX - Hardware",
+    "description": "Nvidia Groq 3 LPX: 256 Groq 3 LPUs in one rack, 500 MB of SRAM per chip, 128 GB of SRAM and 315 PFLOPS of FP8 per rack, built to sit beside Vera Rubin NVL72.",
+    "date": "2026-10-13",
+    "section": "ai",
+    "series": "ai-hardware",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/hardware/",
+        "label": "Hardware"
+      },
+      {
+        "href": "/ai/hardware/chips/",
+        "label": "Chips"
+      }
+    ],
+    "file": "src/pages/ai/hardware/chips/groq-3-lpx.astro",
+    "slug": "ai-hardware-chips-groq-3-lpx"
+  },
+  {
     "href": "/ai/hardware/chips/jalapeno/",
     "title": "Jalapeño - Hardware",
     "description": "Jalapeño is OpenAI's first custom inference chip, built with Broadcom: 13.4 PFLOPS of MXFP4, 216 GiB of HBM4 at 15.4 TB/s, 700 W.",
@@ -242,54 +759,6 @@
     ],
     "file": "src/pages/ai/hardware/chips/jalapeno.astro",
     "slug": "ai-hardware-chips-jalapeno"
-  },
-  {
-    "href": "/ai/hardware/chips/maia/",
-    "title": "Maia 200",
-    "description": "Maia 200 is Microsoft's own inference chip: TSMC 3nm, over 10 PFLOPS of FP4, 216 GB of HBM3e at 7 TB/s, in a 750 W envelope.",
-    "date": "2026-10-09",
-    "section": "ai",
-    "series": "ai-hardware",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/hardware/",
-        "label": "Hardware"
-      },
-      {
-        "href": "/ai/hardware/chips/",
-        "label": "Chips"
-      }
-    ],
-    "file": "src/pages/ai/hardware/chips/maia.astro",
-    "slug": "ai-hardware-chips-maia"
-  },
-  {
-    "href": "/ai/hardware/chips/meta/",
-    "title": "Meta stack",
-    "description": "Meta's stack is MTIA, a Broadcom 2nm accelerator through 2029, millions of Nvidia Blackwell and Rubin GPUs, and up to 6 gigawatts of AMD Instinct.",
-    "date": "2026-10-04",
-    "section": "ai",
-    "series": "ai-hardware",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/hardware/",
-        "label": "Hardware"
-      },
-      {
-        "href": "/ai/hardware/chips/",
-        "label": "Chips"
-      }
-    ],
-    "file": "src/pages/ai/hardware/chips/meta.astro",
-    "slug": "ai-hardware-chips-meta"
   },
   {
     "href": "/ai/hardware/chips/mi455x/",
@@ -316,78 +785,6 @@
     "slug": "ai-hardware-chips-mi455x"
   },
   {
-    "href": "/ai/hardware/chips/mtia/",
-    "title": "MTIA",
-    "description": "MTIA 300, 400, 450, and 500. The 300 is in production with 216 GB HBM3E. The 400 is a 72-accelerator rack. Compute FLOPS from the 300 to the 500 is 25x.",
-    "date": "2026-10-04",
-    "section": "ai",
-    "series": "ai-hardware",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/hardware/",
-        "label": "Hardware"
-      },
-      {
-        "href": "/ai/hardware/chips/",
-        "label": "Chips"
-      }
-    ],
-    "file": "src/pages/ai/hardware/chips/mtia.astro",
-    "slug": "ai-hardware-chips-mtia"
-  },
-  {
-    "href": "/ai/hardware/chips/rubin/",
-    "title": "Rubin",
-    "description": "The Rubin GPU is 50 PFLOPS of NVFP4 inference and 288 GB of HBM4. Vera Rubin NVL72 is 72 Rubin GPUs and 36 Vera CPUs.",
-    "date": "2026-10-04",
-    "section": "ai",
-    "series": "ai-hardware",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/hardware/",
-        "label": "Hardware"
-      },
-      {
-        "href": "/ai/hardware/chips/",
-        "label": "Chips"
-      }
-    ],
-    "file": "src/pages/ai/hardware/chips/rubin.astro",
-    "slug": "ai-hardware-chips-rubin"
-  },
-  {
-    "href": "/ai/hardware/chips/terafab/",
-    "title": "Terafab",
-    "description": "Chip fab. SpaceX and Tesla. Phase 1 is $16.8B.",
-    "date": "2026-09-13",
-    "section": "ai",
-    "series": "ai-hardware",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/hardware/",
-        "label": "Hardware"
-      },
-      {
-        "href": "/ai/hardware/chips/",
-        "label": "Chips"
-      }
-    ],
-    "file": "src/pages/ai/hardware/chips/terafab.astro",
-    "slug": "ai-hardware-chips-terafab"
-  },
-  {
     "href": "/ai/hardware/chips/tpu-8/",
     "title": "TPU 8t and TPU 8i - Hardware",
     "description": "Google's eighth-generation TPUs: TPU 8t for training, in 9,600-chip superpods, and TPU 8i for inference, with 288 GB of HBM and 384 MB of SRAM.",
@@ -410,30 +807,6 @@
     ],
     "file": "src/pages/ai/hardware/chips/tpu-8.astro",
     "slug": "ai-hardware-chips-tpu-8"
-  },
-  {
-    "href": "/ai/hardware/chips/trainium/",
-    "title": "Trainium2",
-    "description": "Trainium2 is the AI chip Amazon's Annapurna Labs designs for AWS: 1.3 PFLOPS of dense FP8 and 96 GiB of HBM per chip, 64 chips to a Trn2 UltraServer.",
-    "date": "2026-10-09",
-    "section": "ai",
-    "series": "ai-hardware",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/hardware/",
-        "label": "Hardware"
-      },
-      {
-        "href": "/ai/hardware/chips/",
-        "label": "Chips"
-      }
-    ],
-    "file": "src/pages/ai/hardware/chips/trainium.astro",
-    "slug": "ai-hardware-chips-trainium"
   },
   {
     "href": "/ai/hardware/chips/trainium3/",
@@ -460,30 +833,6 @@
     "slug": "ai-hardware-chips-trainium3"
   },
   {
-    "href": "/ai/hardware/data-centers/eagle-mountain/",
-    "title": "Eagle Mountain",
-    "description": "Utah. Raised to more than $3 billion on 14 September 2026.",
-    "date": "2026-10-04",
-    "section": "ai",
-    "series": "ai-hardware",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/hardware/",
-        "label": "Hardware"
-      },
-      {
-        "href": "/ai/hardware/data-centers/",
-        "label": "Data centers"
-      }
-    ],
-    "file": "src/pages/ai/hardware/data-centers/eagle-mountain.astro",
-    "slug": "ai-hardware-data-centers-eagle-mountain"
-  },
-  {
     "href": "/ai/hardware/data-centers/fairwater/",
     "title": "Fairwater - Hardware",
     "description": "Microsoft's Fairwater AI data centers in Wisconsin and Atlanta: hundreds of thousands of Nvidia GB200 and GB300 GPUs on one flat network.",
@@ -506,78 +855,6 @@
     ],
     "file": "src/pages/ai/hardware/data-centers/fairwater.astro",
     "slug": "ai-hardware-data-centers-fairwater"
-  },
-  {
-    "href": "/ai/hardware/data-centers/hyperion/",
-    "title": "Hyperion",
-    "description": "Richland Parish, Louisiana. 5 gigawatts and more than $50 billion.",
-    "date": "2026-10-04",
-    "section": "ai",
-    "series": "ai-hardware",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/hardware/",
-        "label": "Hardware"
-      },
-      {
-        "href": "/ai/hardware/data-centers/",
-        "label": "Data centers"
-      }
-    ],
-    "file": "src/pages/ai/hardware/data-centers/hyperion.astro",
-    "slug": "ai-hardware-data-centers-hyperion"
-  },
-  {
-    "href": "/ai/hardware/data-centers/memphis-colossus/",
-    "title": "Memphis / Colossus",
-    "description": "Training campus in Memphis. 170 PB/s memory bandwidth and 2.8 Tb/s per server.",
-    "date": "2026-09-13",
-    "section": "ai",
-    "series": "ai-hardware",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/hardware/",
-        "label": "Hardware"
-      },
-      {
-        "href": "/ai/hardware/data-centers/",
-        "label": "Data centers"
-      }
-    ],
-    "file": "src/pages/ai/hardware/data-centers/memphis-colossus.astro",
-    "slug": "ai-hardware-data-centers-memphis-colossus"
-  },
-  {
-    "href": "/ai/hardware/data-centers/prometheus/",
-    "title": "Prometheus",
-    "description": "New Albany, Ohio. Over 1 gigawatt and tens of thousands of graphics chips once complete.",
-    "date": "2026-10-04",
-    "section": "ai",
-    "series": "ai-hardware",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/hardware/",
-        "label": "Hardware"
-      },
-      {
-        "href": "/ai/hardware/data-centers/",
-        "label": "Data centers"
-      }
-    ],
-    "file": "src/pages/ai/hardware/data-centers/prometheus.astro",
-    "slug": "ai-hardware-data-centers-prometheus"
   },
   {
     "href": "/ai/hardware/data-centers/rainier/",
@@ -648,30 +925,6 @@
     "slug": "ai-hardware-hbm"
   },
   {
-    "href": "/ai/hardware/power/meta-nuclear/",
-    "title": "Meta nuclear package",
-    "description": "Up to 6.6 gigawatts by 2035.",
-    "date": "2026-10-04",
-    "section": "ai",
-    "series": "ai-hardware",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/hardware/",
-        "label": "Hardware"
-      },
-      {
-        "href": "/ai/hardware/power/",
-        "label": "Power"
-      }
-    ],
-    "file": "src/pages/ai/hardware/power/meta-nuclear.astro",
-    "slug": "ai-hardware-power-meta-nuclear"
-  },
-  {
     "href": "/ai/hardware/tsmc/",
     "title": "TSMC and chip manufacturing - Hardware",
     "description": "Most AI chips are designed by one company and made by TSMC. What a process node is, where N2 and N2P stand, and which AI chips name their TSMC process.",
@@ -690,626 +943,6 @@
     ],
     "file": "src/pages/ai/hardware/tsmc.astro",
     "slug": "ai-hardware-tsmc"
-  },
-  {
-    "href": "/ai/models/anthropic/claude-fable-5-1/",
-    "title": "Claude Fable 5.1",
-    "description": "Archived. Prior Fable; Anthropic now recommends Fable 5.2.",
-    "date": "2026-09-04",
-    "section": "ai",
-    "series": "ai-anthropic",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/anthropic/",
-        "label": "Anthropic"
-      }
-    ],
-    "file": "src/pages/ai/models/anthropic/claude-fable-5-1.astro",
-    "slug": "ai-models-anthropic-claude-fable-5-1"
-  },
-  {
-    "href": "/ai/models/anthropic/claude-haiku-4-5/",
-    "title": "Claude Haiku 4.5",
-    "description": "Prior Haiku.",
-    "date": "2026-09-04",
-    "section": "ai",
-    "series": "ai-anthropic",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/anthropic/",
-        "label": "Anthropic"
-      }
-    ],
-    "file": "src/pages/ai/models/anthropic/claude-haiku-4-5.astro",
-    "slug": "ai-models-anthropic-claude-haiku-4-5"
-  },
-  {
-    "href": "/ai/models/anthropic/claude-haiku-5-5/",
-    "title": "Claude Haiku 5.5",
-    "description": "Third Claude 5.5 model.",
-    "date": "2026-10-07",
-    "section": "ai",
-    "series": "ai-anthropic",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/anthropic/",
-        "label": "Anthropic"
-      }
-    ],
-    "file": "src/pages/ai/models/anthropic/claude-haiku-5-5.astro",
-    "slug": "ai-models-anthropic-claude-haiku-5-5"
-  },
-  {
-    "href": "/ai/models/anthropic/claude-fable-5-2/",
-    "title": "Claude Fable 5.2",
-    "description": "Fable 5.1 upgrade for demanding, long-horizon work.",
-    "date": "2026-11-09",
-    "section": "ai",
-    "series": "ai-anthropic",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/anthropic/",
-        "label": "Anthropic"
-      }
-    ],
-    "file": "src/pages/ai/models/anthropic/claude-fable-5-2.astro",
-    "slug": "ai-models-anthropic-claude-fable-5-2"
-  },
-  {
-    "href": "/ai/models/anthropic/claude-mythos-5-2/",
-    "title": "Claude Mythos 5.2",
-    "description": "Fable 5.2 with looser cyber and bio safeguards, verified orgs only.",
-    "date": "2026-11-09",
-    "section": "ai",
-    "series": "ai-anthropic",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/anthropic/",
-        "label": "Anthropic"
-      }
-    ],
-    "file": "src/pages/ai/models/anthropic/claude-mythos-5-2.astro",
-    "slug": "ai-models-anthropic-claude-mythos-5-2"
-  },
-  {
-    "href": "/ai/models/anthropic/claude-opus-5-5/",
-    "title": "Claude Opus 5.5",
-    "description": "First Claude 5.5 model.",
-    "date": "2026-09-23",
-    "section": "ai",
-    "series": "ai-anthropic",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/anthropic/",
-        "label": "Anthropic"
-      }
-    ],
-    "file": "src/pages/ai/models/anthropic/claude-opus-5-5.astro",
-    "slug": "ai-models-anthropic-claude-opus-5-5"
-  },
-  {
-    "href": "/ai/models/anthropic/claude-opus-5/",
-    "title": "Claude Opus 5",
-    "description": "Default start.",
-    "date": "2026-09-04",
-    "section": "ai",
-    "series": "ai-anthropic",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/anthropic/",
-        "label": "Anthropic"
-      }
-    ],
-    "file": "src/pages/ai/models/anthropic/claude-opus-5.astro",
-    "slug": "ai-models-anthropic-claude-opus-5"
-  },
-  {
-    "href": "/ai/models/anthropic/claude-sonnet-5-5/",
-    "title": "Claude Sonnet 5.5",
-    "description": "Second Claude 5.5 model.",
-    "date": "2026-09-29",
-    "section": "ai",
-    "series": "ai-anthropic",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/anthropic/",
-        "label": "Anthropic"
-      }
-    ],
-    "file": "src/pages/ai/models/anthropic/claude-sonnet-5-5.astro",
-    "slug": "ai-models-anthropic-claude-sonnet-5-5"
-  },
-  {
-    "href": "/ai/models/anthropic/claude-sonnet-5/",
-    "title": "Claude Sonnet 5",
-    "description": "Speed + intelligence.",
-    "date": "2026-09-04",
-    "section": "ai",
-    "series": "ai-anthropic",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/anthropic/",
-        "label": "Anthropic"
-      }
-    ],
-    "file": "src/pages/ai/models/anthropic/claude-sonnet-5.astro",
-    "slug": "ai-models-anthropic-claude-sonnet-5"
-  },
-  {
-    "href": "/ai/models/archive/",
-    "title": "Model archive",
-    "description": "Older AI models that a newer model from the same lab replaced, or that the lab now steers users away from",
-    "date": "2026-10-16",
-    "section": "ai",
-    "series": "ai-dive",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      }
-    ],
-    "file": "src/pages/ai/models/archive.astro",
-    "slug": "ai-models-archive"
-  },
-  {
-    "href": "/ai/models/deepseek/api/",
-    "title": "API",
-    "description": "Base URLs, current model ids, and retired aliases.",
-    "date": "2026-09-21",
-    "section": "ai",
-    "series": "ai-deepseek",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/deepseek/",
-        "label": "DeepSeek"
-      }
-    ],
-    "file": "src/pages/ai/models/deepseek/api.astro",
-    "slug": "ai-models-deepseek-api"
-  },
-  {
-    "href": "/ai/models/deepseek/flash/",
-    "title": "Flash",
-    "description": "Current recommended API model. DeepSeek-V4.1-Flash-1017, released 17 Oct 2026.",
-    "date": "2026-10-17",
-    "section": "ai",
-    "series": "ai-deepseek",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/deepseek/",
-        "label": "DeepSeek"
-      }
-    ],
-    "file": "src/pages/ai/models/deepseek/flash.astro",
-    "slug": "ai-models-deepseek-flash"
-  },
-  {
-    "href": "/ai/models/deepseek/r1/",
-    "title": "R1",
-    "description": "Landmark open reasoner (Jan 2025). Not the current API SKU.",
-    "date": "2026-09-21",
-    "section": "ai",
-    "series": "ai-deepseek",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/deepseek/",
-        "label": "DeepSeek"
-      }
-    ],
-    "file": "src/pages/ai/models/deepseek/r1.astro",
-    "slug": "ai-models-deepseek-r1"
-  },
-  {
-    "href": "/ai/models/deepseek/thinking/",
-    "title": "Thinking",
-    "description": "Dual thinking / non-thinking mode, shared across Flash and Pro.",
-    "date": "2026-09-21",
-    "section": "ai",
-    "series": "ai-deepseek",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/deepseek/",
-        "label": "DeepSeek"
-      }
-    ],
-    "file": "src/pages/ai/models/deepseek/thinking.astro",
-    "slug": "ai-models-deepseek-thinking"
-  },
-  {
-    "href": "/ai/models/deepseek/v3/",
-    "title": "V3",
-    "description": "Prior chat generation. API name deepseek-chat is retired.",
-    "date": "2026-09-21",
-    "section": "ai",
-    "series": "ai-deepseek",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/deepseek/",
-        "label": "DeepSeek"
-      }
-    ],
-    "file": "src/pages/ai/models/deepseek/v3.astro",
-    "slug": "ai-models-deepseek-v3"
-  },
-  {
-    "href": "/ai/models/deepseek/v4-1-flash/",
-    "title": "V4.1-Flash (10 Sep, archive)",
-    "description": "Archived. The 10 Sep 2026 DeepSeek-V4.1-Flash, upgraded to V4.1-Flash-1017 on 17 Oct 2026.",
-    "date": "2026-09-10",
-    "section": "ai",
-    "series": "ai-deepseek",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/deepseek/",
-        "label": "DeepSeek"
-      }
-    ],
-    "file": "src/pages/ai/models/deepseek/v4-1-flash.astro",
-    "slug": "ai-models-deepseek-v4-1-flash"
-  },
-  {
-    "href": "/ai/models/deepseek/v4-pro/",
-    "title": "V4 Pro",
-    "description": "Still listed on Models & Pricing. Service continues after 14 Sep 2026 (changelog).",
-    "date": "2026-09-21",
-    "section": "ai",
-    "series": "ai-deepseek",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/deepseek/",
-        "label": "DeepSeek"
-      }
-    ],
-    "file": "src/pages/ai/models/deepseek/v4-pro.astro",
-    "slug": "ai-models-deepseek-v4-pro"
-  },
-  {
-    "href": "/ai/models/google/gemini-4-argon/",
-    "title": "Gemini 4 Argon",
-    "description": "Archived. Deprecated by Google on 1 Dec 2026; succeeded by Gemini 4 Carbon.",
-    "date": "2026-10-01",
-    "section": "ai",
-    "series": "ai-google",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/google/",
-        "label": "Google"
-      }
-    ],
-    "file": "src/pages/ai/models/google/gemini-4-argon.astro",
-    "slug": "ai-models-google-gemini-4-argon"
-  },
-  {
-    "href": "/ai/models/google/gemini-4-carbon/",
-    "title": "Gemini 4 Carbon",
-    "description": "Now available on the paid Gemini API and in Google AI Studio, as of 10 Nov 2026.",
-    "date": "2026-10-28",
-    "section": "ai",
-    "series": "ai-google",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/google/",
-        "label": "Google"
-      }
-    ],
-    "file": "src/pages/ai/models/google/gemini-4-carbon.astro",
-    "slug": "ai-models-google-gemini-4-carbon"
-  },
-  {
-    "href": "/ai/models/google/gemini-flash-lite/",
-    "title": "Gemini 3.5 Flash-Lite",
-    "description": "Low-latency Flash-Lite for high-throughput work.",
-    "date": "2026-09-22",
-    "section": "ai",
-    "series": "ai-google",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/google/",
-        "label": "Google"
-      }
-    ],
-    "file": "src/pages/ai/models/google/gemini-flash-lite.astro",
-    "slug": "ai-models-google-gemini-flash-lite"
-  },
-  {
-    "href": "/ai/models/google/gemini-flash/",
-    "title": "Gemini 3.8 Flash",
-    "description": "Archived. Previous-generation Flash; Google now recommends Gemini 4 Hydrogen.",
-    "date": "2026-09-22",
-    "section": "ai",
-    "series": "ai-google",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/google/",
-        "label": "Google"
-      }
-    ],
-    "file": "src/pages/ai/models/google/gemini-flash.astro",
-    "slug": "ai-models-google-gemini-flash"
-  },
-  {
-    "href": "/ai/models/google/gemini-pro/",
-    "title": "Gemini 3.1 Pro Preview",
-    "description": "Pro line for harder reasoning and tool use.",
-    "date": "2026-09-22",
-    "section": "ai",
-    "series": "ai-google",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/google/",
-        "label": "Google"
-      }
-    ],
-    "file": "src/pages/ai/models/google/gemini-pro.astro",
-    "slug": "ai-models-google-gemini-pro"
-  },
-  {
-    "href": "/ai/models/google/gemma/",
-    "title": "Gemma 4",
-    "description": "Open-weight family, separate from hosted Gemini.",
-    "date": "2026-09-22",
-    "section": "ai",
-    "series": "ai-google",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/google/",
-        "label": "Google"
-      }
-    ],
-    "file": "src/pages/ai/models/google/gemma.astro",
-    "slug": "ai-models-google-gemma"
-  },
-  {
-    "href": "/ai/models/meta/llama/llama-4/",
-    "title": "Llama 4",
-    "description": "Current open-weight generation. Scout and Maverick.",
-    "date": "2026-09-21",
-    "section": "ai",
-    "series": "ai-meta",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/meta/",
-        "label": "Meta"
-      }
-    ],
-    "file": "src/pages/ai/models/meta/llama/llama-4.astro",
-    "slug": "ai-models-meta-llama-llama-4"
-  },
-  {
-    "href": "/ai/models/meta/muse/code/",
-    "title": "Muse Code",
-    "description": "Multi-agent coding in the terminal, built for Spark.",
-    "date": "2026-09-21",
-    "section": "ai",
-    "series": "ai-meta",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/meta/",
-        "label": "Meta"
-      }
-    ],
-    "file": "src/pages/ai/models/meta/muse/code.astro",
-    "slug": "ai-models-meta-muse-code"
-  },
-  {
-    "href": "/ai/models/meta/muse/glimmer/",
-    "title": "Muse Glimmer",
-    "description": "Open-weight 30B multimodal, distilled from Spark.",
-    "date": "2026-09-21",
-    "section": "ai",
-    "series": "ai-meta",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/meta/",
-        "label": "Meta"
-      }
-    ],
-    "file": "src/pages/ai/models/meta/muse/glimmer.astro",
-    "slug": "ai-models-meta-muse-glimmer"
-  },
-  {
-    "href": "/ai/models/meta/muse/image/",
-    "title": "Muse Image",
-    "description": "Image generation and edit on Meta Model API.",
-    "date": "2026-09-21",
-    "section": "ai",
-    "series": "ai-meta",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/meta/",
-        "label": "Meta"
-      }
-    ],
-    "file": "src/pages/ai/models/meta/muse/image.astro",
-    "slug": "ai-models-meta-muse-image"
-  },
-  {
-    "href": "/ai/models/meta/muse/spark-open/",
-    "title": "Muse Spark Open",
-    "description": "Open-weight Spark: 816B total, 42B active, 1M context. Released 15 Oct 2026.",
-    "date": "2026-10-15",
-    "section": "ai",
-    "series": "ai-meta",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/meta/",
-        "label": "Meta"
-      }
-    ],
-    "file": "src/pages/ai/models/meta/muse/spark-open.astro",
-    "slug": "ai-models-meta-muse-spark-open"
-  },
-  {
-    "href": "/ai/models/meta/muse/spark/",
-    "title": "Muse Spark",
-    "description": "Flagship reasoning / agentic / coding on Meta Model API and Meta AI.",
-    "date": "2026-09-21",
-    "section": "ai",
-    "series": "ai-meta",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/meta/",
-        "label": "Meta"
-      }
-    ],
-    "file": "src/pages/ai/models/meta/muse/spark.astro",
-    "slug": "ai-models-meta-muse-spark"
-  },
-  {
-    "href": "/ai/models/meta/muse/video/",
-    "title": "Muse Video",
-    "description": "Video generation in the Muse family.",
-    "date": "2026-09-21",
-    "section": "ai",
-    "series": "ai-meta",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/meta/",
-        "label": "Meta"
-      }
-    ],
-    "file": "src/pages/ai/models/meta/muse/video.astro",
-    "slug": "ai-models-meta-muse-video"
-  },
-  {
-    "href": "/ai/models/meta/muse/wonder/",
-    "title": "Muse Wonder - Meta - A.I.",
-    "description": "Meta’s most capable Muse model to date, for coding and long-running agents, released 12 Oct 2026. Wonder on Meta Model API; Wonder Full in Muse Code only.",
-    "date": "2026-10-12",
-    "section": "ai",
-    "series": "ai-meta",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/meta/",
-        "label": "Meta"
-      },
-      {
-        "href": "/ai/models/meta/muse/",
-        "label": "Muse"
-      }
-    ],
-    "file": "src/pages/ai/models/meta/muse/wonder.astro",
-    "slug": "ai-models-meta-muse-wonder"
   },
   {
     "href": "/ai/models/more-labs/amazon-nova-2/",
@@ -1412,44 +1045,722 @@
     "slug": "ai-models-more-labs-mistral-large-4"
   },
   {
-    "href": "/ai/models/open-weight/beam/",
-    "title": "Beam 1.0",
-    "description": "Reflection. First model. 501B total, 23B active, 1M context. Apache 2.0, released 16 Oct 2026.",
-    "date": "2026-10-16",
+    "href": "/ai/models/meta/muse/wonder/",
+    "title": "Muse Wonder - Meta - A.I.",
+    "description": "Meta’s most capable Muse model to date, for coding and long-running agents, released 12 Oct 2026. Wonder on Meta Model API; Wonder Full in Muse Code only.",
+    "date": "2026-10-12",
     "section": "ai",
-    "series": "ai-open-weight",
+    "series": "ai-meta",
     "crumbs": [
       {
         "href": "/ai/",
         "label": "A.I."
       },
       {
-        "href": "/ai/models/open-weight/",
-        "label": "Open weight"
+        "href": "/ai/models/meta/",
+        "label": "Meta"
+      },
+      {
+        "href": "/ai/models/meta/muse/",
+        "label": "Muse"
       }
     ],
-    "file": "src/pages/ai/models/open-weight/beam.astro",
-    "slug": "ai-models-open-weight-beam"
+    "file": "src/pages/ai/models/meta/muse/wonder.astro",
+    "slug": "ai-models-meta-muse-wonder"
   },
   {
-    "href": "/ai/models/open-weight/qwen4-35b-a3b/",
-    "title": "Qwen4-35B-A3B",
-    "description": "Alibaba. First Qwen4 open weight. ~35B / ~3.8B active, multimodal MoE, 1M context, Apache 2.0, released 4 Dec 2026.",
-    "date": "2026-12-04",
+    "href": "/ai/hardware/chips/ascend/",
+    "title": "Ascend 910C",
+    "description": "The Ascend 910C is Huawei's current AI chip. Up to 384 of them form the Atlas 900 A3 SuperPoD, rated by Huawei at up to 307.2 PFLOPS of FP16, with 128 GB of memory per chip.",
+    "date": "2026-10-09",
     "section": "ai",
-    "series": "ai-open-weight",
+    "series": "ai-hardware",
     "crumbs": [
       {
         "href": "/ai/",
         "label": "A.I."
       },
       {
-        "href": "/ai/models/open-weight/",
-        "label": "Open weight"
+        "href": "/ai/hardware/",
+        "label": "Hardware"
+      },
+      {
+        "href": "/ai/hardware/chips/",
+        "label": "Chips"
       }
     ],
-    "file": "src/pages/ai/models/open-weight/qwen4-35b-a3b.astro",
-    "slug": "ai-models-open-weight-qwen4-35b-a3b"
+    "file": "src/pages/ai/hardware/chips/ascend.astro",
+    "slug": "ai-hardware-chips-ascend"
+  },
+  {
+    "href": "/ai/hardware/chips/cerebras-wse/",
+    "title": "Cerebras WSE-3",
+    "description": "The Cerebras WSE-3 is one chip the size of a silicon wafer: 4 trillion transistors, 900,000 AI cores, 44 GB of on-chip SRAM, and 125 PFLOPS of peak AI compute.",
+    "date": "2026-10-09",
+    "section": "ai",
+    "series": "ai-hardware",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/hardware/",
+        "label": "Hardware"
+      },
+      {
+        "href": "/ai/hardware/chips/",
+        "label": "Chips"
+      }
+    ],
+    "file": "src/pages/ai/hardware/chips/cerebras-wse.astro",
+    "slug": "ai-hardware-chips-cerebras-wse"
+  },
+  {
+    "href": "/ai/hardware/chips/maia/",
+    "title": "Maia 200",
+    "description": "Maia 200 is Microsoft's own inference chip: TSMC 3nm, over 10 PFLOPS of FP4, 216 GB of HBM3e at 7 TB/s, in a 750 W envelope.",
+    "date": "2026-10-09",
+    "section": "ai",
+    "series": "ai-hardware",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/hardware/",
+        "label": "Hardware"
+      },
+      {
+        "href": "/ai/hardware/chips/",
+        "label": "Chips"
+      }
+    ],
+    "file": "src/pages/ai/hardware/chips/maia.astro",
+    "slug": "ai-hardware-chips-maia"
+  },
+  {
+    "href": "/ai/hardware/chips/trainium/",
+    "title": "Trainium2",
+    "description": "Trainium2 is the AI chip Amazon's Annapurna Labs designs for AWS: 1.3 PFLOPS of dense FP8 and 96 GiB of HBM per chip, 64 chips to a Trn2 UltraServer.",
+    "date": "2026-10-09",
+    "section": "ai",
+    "series": "ai-hardware",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/hardware/",
+        "label": "Hardware"
+      },
+      {
+        "href": "/ai/hardware/chips/",
+        "label": "Chips"
+      }
+    ],
+    "file": "src/pages/ai/hardware/chips/trainium.astro",
+    "slug": "ai-hardware-chips-trainium"
+  },
+  {
+    "href": "/ai/hardware/chips/ironwood/",
+    "title": "Ironwood",
+    "description": "Ironwood is Google's seventh-generation TPU, listed at $12 per chip-hour on demand and $5.40 on a three-year commitment in us-central1. Trillium (TPU v6e) is the generation before it.",
+    "date": "2026-10-08",
+    "section": "ai",
+    "series": "ai-hardware",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/hardware/",
+        "label": "Hardware"
+      },
+      {
+        "href": "/ai/hardware/chips/",
+        "label": "Chips"
+      }
+    ],
+    "file": "src/pages/ai/hardware/chips/ironwood.astro",
+    "slug": "ai-hardware-chips-ironwood"
+  },
+  {
+    "href": "/ai/models/openai/gpt-6-intelligent-ui/",
+    "title": "GPT-6 and Intelligent UI in ChatGPT",
+    "description": "GPT-6 answers with visuals and controls in the Chat tab.",
+    "date": "2026-10-08",
+    "section": "ai",
+    "series": "ai-openai",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/openai/",
+        "label": "OpenAI"
+      }
+    ],
+    "file": "src/pages/ai/models/openai/gpt-6-intelligent-ui.astro",
+    "slug": "ai-models-openai-gpt-6-intelligent-ui"
+  },
+  {
+    "href": "/ai/models/anthropic/claude-haiku-5-5/",
+    "title": "Claude Haiku 5.5",
+    "description": "Third Claude 5.5 model.",
+    "date": "2026-10-07",
+    "section": "ai",
+    "series": "ai-anthropic",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/anthropic/",
+        "label": "Anthropic"
+      }
+    ],
+    "file": "src/pages/ai/models/anthropic/claude-haiku-5-5.astro",
+    "slug": "ai-models-anthropic-claude-haiku-5-5"
+  },
+  {
+    "href": "/economics/jobs-print-was-strong-mix-is-the-story/",
+    "title": "Payrolls and the jobs mix",
+    "description": "Hiring people who do the work with AI, not only people who manage that work. The numbers below come from the /economics/ watch-list feed.",
+    "date": "2026-10-05",
+    "section": "economics",
+    "series": "economics",
+    "crumbs": [
+      {
+        "href": "/economics/",
+        "label": "Economics"
+      }
+    ],
+    "file": "src/pages/economics/jobs-print-was-strong-mix-is-the-story.astro",
+    "slug": "economics-jobs-print-was-strong-mix-is-the-story",
+    "minutes": 3
+  },
+  {
+    "href": "/economics/still-1998-not-1999/",
+    "title": "Paying up for the boom",
+    "description": "This boom already has revenue and profit. The open question is the price paid for those earnings. The numbers below come from the /economics/ watch-list feed.",
+    "date": "2026-10-05",
+    "section": "economics",
+    "series": "economics",
+    "crumbs": [
+      {
+        "href": "/economics/",
+        "label": "Economics"
+      }
+    ],
+    "file": "src/pages/economics/still-1998-not-1999.astro",
+    "slug": "economics-still-1998-not-1999",
+    "minutes": 3
+  },
+  {
+    "href": "/risk/oil-and-the-100-line/",
+    "title": "Oil and the $100 line",
+    "description": "This brief tracks WTI crude against the $100 line it settled above on the day of the Fed's first rate hike, and the 10-year Treasury yield against 5%. The numbers below come from the /risk/ watch-list feed.",
+    "date": "2026-10-05",
+    "section": "risk",
+    "series": "risk",
+    "crumbs": [
+      {
+        "href": "/risk/",
+        "label": "Risk"
+      }
+    ],
+    "file": "src/pages/risk/oil-and-the-100-line.astro",
+    "slug": "risk-oil-and-the-100-line",
+    "minutes": 2
+  },
+  {
+    "href": "/risk/six-percent-that-stays/",
+    "title": "The 30-year yield holds near 6%",
+    "description": "If the 30-year Treasury yield reaches 6% and stays there, new long-term government debt and mortgages cost more. The numbers below come from the /risk/ watch-list feed.",
+    "date": "2026-10-05",
+    "section": "risk",
+    "series": "risk",
+    "crumbs": [
+      {
+        "href": "/risk/",
+        "label": "Risk"
+      }
+    ],
+    "file": "src/pages/risk/six-percent-that-stays.astro",
+    "slug": "risk-six-percent-that-stays",
+    "minutes": 2
+  },
+  {
+    "href": "/risk/when-force-majeure-hits-the-ai-build-out/",
+    "title": "AI build-out contagion",
+    "description": "A slip in AI campus building can travel to chip stocks and then to the whole market. The numbers below come from the /risk/ watch-list feed.",
+    "date": "2026-10-05",
+    "section": "risk",
+    "series": "risk",
+    "crumbs": [
+      {
+        "href": "/risk/",
+        "label": "Risk"
+      }
+    ],
+    "file": "src/pages/risk/when-force-majeure-hits-the-ai-build-out.astro",
+    "slug": "risk-when-force-majeure-hits-the-ai-build-out",
+    "minutes": 3
+  },
+  {
+    "href": "/risk/when-the-spender-runs-the-printer/",
+    "title": "Debt refinancing",
+    "description": "Treasury has to sell more debt at auction. When buyers bid less, yields rise and the cost reaches mortgages. The numbers below come from the /risk/ watch-list feed.",
+    "date": "2026-10-05",
+    "section": "risk",
+    "series": "risk",
+    "crumbs": [
+      {
+        "href": "/risk/",
+        "label": "Risk"
+      }
+    ],
+    "file": "src/pages/risk/when-the-spender-runs-the-printer.astro",
+    "slug": "risk-when-the-spender-runs-the-printer",
+    "minutes": 3
+  },
+  {
+    "href": "/ai/hardware/chips/blackwell/",
+    "title": "Blackwell",
+    "description": "GB300 NVL72 is 72 Blackwell Ultra GPUs and 36 Grace CPUs, with 20 TB of GPU memory, 130 TB/s NVLink, and 1,440 PFLOPS of FP4 Tensor Core with sparsity.",
+    "date": "2026-10-04",
+    "section": "ai",
+    "series": "ai-hardware",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/hardware/",
+        "label": "Hardware"
+      },
+      {
+        "href": "/ai/hardware/chips/",
+        "label": "Chips"
+      }
+    ],
+    "file": "src/pages/ai/hardware/chips/blackwell.astro",
+    "slug": "ai-hardware-chips-blackwell"
+  },
+  {
+    "href": "/ai/hardware/chips/instinct/",
+    "title": "Instinct",
+    "description": "The custom Instinct GPU is based on the MI450 architecture, with Venice EPYC CPUs, ROCm, and Helios. MI300 and MI350 are the series Meta already runs.",
+    "date": "2026-10-04",
+    "section": "ai",
+    "series": "ai-hardware",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/hardware/",
+        "label": "Hardware"
+      },
+      {
+        "href": "/ai/hardware/chips/",
+        "label": "Chips"
+      }
+    ],
+    "file": "src/pages/ai/hardware/chips/instinct.astro",
+    "slug": "ai-hardware-chips-instinct"
+  },
+  {
+    "href": "/ai/hardware/chips/meta/",
+    "title": "Meta stack",
+    "description": "Meta's stack is MTIA, a Broadcom 2nm accelerator through 2029, millions of Nvidia Blackwell and Rubin GPUs, and up to 6 gigawatts of AMD Instinct.",
+    "date": "2026-10-04",
+    "section": "ai",
+    "series": "ai-hardware",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/hardware/",
+        "label": "Hardware"
+      },
+      {
+        "href": "/ai/hardware/chips/",
+        "label": "Chips"
+      }
+    ],
+    "file": "src/pages/ai/hardware/chips/meta.astro",
+    "slug": "ai-hardware-chips-meta"
+  },
+  {
+    "href": "/ai/hardware/chips/mtia/",
+    "title": "MTIA",
+    "description": "MTIA 300, 400, 450, and 500. The 300 is in production with 216 GB HBM3E. The 400 is a 72-accelerator rack. Compute FLOPS from the 300 to the 500 is 25x.",
+    "date": "2026-10-04",
+    "section": "ai",
+    "series": "ai-hardware",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/hardware/",
+        "label": "Hardware"
+      },
+      {
+        "href": "/ai/hardware/chips/",
+        "label": "Chips"
+      }
+    ],
+    "file": "src/pages/ai/hardware/chips/mtia.astro",
+    "slug": "ai-hardware-chips-mtia"
+  },
+  {
+    "href": "/ai/hardware/chips/rubin/",
+    "title": "Rubin",
+    "description": "The Rubin GPU is 50 PFLOPS of NVFP4 inference and 288 GB of HBM4. Vera Rubin NVL72 is 72 Rubin GPUs and 36 Vera CPUs.",
+    "date": "2026-10-04",
+    "section": "ai",
+    "series": "ai-hardware",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/hardware/",
+        "label": "Hardware"
+      },
+      {
+        "href": "/ai/hardware/chips/",
+        "label": "Chips"
+      }
+    ],
+    "file": "src/pages/ai/hardware/chips/rubin.astro",
+    "slug": "ai-hardware-chips-rubin"
+  },
+  {
+    "href": "/ai/hardware/data-centers/eagle-mountain/",
+    "title": "Eagle Mountain",
+    "description": "Utah. Raised to more than $3 billion on 14 September 2026.",
+    "date": "2026-10-04",
+    "section": "ai",
+    "series": "ai-hardware",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/hardware/",
+        "label": "Hardware"
+      },
+      {
+        "href": "/ai/hardware/data-centers/",
+        "label": "Data centers"
+      }
+    ],
+    "file": "src/pages/ai/hardware/data-centers/eagle-mountain.astro",
+    "slug": "ai-hardware-data-centers-eagle-mountain"
+  },
+  {
+    "href": "/ai/hardware/data-centers/hyperion/",
+    "title": "Hyperion",
+    "description": "Richland Parish, Louisiana. 5 gigawatts and more than $50 billion.",
+    "date": "2026-10-04",
+    "section": "ai",
+    "series": "ai-hardware",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/hardware/",
+        "label": "Hardware"
+      },
+      {
+        "href": "/ai/hardware/data-centers/",
+        "label": "Data centers"
+      }
+    ],
+    "file": "src/pages/ai/hardware/data-centers/hyperion.astro",
+    "slug": "ai-hardware-data-centers-hyperion"
+  },
+  {
+    "href": "/ai/hardware/data-centers/prometheus/",
+    "title": "Prometheus",
+    "description": "New Albany, Ohio. Over 1 gigawatt and tens of thousands of graphics chips once complete.",
+    "date": "2026-10-04",
+    "section": "ai",
+    "series": "ai-hardware",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/hardware/",
+        "label": "Hardware"
+      },
+      {
+        "href": "/ai/hardware/data-centers/",
+        "label": "Data centers"
+      }
+    ],
+    "file": "src/pages/ai/hardware/data-centers/prometheus.astro",
+    "slug": "ai-hardware-data-centers-prometheus"
+  },
+  {
+    "href": "/ai/hardware/power/meta-nuclear/",
+    "title": "Meta nuclear package",
+    "description": "Up to 6.6 gigawatts by 2035.",
+    "date": "2026-10-04",
+    "section": "ai",
+    "series": "ai-hardware",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/hardware/",
+        "label": "Hardware"
+      },
+      {
+        "href": "/ai/hardware/power/",
+        "label": "Power"
+      }
+    ],
+    "file": "src/pages/ai/hardware/power/meta-nuclear.astro",
+    "slug": "ai-hardware-power-meta-nuclear"
+  },
+  {
+    "href": "/ai/models/google/gemini-4-argon/",
+    "title": "Gemini 4 Argon",
+    "description": "Archived. Deprecated by Google on 1 Dec 2026; succeeded by Gemini 4 Carbon.",
+    "date": "2026-10-01",
+    "section": "ai",
+    "series": "ai-google",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/google/",
+        "label": "Google"
+      }
+    ],
+    "file": "src/pages/ai/models/google/gemini-4-argon.astro",
+    "slug": "ai-models-google-gemini-4-argon"
+  },
+  {
+    "href": "/ai/models/anthropic/claude-sonnet-5-5/",
+    "title": "Claude Sonnet 5.5",
+    "description": "Second Claude 5.5 model.",
+    "date": "2026-09-29",
+    "section": "ai",
+    "series": "ai-anthropic",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/anthropic/",
+        "label": "Anthropic"
+      }
+    ],
+    "file": "src/pages/ai/models/anthropic/claude-sonnet-5-5.astro",
+    "slug": "ai-models-anthropic-claude-sonnet-5-5"
+  },
+  {
+    "href": "/ai/models/openai/gpt-6.1-sol/",
+    "title": "GPT-6.1 Sol",
+    "description": "Archived. Earlier Sol; OpenAI now recommends GPT-6.2 Sol.",
+    "date": "2026-09-29",
+    "section": "ai",
+    "series": "ai-openai",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/openai/",
+        "label": "OpenAI"
+      }
+    ],
+    "file": "src/pages/ai/models/openai/gpt-6.1-sol.astro",
+    "slug": "ai-models-openai-gpt-6.1-sol"
+  },
+  {
+    "href": "/ai/glossary/",
+    "title": "AI glossary",
+    "description": "Twenty plain terms for models, serving, and agents on this site",
+    "date": "2026-09-28",
+    "section": "ai",
+    "series": "ai-dive",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      }
+    ],
+    "file": "src/pages/ai/glossary.astro",
+    "slug": "ai-glossary"
+  },
+  {
+    "href": "/ai/swarms/what-an-agent-swarm-is/",
+    "title": "What an agent swarm is, and what 10,000 of them can do",
+    "description": "Two swarms, two breakthroughs, every metric on the table.",
+    "date": "2026-09-27",
+    "section": "ai",
+    "series": "ai-dive",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/swarms/",
+        "label": "Agent swarms"
+      }
+    ],
+    "file": "src/pages/ai/swarms/what-an-agent-swarm-is.astro",
+    "slug": "ai-swarms-what-an-agent-swarm-is"
+  },
+  {
+    "href": "/ai/models/anthropic/claude-opus-5-5/",
+    "title": "Claude Opus 5.5",
+    "description": "First Claude 5.5 model.",
+    "date": "2026-09-23",
+    "section": "ai",
+    "series": "ai-anthropic",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/anthropic/",
+        "label": "Anthropic"
+      }
+    ],
+    "file": "src/pages/ai/models/anthropic/claude-opus-5-5.astro",
+    "slug": "ai-models-anthropic-claude-opus-5-5"
+  },
+  {
+    "href": "/ai/models/openai/gpt-6-luna/",
+    "title": "GPT-6 Luna",
+    "description": "Cheaper, faster GPT-6 tier.",
+    "date": "2026-09-23",
+    "section": "ai",
+    "series": "ai-openai",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/openai/",
+        "label": "OpenAI"
+      }
+    ],
+    "file": "src/pages/ai/models/openai/gpt-6-luna.astro",
+    "slug": "ai-models-openai-gpt-6-luna"
+  },
+  {
+    "href": "/ai/models/google/gemini-flash-lite/",
+    "title": "Gemini 3.5 Flash-Lite",
+    "description": "Low-latency Flash-Lite for high-throughput work.",
+    "date": "2026-09-22",
+    "section": "ai",
+    "series": "ai-google",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/google/",
+        "label": "Google"
+      }
+    ],
+    "file": "src/pages/ai/models/google/gemini-flash-lite.astro",
+    "slug": "ai-models-google-gemini-flash-lite"
+  },
+  {
+    "href": "/ai/models/google/gemini-flash/",
+    "title": "Gemini 3.8 Flash",
+    "description": "Archived. Previous-generation Flash; Google now recommends Gemini 4 Hydrogen.",
+    "date": "2026-09-22",
+    "section": "ai",
+    "series": "ai-google",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/google/",
+        "label": "Google"
+      }
+    ],
+    "file": "src/pages/ai/models/google/gemini-flash.astro",
+    "slug": "ai-models-google-gemini-flash"
+  },
+  {
+    "href": "/ai/models/google/gemini-pro/",
+    "title": "Gemini 3.1 Pro Preview",
+    "description": "Pro line for harder reasoning and tool use.",
+    "date": "2026-09-22",
+    "section": "ai",
+    "series": "ai-google",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/google/",
+        "label": "Google"
+      }
+    ],
+    "file": "src/pages/ai/models/google/gemini-pro.astro",
+    "slug": "ai-models-google-gemini-pro"
+  },
+  {
+    "href": "/ai/models/google/gemma/",
+    "title": "Gemma 4",
+    "description": "Open-weight family, separate from hosted Gemini.",
+    "date": "2026-09-22",
+    "section": "ai",
+    "series": "ai-google",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/google/",
+        "label": "Google"
+      }
+    ],
+    "file": "src/pages/ai/models/google/gemma.astro",
+    "slug": "ai-models-google-gemma"
   },
   {
     "href": "/ai/models/open-weight/glm-5-3/",
@@ -1490,26 +1801,6 @@
     ],
     "file": "src/pages/ai/models/open-weight/kimi-k3.astro",
     "slug": "ai-models-open-weight-kimi-k3"
-  },
-  {
-    "href": "/ai/models/open-weight/kimi-k3-1-pro/",
-    "title": "Kimi K3.1 Pro",
-    "description": "Moonshot. Post-trained K3, API only until weights ship by 4 Nov.",
-    "date": "2026-10-23",
-    "section": "ai",
-    "series": "ai-open-weight",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/open-weight/",
-        "label": "Open weight"
-      }
-    ],
-    "file": "src/pages/ai/models/open-weight/kimi-k3-1-pro.astro",
-    "slug": "ai-models-open-weight-kimi-k3-1-pro"
   },
   {
     "href": "/ai/models/open-weight/mimo/",
@@ -1572,144 +1863,244 @@
     "slug": "ai-models-open-weight-step-5"
   },
   {
-    "href": "/ai/models/openai/gpt-6-astra/",
-    "title": "GPT-6 Astra",
-    "description": "Archived. Earlier Astra; OpenAI now recommends GPT-6.2 Astra.",
-    "date": "2026-09-04",
+    "href": "/ai/models/deepseek/api/",
+    "title": "API",
+    "description": "Base URLs, current model ids, and retired aliases.",
+    "date": "2026-09-21",
     "section": "ai",
-    "series": "ai-openai",
+    "series": "ai-deepseek",
     "crumbs": [
       {
         "href": "/ai/",
         "label": "A.I."
       },
       {
-        "href": "/ai/models/openai/",
-        "label": "OpenAI"
+        "href": "/ai/models/deepseek/",
+        "label": "DeepSeek"
       }
     ],
-    "file": "src/pages/ai/models/openai/gpt-6-astra.astro",
-    "slug": "ai-models-openai-gpt-6-astra"
+    "file": "src/pages/ai/models/deepseek/api.astro",
+    "slug": "ai-models-deepseek-api"
   },
   {
-    "href": "/ai/models/openai/gpt-6-intelligent-ui/",
-    "title": "GPT-6 and Intelligent UI in ChatGPT",
-    "description": "GPT-6 answers with visuals and controls in the Chat tab.",
-    "date": "2026-10-08",
+    "href": "/ai/models/deepseek/r1/",
+    "title": "R1",
+    "description": "Landmark open reasoner (Jan 2025). Not the current API SKU.",
+    "date": "2026-09-21",
     "section": "ai",
-    "series": "ai-openai",
+    "series": "ai-deepseek",
     "crumbs": [
       {
         "href": "/ai/",
         "label": "A.I."
       },
       {
-        "href": "/ai/models/openai/",
-        "label": "OpenAI"
+        "href": "/ai/models/deepseek/",
+        "label": "DeepSeek"
       }
     ],
-    "file": "src/pages/ai/models/openai/gpt-6-intelligent-ui.astro",
-    "slug": "ai-models-openai-gpt-6-intelligent-ui"
+    "file": "src/pages/ai/models/deepseek/r1.astro",
+    "slug": "ai-models-deepseek-r1"
   },
   {
-    "href": "/ai/models/openai/gpt-6-luna/",
-    "title": "GPT-6 Luna",
-    "description": "Cheaper, faster GPT-6 tier.",
-    "date": "2026-09-23",
+    "href": "/ai/models/deepseek/thinking/",
+    "title": "Thinking",
+    "description": "Dual thinking / non-thinking mode, shared across Flash and Pro.",
+    "date": "2026-09-21",
     "section": "ai",
-    "series": "ai-openai",
+    "series": "ai-deepseek",
     "crumbs": [
       {
         "href": "/ai/",
         "label": "A.I."
       },
       {
-        "href": "/ai/models/openai/",
-        "label": "OpenAI"
+        "href": "/ai/models/deepseek/",
+        "label": "DeepSeek"
       }
     ],
-    "file": "src/pages/ai/models/openai/gpt-6-luna.astro",
-    "slug": "ai-models-openai-gpt-6-luna"
+    "file": "src/pages/ai/models/deepseek/thinking.astro",
+    "slug": "ai-models-deepseek-thinking"
   },
   {
-    "href": "/ai/models/openai/gpt-6.1-sol/",
-    "title": "GPT-6.1 Sol",
-    "description": "Archived. Earlier Sol; OpenAI now recommends GPT-6.2 Sol.",
-    "date": "2026-09-29",
+    "href": "/ai/models/deepseek/v3/",
+    "title": "V3",
+    "description": "Prior chat generation. API name deepseek-chat is retired.",
+    "date": "2026-09-21",
     "section": "ai",
-    "series": "ai-openai",
+    "series": "ai-deepseek",
     "crumbs": [
       {
         "href": "/ai/",
         "label": "A.I."
       },
       {
-        "href": "/ai/models/openai/",
-        "label": "OpenAI"
+        "href": "/ai/models/deepseek/",
+        "label": "DeepSeek"
       }
     ],
-    "file": "src/pages/ai/models/openai/gpt-6.1-sol.astro",
-    "slug": "ai-models-openai-gpt-6.1-sol"
+    "file": "src/pages/ai/models/deepseek/v3.astro",
+    "slug": "ai-models-deepseek-v3"
   },
   {
-    "href": "/ai/models/openai/gpt-6.1-terra/",
-    "title": "GPT-6.1 Terra",
-    "description": "Fast, lower-cost GPT-6.1 tier for computer use.",
-    "date": "2026-10-26",
+    "href": "/ai/models/deepseek/v4-pro/",
+    "title": "V4 Pro",
+    "description": "Still listed on Models & Pricing. Service continues after 14 Sep 2026 (changelog).",
+    "date": "2026-09-21",
     "section": "ai",
-    "series": "ai-openai",
+    "series": "ai-deepseek",
     "crumbs": [
       {
         "href": "/ai/",
         "label": "A.I."
       },
       {
-        "href": "/ai/models/openai/",
-        "label": "OpenAI"
+        "href": "/ai/models/deepseek/",
+        "label": "DeepSeek"
       }
     ],
-    "file": "src/pages/ai/models/openai/gpt-6.1-terra.astro",
-    "slug": "ai-models-openai-gpt-6.1-terra"
+    "file": "src/pages/ai/models/deepseek/v4-pro.astro",
+    "slug": "ai-models-deepseek-v4-pro"
   },
   {
-    "href": "/ai/models/openai/gpt-6-cyber/",
-    "title": "GPT-6 Cyber",
-    "description": "Security model for authorized exploit work, Daybreak Red only.",
-    "date": "2026-11-05",
+    "href": "/ai/models/meta/llama/llama-4/",
+    "title": "Llama 4",
+    "description": "Current open-weight generation. Scout and Maverick.",
+    "date": "2026-09-21",
     "section": "ai",
-    "series": "ai-openai",
+    "series": "ai-meta",
     "crumbs": [
       {
         "href": "/ai/",
         "label": "A.I."
       },
       {
-        "href": "/ai/models/openai/",
-        "label": "OpenAI"
+        "href": "/ai/models/meta/",
+        "label": "Meta"
       }
     ],
-    "file": "src/pages/ai/models/openai/gpt-6-cyber.astro",
-    "slug": "ai-models-openai-gpt-6-cyber"
+    "file": "src/pages/ai/models/meta/llama/llama-4.astro",
+    "slug": "ai-models-meta-llama-llama-4"
   },
   {
-    "href": "/ai/models/google/gemini-omni-1-2-flash/",
-    "title": "Gemini Omni 1.2 Flash",
-    "description": "Video model: 15-second clips with audio, edited in conversation.",
-    "date": "2026-11-05",
+    "href": "/ai/models/meta/muse/code/",
+    "title": "Muse Code",
+    "description": "Multi-agent coding in the terminal, built for Spark.",
+    "date": "2026-09-21",
     "section": "ai",
-    "series": "ai-google",
+    "series": "ai-meta",
     "crumbs": [
       {
         "href": "/ai/",
         "label": "A.I."
       },
       {
-        "href": "/ai/models/google/",
-        "label": "Google"
+        "href": "/ai/models/meta/",
+        "label": "Meta"
       }
     ],
-    "file": "src/pages/ai/models/google/gemini-omni-1-2-flash.astro",
-    "slug": "ai-models-google-gemini-omni-1-2-flash"
+    "file": "src/pages/ai/models/meta/muse/code.astro",
+    "slug": "ai-models-meta-muse-code"
+  },
+  {
+    "href": "/ai/models/meta/muse/glimmer/",
+    "title": "Muse Glimmer",
+    "description": "Open-weight 30B multimodal, distilled from Spark.",
+    "date": "2026-09-21",
+    "section": "ai",
+    "series": "ai-meta",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/meta/",
+        "label": "Meta"
+      }
+    ],
+    "file": "src/pages/ai/models/meta/muse/glimmer.astro",
+    "slug": "ai-models-meta-muse-glimmer"
+  },
+  {
+    "href": "/ai/models/meta/muse/image/",
+    "title": "Muse Image",
+    "description": "Image generation and edit on Meta Model API.",
+    "date": "2026-09-21",
+    "section": "ai",
+    "series": "ai-meta",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/meta/",
+        "label": "Meta"
+      }
+    ],
+    "file": "src/pages/ai/models/meta/muse/image.astro",
+    "slug": "ai-models-meta-muse-image"
+  },
+  {
+    "href": "/ai/models/meta/muse/spark/",
+    "title": "Muse Spark",
+    "description": "Flagship reasoning / agentic / coding on Meta Model API and Meta AI.",
+    "date": "2026-09-21",
+    "section": "ai",
+    "series": "ai-meta",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/meta/",
+        "label": "Meta"
+      }
+    ],
+    "file": "src/pages/ai/models/meta/muse/spark.astro",
+    "slug": "ai-models-meta-muse-spark"
+  },
+  {
+    "href": "/ai/models/meta/muse/video/",
+    "title": "Muse Video",
+    "description": "Video generation in the Muse family.",
+    "date": "2026-09-21",
+    "section": "ai",
+    "series": "ai-meta",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/meta/",
+        "label": "Meta"
+      }
+    ],
+    "file": "src/pages/ai/models/meta/muse/video.astro",
+    "slug": "ai-models-meta-muse-video"
+  },
+  {
+    "href": "/ai/models/xai/grok-4-7/",
+    "title": "Grok 4.7",
+    "description": "Current coding and knowledge-work frontier. API grok-4.7.",
+    "date": "2026-09-21",
+    "section": "ai",
+    "series": "ai-xai",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/xai/",
+        "label": "xAI"
+      }
+    ],
+    "file": "src/pages/ai/models/xai/grok-4-7.astro",
+    "slug": "ai-models-xai-grok-4-7"
   },
   {
     "href": "/ai/models/typesafe/jev/",
@@ -1732,24 +2123,52 @@
     "slug": "ai-models-typesafe-jev"
   },
   {
-    "href": "/ai/models/xai/grok-4-7/",
-    "title": "Grok 4.7",
-    "description": "Current coding and knowledge-work frontier. API grok-4.7.",
-    "date": "2026-09-21",
+    "href": "/ai/hardware/chips/terafab/",
+    "title": "Terafab",
+    "description": "Chip fab. SpaceX and Tesla. Phase 1 is $16.8B.",
+    "date": "2026-09-13",
     "section": "ai",
-    "series": "ai-xai",
+    "series": "ai-hardware",
     "crumbs": [
       {
         "href": "/ai/",
         "label": "A.I."
       },
       {
-        "href": "/ai/models/xai/",
-        "label": "xAI"
+        "href": "/ai/hardware/",
+        "label": "Hardware"
+      },
+      {
+        "href": "/ai/hardware/chips/",
+        "label": "Chips"
       }
     ],
-    "file": "src/pages/ai/models/xai/grok-4-7.astro",
-    "slug": "ai-models-xai-grok-4-7"
+    "file": "src/pages/ai/hardware/chips/terafab.astro",
+    "slug": "ai-hardware-chips-terafab"
+  },
+  {
+    "href": "/ai/hardware/data-centers/memphis-colossus/",
+    "title": "Memphis / Colossus",
+    "description": "Training campus in Memphis. 170 PB/s memory bandwidth and 2.8 Tb/s per server.",
+    "date": "2026-09-13",
+    "section": "ai",
+    "series": "ai-hardware",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/hardware/",
+        "label": "Hardware"
+      },
+      {
+        "href": "/ai/hardware/data-centers/",
+        "label": "Data centers"
+      }
+    ],
+    "file": "src/pages/ai/hardware/data-centers/memphis-colossus.astro",
+    "slug": "ai-hardware-data-centers-memphis-colossus"
   },
   {
     "href": "/ai/models/xai/grok-build/",
@@ -1912,6 +2331,106 @@
     "slug": "ai-models-xai-voice"
   },
   {
+    "href": "/ai/models/anthropic/claude-fable-5-1/",
+    "title": "Claude Fable 5.1",
+    "description": "Archived. Prior Fable; Anthropic now recommends Fable 5.2.",
+    "date": "2026-09-04",
+    "section": "ai",
+    "series": "ai-anthropic",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/anthropic/",
+        "label": "Anthropic"
+      }
+    ],
+    "file": "src/pages/ai/models/anthropic/claude-fable-5-1.astro",
+    "slug": "ai-models-anthropic-claude-fable-5-1"
+  },
+  {
+    "href": "/ai/models/anthropic/claude-haiku-4-5/",
+    "title": "Claude Haiku 4.5",
+    "description": "Prior Haiku.",
+    "date": "2026-09-04",
+    "section": "ai",
+    "series": "ai-anthropic",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/anthropic/",
+        "label": "Anthropic"
+      }
+    ],
+    "file": "src/pages/ai/models/anthropic/claude-haiku-4-5.astro",
+    "slug": "ai-models-anthropic-claude-haiku-4-5"
+  },
+  {
+    "href": "/ai/models/anthropic/claude-opus-5/",
+    "title": "Claude Opus 5",
+    "description": "Default start.",
+    "date": "2026-09-04",
+    "section": "ai",
+    "series": "ai-anthropic",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/anthropic/",
+        "label": "Anthropic"
+      }
+    ],
+    "file": "src/pages/ai/models/anthropic/claude-opus-5.astro",
+    "slug": "ai-models-anthropic-claude-opus-5"
+  },
+  {
+    "href": "/ai/models/anthropic/claude-sonnet-5/",
+    "title": "Claude Sonnet 5",
+    "description": "Speed + intelligence.",
+    "date": "2026-09-04",
+    "section": "ai",
+    "series": "ai-anthropic",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/anthropic/",
+        "label": "Anthropic"
+      }
+    ],
+    "file": "src/pages/ai/models/anthropic/claude-sonnet-5.astro",
+    "slug": "ai-models-anthropic-claude-sonnet-5"
+  },
+  {
+    "href": "/ai/models/openai/gpt-6-astra/",
+    "title": "GPT-6 Astra",
+    "description": "Archived. Earlier Astra; OpenAI now recommends GPT-6.2 Astra.",
+    "date": "2026-09-04",
+    "section": "ai",
+    "series": "ai-openai",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/openai/",
+        "label": "OpenAI"
+      }
+    ],
+    "file": "src/pages/ai/models/openai/gpt-6-astra.astro",
+    "slug": "ai-models-openai-gpt-6-astra"
+  },
+  {
     "href": "/ai/next-token-engine/",
     "title": "A next-token engine with an RLVR post-train and a tool loop.",
     "description": "How staged training and tools shape a next-token engine.",
@@ -1926,304 +2445,5 @@
     ],
     "file": "src/pages/ai/next-token-engine.astro",
     "slug": "ai-next-token-engine"
-  },
-  {
-    "href": "/ai/swarms/what-an-agent-swarm-is/",
-    "title": "What an agent swarm is, and what 10,000 of them can do",
-    "description": "Two swarms, two breakthroughs, every metric on the table.",
-    "date": "2026-09-27",
-    "section": "ai",
-    "series": "ai-dive",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/swarms/",
-        "label": "Agent swarms"
-      }
-    ],
-    "file": "src/pages/ai/swarms/what-an-agent-swarm-is.astro",
-    "slug": "ai-swarms-what-an-agent-swarm-is"
-  },
-  {
-    "href": "/economics/jobs-print-was-strong-mix-is-the-story/",
-    "title": "Payrolls and the jobs mix",
-    "description": "Hiring people who do the work with AI, not only people who manage that work. The numbers below come from the /economics/ watch-list feed.",
-    "date": "2026-10-05",
-    "section": "economics",
-    "series": "economics",
-    "crumbs": [
-      {
-        "href": "/economics/",
-        "label": "Economics"
-      }
-    ],
-    "file": "src/pages/economics/jobs-print-was-strong-mix-is-the-story.astro",
-    "slug": "economics-jobs-print-was-strong-mix-is-the-story",
-    "minutes": 3
-  },
-  {
-    "href": "/economics/saas/",
-    "title": "SaaS tracker",
-    "description": "Twenty-three public subscription software companies by sector: weekly Friday closes, market value, and the numbers from their SEC filings.",
-    "date": "2026-10-15",
-    "section": "economics",
-    "series": "economics",
-    "crumbs": [
-      {
-        "href": "/economics/",
-        "label": "Economics"
-      }
-    ],
-    "file": "src/pages/economics/saas.astro",
-    "slug": "economics-saas",
-    "minutes": 3
-  },
-  {
-    "href": "/economics/still-1998-not-1999/",
-    "title": "Paying up for the boom",
-    "description": "This boom already has revenue and profit. The open question is the price paid for those earnings. The numbers below come from the /economics/ watch-list feed.",
-    "date": "2026-10-05",
-    "section": "economics",
-    "series": "economics",
-    "crumbs": [
-      {
-        "href": "/economics/",
-        "label": "Economics"
-      }
-    ],
-    "file": "src/pages/economics/still-1998-not-1999.astro",
-    "slug": "economics-still-1998-not-1999",
-    "minutes": 3
-  },
-  {
-    "href": "/risk/oil-and-the-100-line/",
-    "title": "Oil and the $100 line",
-    "description": "This brief tracks WTI crude against the $100 line it settled above on the day of the Fed's first rate hike, and the 10-year Treasury yield against 5%. The numbers below come from the /risk/ watch-list feed.",
-    "date": "2026-10-05",
-    "section": "risk",
-    "series": "risk",
-    "crumbs": [
-      {
-        "href": "/risk/",
-        "label": "Risk"
-      }
-    ],
-    "file": "src/pages/risk/oil-and-the-100-line.astro",
-    "slug": "risk-oil-and-the-100-line",
-    "minutes": 2
-  },
-  {
-    "href": "/risk/six-percent-that-stays/",
-    "title": "The 30-year yield holds near 6%",
-    "description": "If the 30-year Treasury yield reaches 6% and stays there, new long-term government debt and mortgages cost more. The numbers below come from the /risk/ watch-list feed.",
-    "date": "2026-10-05",
-    "section": "risk",
-    "series": "risk",
-    "crumbs": [
-      {
-        "href": "/risk/",
-        "label": "Risk"
-      }
-    ],
-    "file": "src/pages/risk/six-percent-that-stays.astro",
-    "slug": "risk-six-percent-that-stays",
-    "minutes": 2
-  },
-  {
-    "href": "/risk/when-force-majeure-hits-the-ai-build-out/",
-    "title": "AI build-out contagion",
-    "description": "A slip in AI campus building can travel to chip stocks and then to the whole market. The numbers below come from the /risk/ watch-list feed.",
-    "date": "2026-10-05",
-    "section": "risk",
-    "series": "risk",
-    "crumbs": [
-      {
-        "href": "/risk/",
-        "label": "Risk"
-      }
-    ],
-    "file": "src/pages/risk/when-force-majeure-hits-the-ai-build-out.astro",
-    "slug": "risk-when-force-majeure-hits-the-ai-build-out",
-    "minutes": 3
-  },
-  {
-    "href": "/risk/when-the-spender-runs-the-printer/",
-    "title": "Debt refinancing",
-    "description": "Treasury has to sell more debt at auction. When buyers bid less, yields rise and the cost reaches mortgages. The numbers below come from the /risk/ watch-list feed.",
-    "date": "2026-10-05",
-    "section": "risk",
-    "series": "risk",
-    "crumbs": [
-      {
-        "href": "/risk/",
-        "label": "Risk"
-      }
-    ],
-    "file": "src/pages/risk/when-the-spender-runs-the-printer.astro",
-    "slug": "risk-when-the-spender-runs-the-printer",
-    "minutes": 3
-  },
-  {
-    "href": "/ai/agents/claude-duet/",
-    "title": "Claude Duet",
-    "description": "Anthropic's always-on personal agent on a cloud virtual machine for US Claude Pro and Max.",
-    "date": "2026-10-22",
-    "section": "ai",
-    "series": "ai-agents",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/agents/",
-        "label": "Agent tools"
-      }
-    ],
-    "file": "src/pages/ai/agents/claude-duet.astro",
-    "slug": "ai-agents-claude-duet"
-  },
-  {
-    "href": "/ai/agents/muse/",
-    "title": "Muse",
-    "description": "Meta's personal agent in an isolated cloud VM, with connectors and optional paid plans.",
-    "date": "2026-10-22",
-    "section": "ai",
-    "series": "ai-agents",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/agents/",
-        "label": "Agent tools"
-      }
-    ],
-    "file": "src/pages/ai/agents/muse.astro",
-    "slug": "ai-agents-muse"
-  },
-  {
-    "href": "/ai/agents/dots/",
-    "title": "dots",
-    "description": "OpenAI's always-on ChatGPT agent powered by GPT-6 Astra, with its own cloud computer.",
-    "date": "2026-10-22",
-    "section": "ai",
-    "series": "ai-agents",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/agents/",
-        "label": "Agent tools"
-      }
-    ],
-    "file": "src/pages/ai/agents/dots.astro",
-    "slug": "ai-agents-dots"
-  },
-  {
-    "href": "/ai/agents/grok-bot/",
-    "title": "Grok Bot",
-    "description": "SpaceXAI named Bots on a persistent cloud computer, with Cursor apps and paid plan access.",
-    "date": "2026-10-22",
-    "section": "ai",
-    "series": "ai-agents",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/agents/",
-        "label": "Agent tools"
-      }
-    ],
-    "file": "src/pages/ai/agents/grok-bot.astro",
-    "slug": "ai-agents-grok-bot"
-  },
-  {
-    "href": "/ai/models/google/gemini-4-hydrogen/",
-    "title": "Gemini 4 Hydrogen",
-    "description": "Google says Hydrogen is built for rapid execution across diverse agentic workflows.",
-    "date": "2026-11-12",
-    "section": "ai",
-    "series": "ai-google",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/google/",
-        "label": "Google"
-      }
-    ],
-    "file": "src/pages/ai/models/google/gemini-4-hydrogen.astro",
-    "slug": "ai-models-google-gemini-4-hydrogen"
-  },
-  {
-    "href": "/ai/models/openai/gpt-6-2-astra/",
-    "title": "GPT-6.2 Astra",
-    "description": "New frontier model for the hardest professional work.",
-    "date": "2026-11-17",
-    "section": "ai",
-    "series": "ai-openai",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/openai/",
-        "label": "OpenAI"
-      }
-    ],
-    "file": "src/pages/ai/models/openai/gpt-6-2-astra.astro",
-    "slug": "ai-models-openai-gpt-6-2-astra"
-  },
-  {
-    "href": "/ai/models/openai/gpt-6-2-sol/",
-    "title": "GPT-6.2 Sol",
-    "description": "Everyday model at GPT-6.1 Sol prices.",
-    "date": "2026-11-17",
-    "section": "ai",
-    "series": "ai-openai",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/openai/",
-        "label": "OpenAI"
-      }
-    ],
-    "file": "src/pages/ai/models/openai/gpt-6-2-sol.astro",
-    "slug": "ai-models-openai-gpt-6-2-sol"
-  },
-  {
-    "href": "/ai/models/google/gemini-4-neon/",
-    "title": "Gemini 4 Neon",
-    "description": "Google says Neon balances depth and efficiency, between Carbon and Hydrogen.",
-    "date": "2026-11-18",
-    "section": "ai",
-    "series": "ai-google",
-    "crumbs": [
-      {
-        "href": "/ai/",
-        "label": "A.I."
-      },
-      {
-        "href": "/ai/models/google/",
-        "label": "Google"
-      }
-    ],
-    "file": "src/pages/ai/models/google/gemini-4-neon.astro",
-    "slug": "ai-models-google-gemini-4-neon"
   }
 ]

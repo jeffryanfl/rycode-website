@@ -1,0 +1,41 @@
+---
+import ModelFacts from '../../../../components/ModelFacts.astro';
+import Layout from '../../../../layouts/Layout.astro';
+import '../../../../styles/ai.css';
+---
+
+<Layout
+  title="MiniMax M4 - A.I. - Rycode"
+  description="MiniMax M4 is a 2.74T-parameter multimodal MoE model with 66B active parameters and a 1M context window, on the MiniMax API from 3 December 2026 at $0.80 input, $0.05 cached input, and $3.10 output per million tokens."
+  variant="ai"
+>
+  <article class="ai-model">
+    <p class="ai-model-kicker">Open weight · API live</p>
+    <h1 class="ai-model-title">MiniMax M4</h1>
+    <p class="ai-model-dek">MiniMax M4 is MiniMax’s natively multimodal open-weight flagship, released 3 December 2026 on the MiniMax API and related products. MiniMax describes 2.74 trillion total parameters with 66 billion active per token and a 1,000,000-token context window (<a href="https://platform.minimax.io/docs/guides/text-generation">Model Invocation</a> [1]). The model id is <code>MiniMax-M4</code> on <code>https://api.minimax.io/v1</code> or the Anthropic-compatible <code>https://api.minimax.io/anthropic</code> endpoint [1]. MiniMax says model weights will follow; they were not published on the pages checked for this card [1].</p>
+    <hr class="ai-model-rule" />
+    <ModelFacts />
+    <h2 class="ai-model-section">Inference</h2>
+    <p>MiniMax docs say thinking is always on at max effort by default through <code>reasoning_effort</code> or <code>output_config.effort</code>, and cannot be set to off [1]. A <code>MiniMax-M4-Highspeed</code> variant offers about two to three times the output speed at double the listed token price [1].</p>
+    <h2 class="ai-model-section">Benchmarking</h2>
+    <p>Artificial Analysis scores MiniMax M4 43 on its Intelligence Index v5.1 at max effort, fetched 21 December 2026 [2]. MiniMax’s own evaluation tables on its docs are lab claims [1].</p>
+    <h2 class="ai-model-section">Access and pricing</h2>
+    <p>Per MiniMax’s pricing overview, checked for this card [3]:</p>
+    <div class="ai-model-table-wrap">
+      <table class="ai-model-table ai-model-table--prose">
+        <thead><tr><th scope="col"></th><th scope="col">Per million tokens</th></tr></thead>
+        <tbody>
+          <tr><td>Input</td><td>$0.80</td></tr>
+          <tr><td>Cached input read</td><td>$0.05</td></tr>
+          <tr><td>Output</td><td>$3.10</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h2 class="ai-model-section">Sources</h2>
+    <ol class="ai-model-sources">
+      <li><a href="https://platform.minimax.io/docs/guides/text-generation">Model Invocation</a> (MiniMax API docs)</li>
+      <li><a href="https://artificialanalysis.ai/models/minimax-m4">MiniMax M4</a> (Artificial Analysis, checked 21 Dec 2026)</li>
+      <li><a href="https://platform.minimax.io/docs/pricing/overview">Pricing Overview</a> (MiniMax API docs)</li>
+    </ol>
+  </article>
+</Layout>
