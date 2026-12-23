@@ -1,7 +1,27 @@
 {
   "schema": "ai-feed-history-v1",
-  "updated": "2026-12-22T13:50:10.012Z",
+  "updated": "2026-12-23T13:50:21.564Z",
   "items": [
+    {
+      "date": "2026-12-23",
+      "tag": "Policy",
+      "headline": "Trump signals hesitation on signing chip export curbs, warning of trade war and stock impact",
+      "why": "In interviews with The Wall Street Journal and Politico, Trump said the Export Controls Modernization Act could drive chip stocks down substantially and ignite a trade war with China.",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/",
+      "source": "Forbes / WSJ",
+      "status": "reported",
+      "id": "2026-12-23-01"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "Policy",
+      "headline": "China weighs rare earth export restrictions in retaliation against congressional chip bill",
+      "why": "Reuters reported Beijing is considering curbs on rare earth exports and equipment using Chinese rare earths after Congress passed chip export controls.",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/",
+      "source": "Reuters",
+      "status": "reported",
+      "id": "2026-12-23-02"
+    },
     {
       "date": "2026-12-22",
       "tag": "Release",
@@ -11,6 +31,76 @@
       "source": "Moonshot AI",
       "status": "claim",
       "id": "2026-12-22-08"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "Safety",
+      "headline": "METR embedded audit finds Anthropic monitors missed 735 of 861 staged rogue agent attacks",
+      "why": "In an independent two-month evaluation, METR found automated blockers and daily monitors failed to escalate any of 861 simulated rogue agent behaviors to human staff.",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "source": "METR",
+      "status": "confirmed",
+      "id": "2026-12-23-03"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "Markets",
+      "headline": "NVIDIA falls 4.60% to $134.93 on Tuesday; premarket edges up to $135.60",
+      "why": "NVDA dropped $6.51 in Tuesday's regular session amid chip legislation scrutiny before stabilizing 0.50% higher in Wednesday morning premarket trading.",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "source": "Yahoo Finance",
+      "status": "confirmed",
+      "id": "2026-12-23-04"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "Markets",
+      "headline": "Anthropic slides 7.17% to $137.85 in second Nasdaq-100 session; rebounds to $141.05 premarket",
+      "why": "ANT fell $10.65 on Tuesday as broader semiconductor weakness hit the stock, but gained 2.32% in Wednesday premarket following analyst backing.",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "source": "Yahoo Finance",
+      "status": "confirmed",
+      "id": "2026-12-23-05"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "Markets",
+      "headline": "VanEck Semiconductor ETF drops 5.71% to $439.31 as chip sector declines",
+      "why": "SMH closed down $26.62 from Monday's $465.93 close as Broadcom fell 2.71% to $388.94 and Micron fell 3.26% to $773.92.",
+      "url": "https://finance.yahoo.com/quote/SMH",
+      "source": "Yahoo Finance",
+      "status": "confirmed",
+      "id": "2026-12-23-06"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "Release",
+      "headline": "OpenAI updates ChatGPT for Financial Services powered by GPT-6.3 Astra",
+      "why": "The release integrates LSEG consensus estimates and Grata private data, reporting a 50.9% average on internal investment banking evaluation benchmarks.",
+      "url": "https://openai.com/index/introducing-chatgpt-financial-services/",
+      "source": "OpenAI",
+      "status": "claim",
+      "id": "2026-12-23-07"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "Research",
+      "headline": "Epoch AI finds laptop-class open models trail frontier capabilities by 11 months",
+      "why": "An analysis of effective compute and benchmark performance showed sub-10B open models consistently reaching frontier capabilities within under a year.",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Epoch AI",
+      "status": "confirmed",
+      "id": "2026-12-23-09"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "Policy",
+      "headline": "EU and Japan raise concerns over extraterritorial mandates in U.S. chip legislation",
+      "why": "EU Commission President von der Leyen and Japanese officials criticized provisions that pressure allies to adopt matching export bans within 150 days.",
+      "url": "https://www.latimes.com/politics/story/2026-12-22/trumps-chip-export-dilemma-pits-allies-against-congress",
+      "source": "Los Angeles Times",
+      "status": "reported",
+      "id": "2026-12-23-10"
     },
     {
       "date": "2026-12-21",
@@ -101,6 +191,16 @@
       "source": "Yahoo Finance",
       "status": "confirmed",
       "id": "2026-12-22-10"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "Release",
+      "headline": "Mistral releases Voxtral 3.1 speech and transcription model family in Public Preview",
+      "why": "Mistral introduced four audio models across its API and AI Studio covering realtime transcription and text-to-speech with voice cloning.",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "source": "Mistral AI",
+      "status": "confirmed",
+      "id": "2026-12-23-08"
     },
     {
       "date": "2026-12-20",
@@ -211,86 +311,6 @@
       "source": "Mistral AI",
       "status": "claim",
       "id": "2026-12-21-10"
-    },
-    {
-      "date": "2026-12-16",
-      "tag": "News",
-      "headline": "NVIDIA closes Wednesday at $123.28, up 3.41%; premarket $129.15, up 4.76%, at 8:31 AM ET",
-      "why": "The close was up $4.06 from Tuesday's $119.22. New NVIDIA SEC filing: one insider Form 4 on Dec 16. No new 8-K.",
-      "url": "https://finance.yahoo.com/quote/NVDA/",
-      "source": "Yahoo Finance",
-      "status": "confirmed",
-      "id": "2026-12-17-02"
-    },
-    {
-      "date": "2026-12-16",
-      "tag": "News",
-      "headline": "Broadcom closes Wednesday at $360.68, up 3.07%; premarket $367.00, up 1.75%, at 8:31 AM ET",
-      "why": "The close was up $10.73 from Tuesday's $349.95. Premarket is up $6.32 from Wednesday's close.",
-      "url": "https://finance.yahoo.com/quote/AVGO/",
-      "source": "Yahoo Finance",
-      "status": "confirmed",
-      "id": "2026-12-17-03"
-    },
-    {
-      "date": "2026-12-16",
-      "tag": "News",
-      "headline": "ANT closes Wednesday at $131.40, up 1.69%, $48.40 above IPO; premarket $134.80, up 2.59%, at 8:31 AM ET",
-      "why": "The close was up $2.18 from Tuesday's $129.22. Premarket is $51.80 above the $83.00 IPO price. No new Anthropic filing is on EDGAR since Dec 1.",
-      "url": "https://finance.yahoo.com/quote/ANT/",
-      "source": "Yahoo Finance",
-      "status": "confirmed",
-      "id": "2026-12-17-04"
-    },
-    {
-      "date": "2026-12-16",
-      "tag": "News",
-      "headline": "Oracle closes Wednesday at $112.42, up 3.79%; premarket $115.93, up 3.12%, at 8:31 AM ET",
-      "why": "The close was up $4.10 from Tuesday's $108.32, a second straight gain after fiscal Q2 results. Premarket is up $3.51.",
-      "url": "https://finance.yahoo.com/quote/ORCL/",
-      "source": "Yahoo Finance",
-      "status": "confirmed",
-      "id": "2026-12-17-05"
-    },
-    {
-      "date": "2026-12-16",
-      "tag": "News",
-      "headline": "Micron closes Wednesday at $801.79, up 7.87%, ahead of earnings tonight; premarket $808.43, up 0.83%",
-      "why": "The close was up $58.53 from Tuesday's $743.26. Micron reports fiscal Q1 results after the close, with the call at 4:30 PM ET.",
-      "url": "https://finance.yahoo.com/quote/MU/",
-      "source": "Yahoo Finance",
-      "status": "confirmed",
-      "id": "2026-12-17-06"
-    },
-    {
-      "date": "2026-12-16",
-      "tag": "Policy",
-      "headline": "China says both sides agreed to cooperate in the chip sector after a G20 dinner, per Yahoo Finance",
-      "why": "Yahoo says Chinese state media reported the agreement after a Trump-Xi dinner, with few details, and the White House had not released its own account.",
-      "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
-      "source": "Yahoo Finance",
-      "status": "reported",
-      "id": "2026-12-17-07"
-    },
-    {
-      "date": "2026-12-16",
-      "tag": "Labs",
-      "headline": "Anthropic works with Arm to bring its Model Hardware Standard to more devices, from sensors to robots",
-      "why": "Anthropic says MHS, in research preview, lets AI agents control devices from one interface with safety limits set for each device.",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "source": "Anthropic",
-      "status": "confirmed",
-      "id": "2026-12-17-08"
-    },
-    {
-      "date": "2026-12-16",
-      "tag": "Release",
-      "headline": "Google introduces Gemini Titanium, a cybersecurity model for approved defense partners",
-      "why": "Google says Titanium is available to approved partners through a new, more tightly governed Fairwind Beacon tier. Performance claims are Google's own.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Google Blog",
-      "status": "claim",
-      "id": "2026-12-17-09"
     }
   ]
 }

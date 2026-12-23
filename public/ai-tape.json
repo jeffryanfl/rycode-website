@@ -1,29 +1,29 @@
 {
   "schema": "ai-tape-v1",
-  "asOf": "2026-12-22T08:45:00-05:00",
+  "asOf": "2026-12-23T08:45:00-05:00",
   "cadence": "morning",
-  "hook": "The House passed the Export Controls Modernization Act 331-0 on Monday to send chip curbs to President Trump, while Anthropic released Claude Opus 5.6 and Sonnet 5.6 and chip stocks fell in Tuesday premarket.",
+  "hook": "President Trump voiced hesitation over signing the Export Controls Modernization Act, warning it could harm U.S. chipmakers and ignite a trade war as Beijing weighs rare earth curbs. Semiconductor stocks steadied in Wednesday premarket after Tuesday's selloff, while METR released an embedded audit of Anthropic's agent controls.",
   "door": "/ai",
   "essayWorthy": false,
   "chronicleWorthy": false,
   "ticker": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "tag": "Policy",
-      "line": "House passes Export Controls Modernization Act 331-0 Monday, sending chip tracking and China curbs to Trump's desk",
-      "url": "https://clerk.house.gov/Votes/2026382"
+      "line": "Trump hesitates on signing chip export bill, warning of U.S. industry damage and trade war as Beijing weighs rare earth curbs",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
     },
     {
-      "date": "2026-12-21",
-      "tag": "Release",
-      "line": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, adds multi-agent rules in Constitution v2",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "News",
-      "line": "NVIDIA closes Monday at $141.44; premarket drops 4.79% to $134.66 on House chip export bill",
+      "date": "2026-12-23",
+      "tag": "Markets",
+      "line": "Chip stocks steady in Wednesday premarket (NVDA $135.60, ANT $141.05) after Tuesday selloff (NVDA -4.60%, SMH -5.71%)",
       "url": "https://finance.yahoo.com/quote/NVDA/"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "Safety",
+      "line": "METR audit of Anthropic finds automated monitors missed 735 of 861 simulated rogue agent attacks with zero human flags",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
     }
   ],
   "calendar": [
@@ -31,156 +31,155 @@
     "Thu 24 Dec 2026, noon. Lutnick must answer Senate Banking follow-up questions, per Forbes.",
     "Fri 25 Dec 2026. US stock markets closed for Christmas Day, per NYSE.",
     "Fri 1 Jan 2027. New York RAISE Act registration deadline for large frontier developers.",
+    "Fri 1 Jan 2027. Approximate deadline for President Trump to act on the Export Controls Modernization Act of 2026, per constitutional 10-day window.",
     "Sun 3 Jan 2027, 4:00 PM PT. Anthropic holiday 2x usage promotion ends for paid plans, per Claude help center.",
     "Wed 13 Jan 2027. Micron dividend payable, to shareholders of record 28 Dec 2026, per Micron's Dec 17 release.",
     "Thu 14 Jan 2027. OpenAI says ChatGPT Enterprise billing for dots begins, after a no-additional-charge trial through 13 Jan."
   ],
   "watch": [
-    "Whether President Trump signs the Export Controls Modernization Act or raises objections to the chip tracking mandates.",
-    "How semiconductor stocks (NVDA, MU, AVGO, SMH) trade through Tuesday's regular session following the 331-0 House vote.",
-    "Developer feedback and benchmark evaluations on Claude Opus 5.6 and Sonnet 5.6 in complex agentic coding tasks.",
-    "Whether Commerce issues interim guidance on chip location-verification ahead of the statutory deadlines."
+    "Whether President Trump signs or vetoes the Export Controls Modernization Act following his trade-war warnings.",
+    "Whether China's Ministry of Commerce formalizes rare earth export bans or allied equipment restrictions in response to congressional chip legislation.",
+    "Wednesday trading in semiconductor and frontier AI stocks (NVDA, ANT, AVGO, MU, SMH) following Tuesday's sharp decline.",
+    "Anthropic's implementation of improved monitor escalation paths after METR reported zero human detections across 861 test attacks."
   ],
   "sources": [
-    "https://clerk.house.gov/Votes/2026382",
-    "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
-    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-    "https://www.anthropic.com/news/updating-claudes-constitution",
-    "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
-    "https://openai.com/index/introducing-gpt-6-2-cyber/",
-    "https://www.kimi.ai/blog/kimi-k3-2-flash",
-    "https://emergent.sh/news/meta-muse-network-agent-agent-coordination",
-    "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+    "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/",
+    "https://www.aa.com.tr/en/americas/trump-weighs-bill-to-tighten-advanced-chip-exports-to-china/4167952",
+    "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "https://openai.com/index/introducing-chatgpt-financial-services/",
+    "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+    "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "https://www.latimes.com/politics/story/2026-12-22/trumps-chip-export-dilemma-pits-allies-against-congress",
     "https://finance.yahoo.com/quote/NVDA/",
     "https://finance.yahoo.com/quote/ANT/",
-    "https://finance.yahoo.com/quote/MU/",
-    "https://finance.yahoo.com/quote/AVGO/",
-    "https://finance.yahoo.com/quote/ORCL/",
     "https://finance.yahoo.com/quote/SMH",
+    "https://finance.yahoo.com/quote/AVGO/",
+    "https://finance.yahoo.com/quote/MU/",
+    "https://finance.yahoo.com/quote/ORCL/",
     "https://www.nyse.com/markets/hours-calendars"
   ],
   "chatPosted": false,
   "feed": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "tag": "Policy",
-      "headline": "House passes Export Controls Modernization Act 331-0, sending chip tracking and China curbs to Trump",
-      "why": "Passed under suspension of the rules on Monday afternoon, the bill puts advanced AI chip export bans into statute and requires chipmakers to track physical locations.",
-      "url": "https://clerk.house.gov/Votes/2026382",
-      "source": "Office of the Clerk, U.S. House of Representatives",
-      "status": "confirmed",
-      "id": "2026-12-22-01"
+      "headline": "Trump signals hesitation on signing chip export curbs, warning of trade war and stock impact",
+      "why": "In interviews with The Wall Street Journal and Politico, Trump said the Export Controls Modernization Act could drive chip stocks down substantially and ignite a trade war with China.",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/",
+      "source": "Forbes / WSJ",
+      "status": "reported",
+      "id": "2026-12-23-01"
     },
     {
-      "date": "2026-12-21",
-      "tag": "Release",
-      "headline": "Anthropic introduces Claude Opus 5.6 and Sonnet 5.6 with enhanced coding and 3D capabilities",
-      "why": "Opus 5.6 and Sonnet 5.6 introduce deeper agentic coding workflows, while keeping API token pricing at $4/$20 and $3/$15 per million tokens respectively.",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "source": "Anthropic",
-      "status": "claim",
-      "id": "2026-12-22-02"
+      "date": "2026-12-23",
+      "tag": "Policy",
+      "headline": "China weighs rare earth export restrictions in retaliation against congressional chip bill",
+      "why": "Reuters reported Beijing is considering curbs on rare earth exports and equipment using Chinese rare earths after Congress passed chip export controls.",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/",
+      "source": "Reuters",
+      "status": "reported",
+      "id": "2026-12-23-02"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "tag": "Safety",
-      "headline": "Anthropic publishes Claude Constitution v2 with multi-agent norms and CC0 license",
-      "why": "The updated constitution explicitly addresses collaborative multi-agent behavior and reiterates safeguards against unauthorized whistleblowing and pretraining abuse.",
-      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-      "source": "Anthropic",
+      "headline": "METR embedded audit finds Anthropic monitors missed 735 of 861 staged rogue agent attacks",
+      "why": "In an independent two-month evaluation, METR found automated blockers and daily monitors failed to escalate any of 861 simulated rogue agent behaviors to human staff.",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "source": "METR",
       "status": "confirmed",
-      "id": "2026-12-22-03"
+      "id": "2026-12-23-03"
     },
     {
-      "date": "2026-12-21",
-      "tag": "Release",
-      "headline": "OpenAI introduces GPT-6.2 Cyber and Daybreak platform for autonomous security defense",
-      "why": "OpenAI says the model advances autonomous cybersecurity research, identifying vulnerabilities and verifying exploit fixes without source code.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
-      "source": "OpenAI",
-      "status": "claim",
-      "id": "2026-12-22-04"
-    },
-    {
-      "date": "2026-12-21",
-      "tag": "News",
-      "headline": "NVIDIA closes Monday at $141.44, up 0.16%; premarket falls 4.79% to $134.66 on House export bill",
-      "why": "Shares gained $0.22 in Monday trading before tumbling in Tuesday premarket following the unanimous House vote on chip export limits.",
+      "date": "2026-12-22",
+      "tag": "Markets",
+      "headline": "NVIDIA falls 4.60% to $134.93 on Tuesday; premarket edges up to $135.60",
+      "why": "NVDA dropped $6.51 in Tuesday's regular session amid chip legislation scrutiny before stabilizing 0.50% higher in Wednesday morning premarket trading.",
       "url": "https://finance.yahoo.com/quote/NVDA/",
       "source": "Yahoo Finance",
       "status": "confirmed",
-      "id": "2026-12-22-05"
+      "id": "2026-12-23-04"
     },
     {
-      "date": "2026-12-21",
-      "tag": "News",
-      "headline": "Anthropic drops 4.24% to $148.50 on its first trading day in the Nasdaq-100",
-      "why": "ANT shares fell $6.57 from Friday's record close of $155.07 as pre-inclusion index buying momentum faded.",
+      "date": "2026-12-22",
+      "tag": "Markets",
+      "headline": "Anthropic slides 7.17% to $137.85 in second Nasdaq-100 session; rebounds to $141.05 premarket",
+      "why": "ANT fell $10.65 on Tuesday as broader semiconductor weakness hit the stock, but gained 2.32% in Wednesday premarket following analyst backing.",
       "url": "https://finance.yahoo.com/quote/ANT/",
       "source": "Yahoo Finance",
       "status": "confirmed",
-      "id": "2026-12-22-06"
+      "id": "2026-12-23-05"
     },
     {
-      "date": "2026-12-21",
-      "tag": "News",
-      "headline": "Micron closes Monday at $800.00, down 0.79%; slides to $764.40 in Tuesday premarket",
-      "why": "The stock dropped $6.37 Monday and fell another 4.45% in premarket trade alongside broader semiconductor weakness.",
-      "url": "https://finance.yahoo.com/quote/MU/",
+      "date": "2026-12-22",
+      "tag": "Markets",
+      "headline": "VanEck Semiconductor ETF drops 5.71% to $439.31 as chip sector declines",
+      "why": "SMH closed down $26.62 from Monday's $465.93 close as Broadcom fell 2.71% to $388.94 and Micron fell 3.26% to $773.92.",
+      "url": "https://finance.yahoo.com/quote/SMH",
       "source": "Yahoo Finance",
       "status": "confirmed",
-      "id": "2026-12-22-07"
+      "id": "2026-12-23-06"
     },
     {
       "date": "2026-12-22",
       "tag": "Release",
-      "headline": "Moonshot AI launches Kimi K3.2 Flash with 1M context at $0.30 input / $1.20 output",
-      "why": "Moonshot's first Flash model supports multimodal input and scored 43 on the Artificial Analysis Intelligence Index.",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "source": "Moonshot AI",
+      "headline": "OpenAI updates ChatGPT for Financial Services powered by GPT-6.3 Astra",
+      "why": "The release integrates LSEG consensus estimates and Grata private data, reporting a 50.9% average on internal investment banking evaluation benchmarks.",
+      "url": "https://openai.com/index/introducing-chatgpt-financial-services/",
+      "source": "OpenAI",
       "status": "claim",
-      "id": "2026-12-22-08"
+      "id": "2026-12-23-07"
     },
     {
       "date": "2026-12-21",
       "tag": "Release",
-      "headline": "Meta launches Muse Network for agent-to-agent coordination in shared spaces",
-      "why": "Meta rolled out coordination tools for Muse agents to plan and execute tasks collaboratively across user groups.",
-      "url": "https://emergent.sh/news/meta-muse-network-agent-agent-coordination",
-      "source": "Meta",
+      "headline": "Mistral releases Voxtral 3.1 speech and transcription model family in Public Preview",
+      "why": "Mistral introduced four audio models across its API and AI Studio covering realtime transcription and text-to-speech with voice cloning.",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "source": "Mistral AI",
       "status": "confirmed",
-      "id": "2026-12-22-09"
+      "id": "2026-12-23-08"
     },
     {
-      "date": "2026-12-21",
-      "tag": "Hardware",
-      "headline": "VanEck Semiconductor ETF closes Monday at $465.93, down 0.99%; Broadcom slips in premarket",
-      "why": "SMH fell $4.68 from Friday's $470.61 close; Broadcom closed Monday at $399.79 before dropping over 4% in Tuesday premarket.",
-      "url": "https://finance.yahoo.com/quote/SMH",
-      "source": "Yahoo Finance",
+      "date": "2026-12-22",
+      "tag": "Research",
+      "headline": "Epoch AI finds laptop-class open models trail frontier capabilities by 11 months",
+      "why": "An analysis of effective compute and benchmark performance showed sub-10B open models consistently reaching frontier capabilities within under a year.",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Epoch AI",
       "status": "confirmed",
-      "id": "2026-12-22-10"
+      "id": "2026-12-23-09"
+    },
+    {
+      "date": "2026-12-22",
+      "tag": "Policy",
+      "headline": "EU and Japan raise concerns over extraterritorial mandates in U.S. chip legislation",
+      "why": "EU Commission President von der Leyen and Japanese officials criticized provisions that pressure allies to adopt matching export bans within 150 days.",
+      "url": "https://www.latimes.com/politics/story/2026-12-22/trumps-chip-export-dilemma-pits-allies-against-congress",
+      "source": "Los Angeles Times",
+      "status": "reported",
+      "id": "2026-12-23-10"
     }
   ],
-  "updated": "2026-12-22T08:45:00-05:00",
-  "asOfLabel": "Tue 22 Dec · morning",
+  "updated": "2026-12-23T08:45:00-05:00",
+  "asOfLabel": "Wed 23 Dec · morning",
   "lines": [
     {
       "tag": "Policy",
-      "text": "House passes Export Controls Modernization Act 331-0 Monday, sending chip tracking and China curbs to Trump's desk",
-      "url": "https://clerk.house.gov/Votes/2026382"
+      "text": "Trump hesitates on signing chip export bill, warning of U.S. industry damage and trade war as Beijing weighs rare earth curbs",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
     },
     {
-      "tag": "Release",
-      "text": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, adds multi-agent rules in Constitution v2",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-    },
-    {
-      "tag": "News",
-      "text": "NVIDIA closes Monday at $141.44; premarket drops 4.79% to $134.66 on House chip export bill",
+      "tag": "Markets",
+      "text": "Chip stocks steady in Wednesday premarket (NVDA $135.60, ANT $141.05) after Tuesday selloff (NVDA -4.60%, SMH -5.71%)",
       "url": "https://finance.yahoo.com/quote/NVDA/"
+    },
+    {
+      "tag": "Safety",
+      "text": "METR audit of Anthropic finds automated monitors missed 735 of 861 simulated rogue agent attacks with zero human flags",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
     }
   ],
   "doorHref": "/ai",
-  "date": "2026-12-22"
+  "date": "2026-12-23"
 }
