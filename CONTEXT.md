@@ -2,9 +2,9 @@
 
 Glossary for this repo. Use these words in conversation and in code names.
 
-**Rycode.** A hub with five HOME marks in a row: Economics, Risk, Systems, A.I., and Opinions. Live site: https://rycode.dev. A.I. is the brain mark. Opinions is the chat-bubble mark. Systems opens https://systems.rycode.dev in a new tab. There is no Research door and no Insights door.
+**Rycode.** A hub with four HOME marks in a row: Economics, Risk, Systems, and A.I. Live site: https://rycode.dev. A.I. is the brain mark. Systems opens https://systems.rycode.dev in a new tab. There is no Research door and no Insights door.
 
-**Home.** Charcoal `#080a10` emptiness at `/`. Five marks in a row: Economics, Risk, Systems, A.I., Opinions. The A.I. mark is the brain drawing at `public/landing/hub-brain.webp`. The Opinions mark is the chat bubble at `public/landing/hub-opinions.webp`. Square Ry 26 in a corner. Quiet charcoal A.I. tape at the top of HOME only (`public/ai-tape.json`, fetch on the client, links to `/ai`). Quiet charcoal Macro tape at the bottom of HOME only (`public/tape.json`, fetch on the client, links to `/economics`). Not on other pages. Inter only. No cyan, no floor grid, no glass windows, no coverflow, no hero sentence.
+**Home.** Charcoal `#080a10` emptiness at `/`. Four marks in a row: Economics, Risk, Systems, A.I. The A.I. mark is the brain drawing at `public/landing/hub-brain.webp`. Square Ry 26 in a corner. Quiet charcoal A.I. tape at the top of HOME only (`public/ai-tape.json`, fetch on the client, links to `/ai`). Quiet charcoal Macro tape at the bottom of HOME only (`public/tape.json`, fetch on the client, links to `/economics`). Not on other pages. Inter only. No cyan, no floor grid, no glass windows, no coverflow, no hero sentence.
 
 **Brain.** The supplied brain drawing at `public/landing/hub-brain.webp`. It is the A.I. HOME door, in a 40px box, linking to `/ai`. Same white weight as the other three doors. The overhead wireframe webp stays on the A.I. masthead. Not a glass window, not a chip card, not a hero.
 

@@ -36,7 +36,7 @@ function pageRoutes(): string[] {
   }
 
   for (const href of opinionPaths()) paths.add(href);
-  // The Opinions door stays on HOME, but an empty hub is not a page to send crawlers to.
+  // An empty hub is not a page to send crawlers to.
   if (opinionPaths().length === 0) paths.delete('/opinions/');
 
   return [...paths].sort((a, b) => a.localeCompare(b));
