@@ -6,9 +6,9 @@
 
 .editorial-shell--economics {
   --econ-paper: #080a10;
-  --econ-ink: rgba(248, 250, 252, 0.92);
-  --econ-muted: #949aa2;
-  --econ-faint: #949aa2;
+  --econ-ink: var(--ink-1);
+  --econ-muted: var(--ink-3);
+  --econ-faint: var(--ink-3);
   --econ-hair: rgba(248, 250, 252, 0.16);
   --econ-pad: clamp(1.4rem, 5.2vw, 3.75rem);
   background: var(--econ-paper);
@@ -19,13 +19,13 @@
 html:has(.editorial-shell--economics),
 html:has(.editorial-shell--economics) body {
   background: var(--econ-paper, #080a10);
-  color: var(--econ-ink, rgba(248, 250, 252, 0.92));
+  color: var(--econ-ink, var(--ink-1));
   color-scheme: dark;
 }
 
 html:has(.editorial-shell--economics) .skip-link {
   background: #080a10;
-  color: rgba(248, 250, 252, 0.92);
+  color: var(--ink-1);
 }
 
 .editorial-shell--economics a {
@@ -95,7 +95,7 @@ a.economics-identity {
   font-size: 0.92rem;
   font-weight: 500;
   letter-spacing: 0;
-  color: rgba(248, 250, 252, 0.78);
+  color: var(--ink-2);
   transition: color 160ms var(--ease, ease);
 }
 
@@ -114,7 +114,7 @@ h1.economics-identity {
   flex-shrink: 0;
   width: 3.5rem;
   height: 3.5rem;
-  color: rgba(248, 250, 252, 0.9);
+  color: var(--ink-1);
   text-decoration: none;
 }
 
@@ -190,7 +190,7 @@ h1.economics-identity {
   padding-top: 1.05rem;
   border-top: 1px solid var(--econ-hair);
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -352,7 +352,7 @@ h1.economics-identity {
 .econ-digest a {
   text-decoration: underline;
   text-underline-offset: 0.18em;
-  text-decoration-color: rgba(248, 250, 252, 0.28);
+  text-decoration-color: var(--ink-decor);
 }
 
 .econ-digest a:hover,
@@ -529,7 +529,7 @@ h1.economics-identity {
 .econ-digest-kicker {
   margin: 0 0 0.7rem;
   font-family: var(--font-sans);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -554,7 +554,7 @@ h1.economics-identity {
 .econ-card-kicker {
   margin: 0 0 0.55rem;
   font-family: var(--font-sans);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -675,7 +675,7 @@ h1.economics-identity {
   border-top-left-radius: var(--radius-card, 14px);
   border-top-right-radius: var(--radius-card, 14px);
   font-family: var(--font-sans);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -700,7 +700,7 @@ h1.economics-identity {
   border-bottom-left-radius: var(--radius-card, 14px);
   border-bottom-right-radius: var(--radius-card, 14px);
   font-family: var(--font-sans);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   line-height: 1.4;
   color: var(--digest-muted);
 }
@@ -726,7 +726,7 @@ h1.economics-identity {
 .econ-plate-pane-kicker {
   margin: 0 0 0.55rem;
   font-family: var(--font-sans);
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -832,7 +832,7 @@ h1.economics-identity {
   font-size: 1.12rem;
   font-weight: 400;
   line-height: 1.5;
-  color: var(--digest-ink, rgba(248, 250, 252, 0.88));
+  color: var(--digest-ink, var(--ink-1));
 }
 
 .econ-watch li::before {
@@ -852,7 +852,7 @@ h1.economics-identity {
 .econ-brief .econ-brief-asof {
   margin-top: -0.35rem;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.02em;
   color: var(--econ-muted);
 }

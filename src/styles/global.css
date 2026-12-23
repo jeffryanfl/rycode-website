@@ -45,14 +45,24 @@
   --border-strong:  rgba(248, 250, 252, 0.28);
   --border-subtle:  rgba(248, 250, 252, 0.08);
 
-  --text:           rgba(248, 250, 252, 0.93);
-  --text-muted:     #9aa2ad;
-  --text-faint:     #6b7280;
+  /* Text levels. Use these four for every text color.
+     ink-1 main text, ink-2 secondary text, ink-3 quiet text (dates, sources,
+     labels; the floor for anything people read: ~7:1 on --bg, ~6.4:1 on
+     --surface-raised), ink-decor for rules and underlines only, never text.
+     Pure white (#f8fafc) is reserved for hover and active highlights. */
+  --ink-1:          rgba(248, 250, 252, 0.92);
+  --ink-2:          rgba(248, 250, 252, 0.74);
+  --ink-3:          #949aa2;
+  --ink-decor:      rgba(248, 250, 252, 0.28);
+
+  --text:           var(--ink-1);
+  --text-muted:     var(--ink-3);
+  --text-faint:     var(--ink-3);
 
   --accent:         #d97706;
   --accent-soft:    #e39a45;
 
-  --blue:           rgba(248, 250, 252, 0.76);
+  --blue:           var(--ink-2);
   --blue-hover:     rgba(248, 250, 252, 0.96);
   --blue-soft:      rgba(248, 250, 252, 0.08);
   --blue-border:    rgba(248, 250, 252, 0.16);
@@ -127,7 +137,7 @@ ul {
   top: -100px;
   left: 1rem;
   background: #080a10;
-  color: rgba(248, 250, 252, 0.92);
+  color: var(--ink-1);
   padding: 0.5rem 1rem;
   border-radius: var(--radius-sm);
   z-index: 9999;

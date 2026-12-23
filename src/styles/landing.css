@@ -23,7 +23,7 @@ html:has(.editorial-shell--landing) body {
   min-height: 100dvh;
   overflow: hidden;
   background-color: #080a10;
-  color: rgba(248, 250, 252, 0.92);
+  color: var(--ink-1);
 }
 
 .editorial-shell--landing .masthead--landing {
@@ -72,7 +72,7 @@ html:has(.editorial-shell--landing) body {
   margin: 0;
   justify-content: flex-start;
   flex-wrap: nowrap;
-  color: rgba(248, 250, 252, 0.56);
+  color: var(--ink-3);
 }
 
 .editorial-shell--landing .site-footer a {

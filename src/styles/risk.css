@@ -5,9 +5,9 @@
 
 .editorial-shell--risk {
   --risk-paper: #080a10;
-  --risk-ink: rgba(248, 250, 252, 0.92);
-  --risk-muted: #949aa2;
-  --risk-faint: #949aa2;
+  --risk-ink: var(--ink-1);
+  --risk-muted: var(--ink-3);
+  --risk-faint: var(--ink-3);
   --risk-hair: rgba(248, 250, 252, 0.16);
   --risk-pad: clamp(1.4rem, 5.2vw, 3.75rem);
   background: var(--risk-paper);
@@ -18,13 +18,13 @@
 html:has(.editorial-shell--risk),
 html:has(.editorial-shell--risk) body {
   background: var(--risk-paper, #080a10);
-  color: var(--risk-ink, rgba(248, 250, 252, 0.92));
+  color: var(--risk-ink, var(--ink-1));
   color-scheme: dark;
 }
 
 html:has(.editorial-shell--risk) .skip-link {
   background: #080a10;
-  color: rgba(248, 250, 252, 0.92);
+  color: var(--ink-1);
 }
 
 .editorial-shell--risk a {
@@ -94,7 +94,7 @@ a.risk-identity {
   font-size: 0.92rem;
   font-weight: 500;
   letter-spacing: 0;
-  color: rgba(248, 250, 252, 0.78);
+  color: var(--ink-2);
   transition: color 160ms var(--ease, ease);
 }
 
@@ -113,7 +113,7 @@ h1.risk-identity {
   flex-shrink: 0;
   width: 3.5rem;
   height: 3.5rem;
-  color: rgba(248, 250, 252, 0.9);
+  color: var(--ink-1);
   text-decoration: none;
 }
 
@@ -174,7 +174,7 @@ h1.risk-identity {
   padding-top: 1.1rem;
   border-top: 1px solid var(--risk-hair);
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -267,7 +267,7 @@ h1.risk-identity {
 .risk-summary-watch-label {
   margin: 0;
   font-family: var(--font-sans);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.14em;
   line-height: 1.3;
@@ -304,7 +304,7 @@ h1.risk-identity {
 .risk-path-kicker {
   margin: 0 0 0.45rem;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 400;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -324,7 +324,7 @@ h1.risk-identity {
 .risk-path-dek {
   margin: 0 0 1rem;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   line-height: 1.4;
   color: var(--digest-muted);
 }
@@ -386,7 +386,7 @@ h1.risk-identity {
 .risk-path-slot {
   margin: 0 0 0.45rem;
   font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--digest-faint);
@@ -405,7 +405,7 @@ h1.risk-identity {
 .risk-path-note {
   margin: 0;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   line-height: 1.4;
   color: var(--digest-muted);
 }
@@ -429,7 +429,7 @@ h1.risk-identity {
 .risk-path-emphasis p {
   margin: 0 0 0.45rem;
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   line-height: 1.45;
   color: var(--digest-muted);
 }
@@ -477,13 +477,13 @@ h1.risk-identity {
 
 html:has(.risk-digest) .skip-link {
   background: #080a10;
-  color: rgba(248, 250, 252, 0.92);
+  color: var(--ink-1);
 }
 
 .risk-digest a {
   text-decoration: underline;
   text-underline-offset: 0.18em;
-  text-decoration-color: rgba(248, 250, 252, 0.28);
+  text-decoration-color: var(--ink-decor);
 }
 
 .risk-digest a:hover,
@@ -494,9 +494,9 @@ html:has(.risk-digest) .skip-link {
 
 .risk-digest {
   --digest-pad: clamp(1.4rem, 5.2vw, 3.75rem);
-  --digest-ink: rgba(248, 250, 252, 0.92);
-  --digest-muted: #949aa2;
-  --digest-faint: #949aa2;
+  --digest-ink: var(--ink-1);
+  --digest-muted: var(--ink-3);
+  --digest-faint: var(--ink-3);
   --digest-hair: rgba(248, 250, 252, 0.16);
   display: flex;
   flex-direction: column;
@@ -697,7 +697,7 @@ html:has(.risk-digest) .skip-link {
 .risk-digest-kicker {
   margin: 0 0 0.7rem;
   font-family: var(--font-sans);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -721,7 +721,7 @@ html:has(.risk-digest) .skip-link {
 .risk-card-kicker {
   margin: 0 0 0.55rem;
   font-family: var(--font-sans);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -757,7 +757,7 @@ html:has(.risk-digest) .skip-link {
 .risk-decoder-kicker {
   margin: 0 0 0.55rem;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 400;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -795,7 +795,7 @@ html:has(.risk-digest) .skip-link {
 .risk-decoder-list dt {
   margin: 0;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;

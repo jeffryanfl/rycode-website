@@ -16,7 +16,7 @@
   width: auto;
   height: auto;
   flex-shrink: 0;
-  color: rgba(248, 250, 252, 0.9);
+  color: var(--ink-1, rgba(248, 250, 252, 0.92));
   text-decoration: none;
 }
 
@@ -91,7 +91,7 @@
   line-height: 1.2;
   padding-block: 0.3rem;
   text-decoration: none;
-  color: rgba(248, 250, 252, 0.68);
+  color: var(--ink-2, rgba(248, 250, 252, 0.74));
   transition: color 160ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -108,7 +108,7 @@
 }
 
 .site-nav-sublink {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.04em;
 }
@@ -170,11 +170,11 @@
   font-size: 0.78rem;
   padding-block: 0.25rem;
   text-decoration: none;
-  color: rgba(248, 250, 252, 0.62);
+  color: var(--ink-3, #949aa2);
 }
 
 .editorial-shell .site-footer a {
-  color: rgba(248, 250, 252, 0.62);
+  color: var(--ink-3, #949aa2);
 }
 
 .editorial-shell .site-footer a:hover,
@@ -187,7 +187,7 @@
 .site-footer-copy {
   margin: 0;
   padding-left: 0.35rem;
-  color: #949aa2;
+  color: var(--ink-3, #949aa2);
   font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 0.78rem;
   white-space: normal;
@@ -222,7 +222,7 @@
 
   .site-footer a,
   .site-footer-copy {
-    font-size: 0.68rem;
+    font-size: 0.75rem;
   }
 
   .site-footer-copy {
@@ -269,12 +269,12 @@
   display: inline-flex;
   align-items: baseline;
   gap: 0.4rem;
-  color: rgba(248, 250, 252, 0.62);
+  color: var(--ink-3, #949aa2);
 }
 
 .article-crumb li + li::before {
   content: "/";
-  color: rgba(248, 250, 252, 0.32);
+  color: var(--ink-3, #949aa2);
 }
 
 .article-meta {
@@ -282,7 +282,7 @@
   font-family: "Geist Mono", ui-monospace, SFMono-Regular, monospace;
   font-size: 0.75rem;
   letter-spacing: 0.01em;
-  color: rgba(248, 250, 252, 0.52);
+  color: var(--ink-3, #949aa2);
 }
 
 .article-tail {
@@ -302,10 +302,10 @@
 
 .editorial-shell .article-top a,
 .editorial-shell .article-tail a {
-  color: rgba(248, 250, 252, 0.84);
+  color: var(--ink-1, rgba(248, 250, 252, 0.92));
   text-decoration: underline;
   text-underline-offset: 0.18em;
-  text-decoration-color: rgba(248, 250, 252, 0.28);
+  text-decoration-color: var(--ink-decor);
 }
 
 .editorial-shell .article-top a:hover,
@@ -330,7 +330,7 @@
 .article-pager-kicker,
 .article-related-kicker {
   font-family: "Geist Mono", ui-monospace, SFMono-Regular, monospace;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: #d97706;
@@ -450,7 +450,7 @@
   align-items: baseline;
   gap: 0.45rem;
   max-width: 46%;
-  color: rgba(248, 250, 252, 0.84);
+  color: var(--ink-1, rgba(248, 250, 252, 0.92));
   font-family: Newsreader, Georgia, serif;
   font-size: 1.05rem;
   line-height: 1.35;
@@ -478,7 +478,7 @@
 }
 
 .editorial-shell .article-pager a {
-  color: rgba(248, 250, 252, 0.84);
+  color: var(--ink-1, rgba(248, 250, 252, 0.92));
   text-decoration: none;
 }
 
@@ -525,7 +525,7 @@
 .essay-siblings-dek {
   font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 0.92rem;
-  color: rgba(248, 250, 252, 0.52);
+  color: var(--ink-3, #949aa2);
 }
 
 .systems-glyph {
@@ -539,7 +539,7 @@
 .systems-dek {
   max-width: 36rem;
   margin: 0 0 0.4rem;
-  color: rgba(248, 250, 252, 0.52);
+  color: var(--ink-3, #949aa2);
   font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 1rem;
 }

@@ -19,12 +19,12 @@
   --chart-axis: rgba(248, 250, 252, 0.22);
   --chart-frame: rgba(248, 250, 252, 0.16);
   --chart-bg: #080a10;
-  --chart-dim: #8b919a;
+  --chart-dim: var(--ink-3);
   --chart-ink: #f8fafc;
   --chart-disc: #12151c;
   --chart-focus: #8ab4ff;
   --chart-note: #fbbf24;
-  --chart-muted: #949aa2;
+  --chart-muted: var(--ink-3);
   --chart-tier-spark-h: 48px;
   --chart-tier-card-h: 160px;
   --chart-tier-page-h: 280px;
@@ -181,7 +181,7 @@
   right: 0;
   transform: translateY(-50%);
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1;
   color: var(--chart-dim);
 }
@@ -191,7 +191,7 @@
   justify-content: space-between;
   margin-top: 0.25rem;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   color: var(--chart-dim);
 }
 
@@ -207,7 +207,7 @@
   border-radius: 3px;
   background: rgba(8, 10, 16, 0.86);
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 12px;
   line-height: 1;
   color: var(--chart-dim);
   white-space: nowrap;
@@ -293,7 +293,7 @@
 .chart-caption {
   margin: 0.55rem 0 0;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1.4;
   color: var(--chart-dim);
 }
@@ -309,7 +309,7 @@
   padding-top: 0.45rem;
   border-top: 1px solid var(--chart-grid);
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1.4;
   color: var(--chart-dim);
 }
@@ -330,7 +330,7 @@
 .chart-numbers {
   margin: 0.5rem 0 0;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
 }
 
 .chart-numbers summary {
@@ -347,7 +347,7 @@
   width: 100%;
   margin-top: 0.35rem;
   border-collapse: collapse;
-  font-size: 11px;
+  font-size: 12px;
 }
 
 .chart-numbers th,

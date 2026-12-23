@@ -24,9 +24,9 @@
 .saas-table th:first-child { text-align: left; position: sticky; left: 0; z-index: 3; background: var(--chart-bg); box-shadow: 1px 0 0 rgba(248, 250, 252, 0.12); }
 .saas-table tbody th { position: sticky; left: 0; z-index: 1; background: var(--chart-bg); }
 .saas-table tbody th { font-weight: 500; }
-.saas-table th span, .saas-table td span { display: block; font-size: 0.68rem; font-weight: 400; color: var(--econ-faint); }
+.saas-table th span, .saas-table td span { display: block; font-size: 0.75rem; font-weight: 400; color: var(--econ-faint); }
 .saas-table .saas-empty { color: var(--econ-faint); }
-.saas-group th { text-align: left !important; padding-top: 0.75rem; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--econ-muted); }
+.saas-group th { text-align: left !important; padding-top: 0.75rem; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--econ-muted); }
 .saas-total th, .saas-total td { font-weight: 600; border-top: 1px solid rgba(248, 250, 252, 0.35); }
 .saas-compact th, .saas-compact td { padding: 0.25rem 0.5rem; }
 .saas-notes ol { font-family: var(--font-sans); font-size: 0.82rem; line-height: 1.5; color: var(--econ-muted); }

@@ -56,9 +56,9 @@
 .masthead,
 .editorial-footer {
   --jc-bg: #080a10;
-  --jc-text: rgba(248, 250, 252, 0.92);
+  --jc-text: var(--ink-1, rgba(248, 250, 252, 0.92));
   --jc-muted: rgba(248, 250, 252, 0.52);
-  --jc-faint: rgba(248, 250, 252, 0.4);
+  --jc-faint: var(--ink-3, #949aa2);
   --jc-hair: rgba(248, 250, 252, 0.16);
   --jc-pad: clamp(1.4rem, 5.2vw, 3.75rem);
   --jc-font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -147,7 +147,7 @@
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  color: rgba(248, 250, 252, 0.9);
+  color: var(--ink-1, rgba(248, 250, 252, 0.92));
   text-decoration: none;
 }
 

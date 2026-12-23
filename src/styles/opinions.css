@@ -6,9 +6,9 @@
 
 .editorial-shell--opinions {
   --opinions-paper: #080a10;
-  --opinions-ink: rgba(248, 250, 252, 0.92);
-  --opinions-muted: #949aa2;
-  --opinions-faint: rgba(248, 250, 252, 0.56);
+  --opinions-ink: var(--ink-1);
+  --opinions-muted: var(--ink-3);
+  --opinions-faint: var(--ink-3);
   --opinions-hair: rgba(248, 250, 252, 0.16);
   --opinions-pad: clamp(1.4rem, 5.2vw, 3.75rem);
   background: var(--opinions-paper);
@@ -19,13 +19,13 @@
 html:has(.editorial-shell--opinions),
 html:has(.editorial-shell--opinions) body {
   background: var(--opinions-paper, #080a10);
-  color: var(--opinions-ink, rgba(248, 250, 252, 0.92));
+  color: var(--opinions-ink, var(--ink-1));
   color-scheme: dark;
 }
 
 html:has(.editorial-shell--opinions) .skip-link {
   background: #080a10;
-  color: rgba(248, 250, 252, 0.92);
+  color: var(--ink-1);
 }
 
 .editorial-shell--opinions a {
@@ -100,7 +100,7 @@ a.opinions-identity {
 
 a.opinions-identity:hover,
 a.opinions-identity:focus-visible {
-  color: rgba(248, 250, 252, 0.72);
+  color: var(--ink-2);
 }
 
 h1.opinions-identity {
@@ -121,11 +121,11 @@ h1.opinions-identity {
 /* Essay pages reuse the paper chassis. The index keeps the padded card grid. */
 .editorial-shell--opinions:has(.paper) {
   --paper: #080a10;
-  --ink: #e8eaee;
-  --ink-muted: rgba(232, 234, 238, 0.74);
-  --ink-faint: rgba(232, 234, 238, 0.46);
-  --ink-sat: rgba(232, 234, 238, 0.38);
-  --cyan: rgba(248, 250, 252, 0.72);
+  --ink: var(--ink-1);
+  --ink-muted: var(--ink-2);
+  --ink-faint: var(--ink-3);
+  --ink-sat: var(--ink-3);
+  --cyan: var(--ink-2);
   --hair: rgba(248, 250, 252, 0.16);
   --hair-strong: rgba(248, 250, 252, 0.28);
 }
@@ -236,7 +236,7 @@ h1.opinions-identity {
   margin-top: auto;
   padding-top: 0.35rem;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.01em;
   color: var(--opinions-faint);
 }

@@ -15,7 +15,7 @@ html:has(.landing-stage--charcoal) body {
 .editorial-shell--landing:has(.landing-stage--charcoal) {
   background-color: #080a10;
   background-image: none;
-  color: rgba(248, 250, 252, 0.52);
+  color: var(--ink-3);
   height: auto;
   min-height: 100dvh;
   max-height: none;
@@ -104,10 +104,10 @@ html:has(.landing-stage--charcoal) body {
   padding-bottom: max(0.35rem, env(safe-area-inset-bottom));
   background: #080a10;
   border-top: 1px solid rgba(248, 250, 252, 0.08);
-  color: rgba(248, 250, 252, 0.65);
+  color: var(--ink-2);
   text-decoration: none;
   font-family: var(--font-sans);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 400;
   letter-spacing: 0.01em;
   line-height: 1.2;
@@ -119,7 +119,7 @@ html:has(.landing-stage--charcoal) body {
 
 .hub-tape-asof {
   flex: 0 0 auto;
-  color: rgba(248, 250, 252, 0.62);
+  color: var(--ink-3);
   white-space: nowrap;
 }
 
@@ -150,14 +150,14 @@ html:has(.landing-stage--charcoal) body {
 }
 
 .hub-tape-asof {
-  color: rgba(248, 250, 252, 0.62);
+  color: var(--ink-3);
 }
 
 .hub-tape-item:hover,
 .hub-tape-item:focus-visible,
 .hub-tape-asof:hover,
 .hub-tape-asof:focus-visible {
-  color: rgba(248, 250, 252, 0.86);
+  color: var(--ink-1);
 }
 
 .hub-tape-item:focus-visible,
@@ -167,7 +167,7 @@ html:has(.landing-stage--charcoal) body {
 }
 
 .hub-tape-tag {
-  color: rgba(248, 250, 252, 0.65);
+  color: var(--ink-2);
 }
 
 .hub-tape-toggle {
@@ -182,9 +182,9 @@ html:has(.landing-stage--charcoal) body {
   border: 1px solid rgba(248, 250, 252, 0.2);
   border-radius: 4px;
   background: rgba(248, 250, 252, 0.06);
-  color: rgba(248, 250, 252, 0.75);
+  color: var(--ink-2);
   font-family: var(--font-sans);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   line-height: 1;
   cursor: pointer;
 }
@@ -206,14 +206,14 @@ html:has(.landing-stage--charcoal) body {
 
 .hub-tape:hover,
 .hub-tape:focus-visible {
-  color: rgba(248, 250, 252, 0.68);
+  color: var(--ink-1);
 }
 
 .hub-tape:hover .hub-tape-asof,
 .hub-tape:focus-visible .hub-tape-asof,
 .hub-tape:hover .hub-tape-tag,
 .hub-tape:focus-visible .hub-tape-tag {
-  color: rgba(248, 250, 252, 0.58);
+  color: var(--ink-3);
 }
 
 .hub-tape:hover .hub-tape-track--scroll,
@@ -292,21 +292,21 @@ html:has(.landing-stage--charcoal) body {
   font-size: 1.05rem;
   font-weight: 500;
   letter-spacing: 0.02em;
-  color: rgba(248, 250, 252, 0.72);
+  color: var(--ink-2);
 }
 
 .hub-404-copy {
   margin: 0;
   font-family: var(--font-sans);
   font-size: 0.95rem;
-  color: rgba(248, 250, 252, 0.52);
+  color: var(--ink-3);
 }
 
 .hub-404-copy a {
-  color: rgba(248, 250, 252, 0.84);
+  color: var(--ink-1);
   text-decoration: underline;
   text-underline-offset: 0.18em;
-  text-decoration-color: rgba(248, 250, 252, 0.28);
+  text-decoration-color: var(--ink-decor);
 }
 
 .hub-404-copy a:hover,
@@ -321,7 +321,7 @@ html:has(.landing-stage--charcoal) body {
   right: 2.15rem;
   width: 2.65rem;
   height: 2.65rem;
-  color: rgba(248, 250, 252, 0.52);
+  color: var(--ink-3);
   text-decoration: none;
   transform-origin: center;
 }
@@ -391,7 +391,7 @@ html:has(.landing-stage--charcoal) body {
   gap: 0.72rem;
   padding: 0.65rem 0.5rem;
   border-radius: var(--radius-md, 10px);
-  color: rgba(248, 250, 252, 0.82);
+  color: var(--ink-1);
   opacity: 1;
   text-decoration: none;
   font-family: var(--font-sans);
@@ -473,7 +473,7 @@ img.hub-glyph--raster {
 .hub-brain-kicker {
   margin-top: 0.55rem;
   font-family: var(--font-sans);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 400;
   letter-spacing: 0.12em;
   line-height: 1;
@@ -561,7 +561,7 @@ img.hub-glyph--raster {
 
 .hub-branch-name {
   margin: 0;
-  color: rgba(248, 250, 252, 0.52);
+  color: var(--ink-3);
   font-family: var(--font-sans);
   font-size: 1.05rem;
   font-weight: 400;
@@ -572,7 +572,7 @@ img.hub-glyph--raster {
 .hub-branch-dek {
   max-width: 22rem;
   margin: 0.85rem 0 0;
-  color: rgba(248, 250, 252, 0.52);
+  color: var(--ink-3);
   font-family: var(--font-sans);
   font-size: 0.92rem;
   font-weight: 400;
@@ -597,7 +597,7 @@ img.hub-glyph--raster {
     min-height: 2.05rem;
     padding-left: 0.9rem;
     padding-right: 0.9rem;
-    font-size: 0.66rem;
+    font-size: 0.75rem;
   }
 
   .hub-tape-track {
@@ -631,7 +631,7 @@ img.hub-glyph--raster {
   }
 
   .landing-stage--doors .hub-door {
-    font-size: 0.72rem;
+    font-size: 0.75rem;
   }
 
   .hub-branch-mark {
