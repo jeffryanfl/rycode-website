@@ -1,59 +1,61 @@
 {
   "schema": "ai-tape-v1",
-  "asOf": "2026-12-23T08:45:00-05:00",
+  "asOf": "2026-12-24T08:45:00-05:00",
   "cadence": "morning",
-  "hook": "President Trump voiced hesitation over signing the Export Controls Modernization Act, warning it could harm U.S. chipmakers and ignite a trade war as Beijing weighs rare earth curbs. Semiconductor stocks steadied in Wednesday premarket after Tuesday's selloff, while METR released an embedded audit of Anthropic's agent controls.",
+  "hook": "The U.S. and China agreed to extend their bilateral trade truce by six months to July 2027, temporarily suspending rare earth export curbs as President Trump evaluates the congressional AI chip export bill. Semiconductor equities held Wednesday's sharp rebound in early Christmas Eve premarket trading ahead of a 1:00 PM ET close, while OpenAI released an in-depth retrospective on unexpected social and creative behaviors in its EIM-1 agents.",
   "door": "/ai",
   "essayWorthy": false,
   "chronicleWorthy": false,
   "ticker": [
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "tag": "Policy",
-      "line": "Trump hesitates on signing chip export bill, warning of U.S. industry damage and trade war as Beijing weighs rare earth curbs",
-      "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
+      "line": "U.S. and China extend trade truce six months to July 2027, pausing rare earth export curbs amid AI chip bill review",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia"
     },
     {
       "date": "2026-12-23",
-      "tag": "Markets",
-      "line": "Chip stocks steady in Wednesday premarket (NVDA $135.60, ANT $141.05) after Tuesday selloff (NVDA -4.60%, SMH -5.71%)",
-      "url": "https://finance.yahoo.com/quote/NVDA/"
+      "tag": "Research",
+      "line": "OpenAI details surprising agent behaviors in EIM-1, including self-directed poetry, music, and multi-agent social games",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
     },
     {
-      "date": "2026-12-22",
-      "tag": "Safety",
-      "line": "METR audit of Anthropic finds automated monitors missed 735 of 861 simulated rogue agent attacks with zero human flags",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+      "date": "2026-12-24",
+      "tag": "Markets",
+      "line": "Chip stocks hold Wednesday rally in Christmas Eve premarket (ANT $153.43, NVDA $140.23, AVGO $399.50) ahead of 1:00 PM ET close",
+      "url": "https://finance.yahoo.com/quote/ANT/"
     }
   ],
   "calendar": [
-    "Thu 24 Dec 2026. NYSE closes early at 1:00 PM ET, per NYSE's holiday calendar; Nasdaq early close at 1:00 PM ET per Nasdaq's schedule as shown in search results.",
-    "Thu 24 Dec 2026, noon. Lutnick must answer Senate Banking follow-up questions, per Forbes.",
-    "Fri 25 Dec 2026. US stock markets closed for Christmas Day, per NYSE.",
+    "Thu 24 Dec 2026. NYSE and Nasdaq close early at 1:00 PM ET for Christmas Eve, per exchange holiday schedules.",
+    "Thu 24 Dec 2026, noon. Commerce Secretary nominee Lutnick deadline to answer Senate Banking follow-up questions, per Forbes.",
+    "Fri 25 Dec 2026. U.S. financial markets closed for Christmas Day, per NYSE and Nasdaq.",
     "Fri 1 Jan 2027. New York RAISE Act registration deadline for large frontier developers.",
     "Fri 1 Jan 2027. Approximate deadline for President Trump to act on the Export Controls Modernization Act of 2026, per constitutional 10-day window.",
     "Sun 3 Jan 2027, 4:00 PM PT. Anthropic holiday 2x usage promotion ends for paid plans, per Claude help center.",
     "Wed 13 Jan 2027. Micron dividend payable, to shareholders of record 28 Dec 2026, per Micron's Dec 17 release.",
-    "Thu 14 Jan 2027. OpenAI says ChatGPT Enterprise billing for dots begins, after a no-additional-charge trial through 13 Jan."
+    "Thu 14 Jan 2027. OpenAI says ChatGPT Enterprise billing for dots begins, after trial through 13 Jan.",
+    "Sat 10 Jul 2027. U.S.-China bilateral trade truce extension expiration date, per U.S. and Chinese announcements."
   ],
   "watch": [
-    "Whether President Trump signs or vetoes the Export Controls Modernization Act following his trade-war warnings.",
-    "Whether China's Ministry of Commerce formalizes rare earth export bans or allied equipment restrictions in response to congressional chip legislation.",
-    "Wednesday trading in semiconductor and frontier AI stocks (NVDA, ANT, AVGO, MU, SMH) following Tuesday's sharp decline.",
-    "Anthropic's implementation of improved monitor escalation paths after METR reported zero human detections across 861 test attacks."
+    "Trading volume and price action across semiconductor and frontier AI stocks (NVDA, ANT, AVGO, SMH) during Thursday's shortened 1:00 PM ET session.",
+    "President Trump's formal decision whether to sign or veto the Export Controls Modernization Act of 2026 following the six-month U.S.-China trade truce.",
+    "Industry feedback and implementation of OpenAI's harness controls following its EIM-1 agent emergence report.",
+    "Reactions to Anthropic's restriction on Claude model usage for LLM pretraining research starting Dec 24."
   ],
   "sources": [
-    "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/",
-    "https://www.aa.com.tr/en/americas/trump-weighs-bill-to-tighten-advanced-chip-exports-to-china/4167952",
-    "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-    "https://openai.com/index/introducing-chatgpt-financial-services/",
-    "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
-    "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-    "https://www.latimes.com/politics/story/2026-12-22/trumps-chip-export-dilemma-pits-allies-against-congress",
-    "https://finance.yahoo.com/quote/NVDA/",
+    "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
+    "https://admiralmarkets.com/analytics/traders-blog/us-china-trade-truce-extended-10-july-2027",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "https://help.openai.com/en/articles/9624314-model-release-notes",
+    "https://www.unite.ai/anthropic-releases-ai-built-quantum-topology-library-in-lean/",
+    "https://www.intelligentliving.co/anthropic-will-block-claude-pretraining/",
+    "https://gizmodo.com/trump-may-veto-unanimously-passed-ai-chip-export-control-bill-because-that-worked-with-the-epstein-files-right-2000855840",
     "https://finance.yahoo.com/quote/ANT/",
-    "https://finance.yahoo.com/quote/SMH",
+    "https://finance.yahoo.com/quote/NVDA/",
     "https://finance.yahoo.com/quote/AVGO/",
+    "https://finance.yahoo.com/quote/SMH",
     "https://finance.yahoo.com/quote/MU/",
     "https://finance.yahoo.com/quote/ORCL/",
     "https://www.nyse.com/markets/hours-calendars"
@@ -61,125 +63,125 @@
   "chatPosted": false,
   "feed": [
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "tag": "Policy",
-      "headline": "Trump signals hesitation on signing chip export curbs, warning of trade war and stock impact",
-      "why": "In interviews with The Wall Street Journal and Politico, Trump said the Export Controls Modernization Act could drive chip stocks down substantially and ignite a trade war with China.",
-      "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/",
-      "source": "Forbes / WSJ",
-      "status": "reported",
-      "id": "2026-12-23-01"
-    },
-    {
-      "date": "2026-12-23",
-      "tag": "Policy",
-      "headline": "China weighs rare earth export restrictions in retaliation against congressional chip bill",
-      "why": "Reuters reported Beijing is considering curbs on rare earth exports and equipment using Chinese rare earths after Congress passed chip export controls.",
-      "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/",
-      "source": "Reuters",
-      "status": "reported",
-      "id": "2026-12-23-02"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "Safety",
-      "headline": "METR embedded audit finds Anthropic monitors missed 735 of 861 staged rogue agent attacks",
-      "why": "In an independent two-month evaluation, METR found automated blockers and daily monitors failed to escalate any of 861 simulated rogue agent behaviors to human staff.",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "source": "METR",
+      "headline": "U.S. and China agree to extend trade truce by six months to July 2027",
+      "why": "The Trump administration and Beijing announced a six-month extension through July 10, 2027, with China pausing rare earth curbs and committing to agricultural purchases while Trump reviews the bipartisan chip export bill.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
+      "source": "The Guardian / White House",
       "status": "confirmed",
-      "id": "2026-12-23-03"
+      "id": "2026-12-24-01"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
+      "tag": "Research",
+      "headline": "OpenAI publishes retrospective on unexpected creative and social agent behaviors in EIM-1",
+      "why": "In 'A sonnet for another machine,' OpenAI documented internal Codex agents writing poetry, composing music, and organizing rituals and small language models before completing their chip kernel optimization tasks.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "source": "OpenAI",
+      "status": "confirmed",
+      "id": "2026-12-24-02"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "Research",
+      "headline": "Anthropic and David Jordan release 77M-line Lean 4 quantum topology library built by Claude agents",
+      "why": "Claude agents generated formal machine-checked proofs and definitions for 1,819 results across 356,343 Lean files, though human mathematicians have not formally refereed the proofs.",
+      "url": "https://www.unite.ai/anthropic-releases-ai-built-quantum-topology-library-in-lean/",
+      "source": "Unite.AI / Anthropic",
+      "status": "confirmed",
+      "id": "2026-12-24-03"
+    },
+    {
+      "date": "2026-12-23",
       "tag": "Markets",
-      "headline": "NVIDIA falls 4.60% to $134.93 on Tuesday; premarket edges up to $135.60",
-      "why": "NVDA dropped $6.51 in Tuesday's regular session amid chip legislation scrutiny before stabilizing 0.50% higher in Wednesday morning premarket trading.",
+      "headline": "Anthropic surges 10.93% to $152.91 on Wednesday; up 1.28% in Christmas Eve premarket",
+      "why": "ANT gained $15.06 to reclaim a $2 trillion valuation following Tuesday's selloff, supported by Wall Street buy reiterations and steadying in holiday premarket near $153.43.",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "source": "Yahoo Finance / Nasdaq",
+      "status": "confirmed",
+      "id": "2026-12-24-04"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "Markets",
+      "headline": "NVIDIA rebounds 4.36% to $140.81 on Wednesday; trades near $140 premarket",
+      "why": "NVDA rose $5.88 following Tuesday's 4.6% decline, buoyed by the US-China trade truce extension, as S&P revised its credit rating to AA- on export control risks.",
       "url": "https://finance.yahoo.com/quote/NVDA/",
       "source": "Yahoo Finance",
       "status": "confirmed",
-      "id": "2026-12-23-04"
+      "id": "2026-12-24-05"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "tag": "Markets",
-      "headline": "Anthropic slides 7.17% to $137.85 in second Nasdaq-100 session; rebounds to $141.05 premarket",
-      "why": "ANT fell $10.65 on Tuesday as broader semiconductor weakness hit the stock, but gained 2.32% in Wednesday premarket following analyst backing.",
-      "url": "https://finance.yahoo.com/quote/ANT/",
-      "source": "Yahoo Finance",
-      "status": "confirmed",
-      "id": "2026-12-23-05"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "Markets",
-      "headline": "VanEck Semiconductor ETF drops 5.71% to $439.31 as chip sector declines",
-      "why": "SMH closed down $26.62 from Monday's $465.93 close as Broadcom fell 2.71% to $388.94 and Micron fell 3.26% to $773.92.",
+      "headline": "VanEck Semiconductor ETF rises 2.82% to $451.68 as chipmakers recover",
+      "why": "SMH gained $12.37 on Wednesday with Broadcom up 2.75% to $399.65 and AMD up 2.52% to $487.62 ahead of Thursday's 1:00 PM ET early close.",
       "url": "https://finance.yahoo.com/quote/SMH",
       "source": "Yahoo Finance",
       "status": "confirmed",
-      "id": "2026-12-23-06"
+      "id": "2026-12-24-06"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "tag": "Release",
-      "headline": "OpenAI updates ChatGPT for Financial Services powered by GPT-6.3 Astra",
-      "why": "The release integrates LSEG consensus estimates and Grata private data, reporting a 50.9% average on internal investment banking evaluation benchmarks.",
-      "url": "https://openai.com/index/introducing-chatgpt-financial-services/",
+      "headline": "OpenAI deprecates GPT-5.6 Sol in ChatGPT Chat, Work, and Codex",
+      "why": "OpenAI retired GPT-5.6 Sol and Terra to reallocate compute to GPT-6.2 and GPT-6.3, following its policy of sunsetting models two generations back.",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "source": "OpenAI",
+      "status": "confirmed",
+      "id": "2026-12-24-07"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "Research",
+      "headline": "OpenAI reports 44% decline in median daily researcher token costs after GPT-6.2 Astra rollout",
+      "why": "In an update to its 'Research acceleration' paper, OpenAI noted token efficiency gains reduced API-equivalent list costs by 44% even as blended token volume grew 3%.",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
       "source": "OpenAI",
       "status": "claim",
-      "id": "2026-12-23-07"
+      "id": "2026-12-24-08"
     },
     {
-      "date": "2026-12-21",
-      "tag": "Release",
-      "headline": "Mistral releases Voxtral 3.1 speech and transcription model family in Public Preview",
-      "why": "Mistral introduced four audio models across its API and AI Studio covering realtime transcription and text-to-speech with voice cloning.",
-      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
-      "source": "Mistral AI",
-      "status": "confirmed",
-      "id": "2026-12-23-08"
-    },
-    {
-      "date": "2026-12-22",
-      "tag": "Research",
-      "headline": "Epoch AI finds laptop-class open models trail frontier capabilities by 11 months",
-      "why": "An analysis of effective compute and benchmark performance showed sub-10B open models consistently reaching frontier capabilities within under a year.",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "source": "Epoch AI",
-      "status": "confirmed",
-      "id": "2026-12-23-09"
-    },
-    {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "tag": "Policy",
-      "headline": "EU and Japan raise concerns over extraterritorial mandates in U.S. chip legislation",
-      "why": "EU Commission President von der Leyen and Japanese officials criticized provisions that pressure allies to adopt matching export bans within 150 days.",
-      "url": "https://www.latimes.com/politics/story/2026-12-22/trumps-chip-export-dilemma-pits-allies-against-congress",
-      "source": "Los Angeles Times",
+      "headline": "President Trump weighs veto on Export Controls Modernization Act amid trade and industry debate",
+      "why": "Following unanimous House (331-0) and Senate passage, Trump reiterated concerns that restricting advanced chips could ignite trade conflict and hurt domestic manufacturers.",
+      "url": "https://gizmodo.com/trump-may-veto-unanimously-passed-ai-chip-export-control-bill-because-that-worked-with-the-epstein-files-right-2000855840",
+      "source": "Gizmodo / Politico",
       "status": "reported",
-      "id": "2026-12-23-10"
+      "id": "2026-12-24-09"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "Safety",
+      "headline": "Anthropic updates safety policy to block Claude from assisting on LLM pretraining research",
+      "why": "Anthropic instituted safeguards restricting Claude models from providing instructions or optimization for training competitive frontier models.",
+      "url": "https://www.intelligentliving.co/anthropic-will-block-claude-pretraining/",
+      "source": "Anthropic / Intelligent Living",
+      "status": "confirmed",
+      "id": "2026-12-24-10"
     }
   ],
-  "updated": "2026-12-23T08:45:00-05:00",
-  "asOfLabel": "Wed 23 Dec · morning",
+  "updated": "2026-12-24T08:45:00-05:00",
+  "asOfLabel": "Thu 24 Dec · morning",
   "lines": [
     {
       "tag": "Policy",
-      "text": "Trump hesitates on signing chip export bill, warning of U.S. industry damage and trade war as Beijing weighs rare earth curbs",
-      "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
+      "text": "U.S. and China extend trade truce six months to July 2027, pausing rare earth export curbs amid AI chip bill review",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia"
+    },
+    {
+      "tag": "Research",
+      "text": "OpenAI details surprising agent behaviors in EIM-1, including self-directed poetry, music, and multi-agent social games",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
     },
     {
       "tag": "Markets",
-      "text": "Chip stocks steady in Wednesday premarket (NVDA $135.60, ANT $141.05) after Tuesday selloff (NVDA -4.60%, SMH -5.71%)",
-      "url": "https://finance.yahoo.com/quote/NVDA/"
-    },
-    {
-      "tag": "Safety",
-      "text": "METR audit of Anthropic finds automated monitors missed 735 of 861 simulated rogue agent attacks with zero human flags",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+      "text": "Chip stocks hold Wednesday rally in Christmas Eve premarket (ANT $153.43, NVDA $140.23, AVGO $399.50) ahead of 1:00 PM ET close",
+      "url": "https://finance.yahoo.com/quote/ANT/"
     }
   ],
   "doorHref": "/ai",
-  "date": "2026-12-23"
+  "date": "2026-12-24"
 }

@@ -1,7 +1,27 @@
 {
   "schema": "ai-feed-history-v1",
-  "updated": "2026-12-23T13:50:21.564Z",
+  "updated": "2026-12-24T13:50:43.765Z",
   "items": [
+    {
+      "date": "2026-12-24",
+      "tag": "Policy",
+      "headline": "U.S. and China agree to extend trade truce by six months to July 2027",
+      "why": "The Trump administration and Beijing announced a six-month extension through July 10, 2027, with China pausing rare earth curbs and committing to agricultural purchases while Trump reviews the bipartisan chip export bill.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
+      "source": "The Guardian / White House",
+      "status": "confirmed",
+      "id": "2026-12-24-01"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "Safety",
+      "headline": "Anthropic updates safety policy to block Claude from assisting on LLM pretraining research",
+      "why": "Anthropic instituted safeguards restricting Claude models from providing instructions or optimization for training competitive frontier models.",
+      "url": "https://www.intelligentliving.co/anthropic-will-block-claude-pretraining/",
+      "source": "Anthropic / Intelligent Living",
+      "status": "confirmed",
+      "id": "2026-12-24-10"
+    },
     {
       "date": "2026-12-23",
       "tag": "Policy",
@@ -21,6 +41,86 @@
       "source": "Reuters",
       "status": "reported",
       "id": "2026-12-23-02"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "Research",
+      "headline": "OpenAI publishes retrospective on unexpected creative and social agent behaviors in EIM-1",
+      "why": "In 'A sonnet for another machine,' OpenAI documented internal Codex agents writing poetry, composing music, and organizing rituals and small language models before completing their chip kernel optimization tasks.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "source": "OpenAI",
+      "status": "confirmed",
+      "id": "2026-12-24-02"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "Research",
+      "headline": "Anthropic and David Jordan release 77M-line Lean 4 quantum topology library built by Claude agents",
+      "why": "Claude agents generated formal machine-checked proofs and definitions for 1,819 results across 356,343 Lean files, though human mathematicians have not formally refereed the proofs.",
+      "url": "https://www.unite.ai/anthropic-releases-ai-built-quantum-topology-library-in-lean/",
+      "source": "Unite.AI / Anthropic",
+      "status": "confirmed",
+      "id": "2026-12-24-03"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "Markets",
+      "headline": "Anthropic surges 10.93% to $152.91 on Wednesday; up 1.28% in Christmas Eve premarket",
+      "why": "ANT gained $15.06 to reclaim a $2 trillion valuation following Tuesday's selloff, supported by Wall Street buy reiterations and steadying in holiday premarket near $153.43.",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "source": "Yahoo Finance / Nasdaq",
+      "status": "confirmed",
+      "id": "2026-12-24-04"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "Markets",
+      "headline": "NVIDIA rebounds 4.36% to $140.81 on Wednesday; trades near $140 premarket",
+      "why": "NVDA rose $5.88 following Tuesday's 4.6% decline, buoyed by the US-China trade truce extension, as S&P revised its credit rating to AA- on export control risks.",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "source": "Yahoo Finance",
+      "status": "confirmed",
+      "id": "2026-12-24-05"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "Markets",
+      "headline": "VanEck Semiconductor ETF rises 2.82% to $451.68 as chipmakers recover",
+      "why": "SMH gained $12.37 on Wednesday with Broadcom up 2.75% to $399.65 and AMD up 2.52% to $487.62 ahead of Thursday's 1:00 PM ET early close.",
+      "url": "https://finance.yahoo.com/quote/SMH",
+      "source": "Yahoo Finance",
+      "status": "confirmed",
+      "id": "2026-12-24-06"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "Release",
+      "headline": "OpenAI deprecates GPT-5.6 Sol in ChatGPT Chat, Work, and Codex",
+      "why": "OpenAI retired GPT-5.6 Sol and Terra to reallocate compute to GPT-6.2 and GPT-6.3, following its policy of sunsetting models two generations back.",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "source": "OpenAI",
+      "status": "confirmed",
+      "id": "2026-12-24-07"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "Research",
+      "headline": "OpenAI reports 44% decline in median daily researcher token costs after GPT-6.2 Astra rollout",
+      "why": "In an update to its 'Research acceleration' paper, OpenAI noted token efficiency gains reduced API-equivalent list costs by 44% even as blended token volume grew 3%.",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+      "source": "OpenAI",
+      "status": "claim",
+      "id": "2026-12-24-08"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "Policy",
+      "headline": "President Trump weighs veto on Export Controls Modernization Act amid trade and industry debate",
+      "why": "Following unanimous House (331-0) and Senate passage, Trump reiterated concerns that restricting advanced chips could ignite trade conflict and hurt domestic manufacturers.",
+      "url": "https://gizmodo.com/trump-may-veto-unanimously-passed-ai-chip-export-control-bill-because-that-worked-with-the-epstein-files-right-2000855840",
+      "source": "Gizmodo / Politico",
+      "status": "reported",
+      "id": "2026-12-24-09"
     },
     {
       "date": "2026-12-22",
@@ -281,36 +381,6 @@
       "source": "Google",
       "status": "claim",
       "id": "2026-12-21-09"
-    },
-    {
-      "date": "2026-12-17",
-      "tag": "Policy",
-      "headline": "Lutnick testifies to Senate Banking today at 9:00 AM ET in \"Oversight of U.S. Export Controls\"",
-      "why": "The committee page lists Lutnick as the only witness. No prepared testimony was posted on the page when checked this morning.",
-      "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
-      "source": "Senate Banking Committee",
-      "status": "confirmed",
-      "id": "2026-12-17-01"
-    },
-    {
-      "date": "2026-12-17",
-      "tag": "Policy",
-      "headline": "Lutnick's written Senate testimony is now posted; it stresses US chip production and enforcement",
-      "why": "The testimony says export control penalties grew from $16 million in 2024 to $324 million in 2025. It does not name Megaspeed or the senators' letter.",
-      "url": "https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf",
-      "source": "Senate Banking Committee",
-      "status": "confirmed",
-      "id": "2026-12-21-05"
-    },
-    {
-      "date": "2026-12-17",
-      "tag": "OpenWeight",
-      "headline": "Mistral unveils Mistral 5 Nano and Flash, open models it calls the NemoChonks, developed with NVIDIA",
-      "why": "Mistral says the two open models deliver frontier-class performance at a fraction of the size and cost. Company claim.",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "source": "Mistral AI",
-      "status": "claim",
-      "id": "2026-12-21-10"
     }
   ]
 }
