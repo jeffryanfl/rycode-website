@@ -1,6 +1,6 @@
 {
   "schema": "ai-contagion-v1",
-  "updated": "2026-12-23T08:57:16.180Z",
+  "updated": "2026-12-24T22:44:53.160Z",
   "note": "Feed for the AI build-out contagion row on /risk/. Refresh with node scripts/update-ai-contagion.mjs. Not part of the tape ship. Daily prices are final closes only.",
   "series": [
     {
@@ -641,14 +641,6 @@
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/SMH?range=2y&interval=1d",
       "sourceLabel": "Yahoo Finance daily close",
       "points": [
-        {
-          "date": "2024-12-23",
-          "close": 249.22
-        },
-        {
-          "date": "2024-12-24",
-          "close": 251.37
-        },
         {
           "date": "2024-12-26",
           "close": 250.93
@@ -2640,6 +2632,18 @@
         {
           "date": "2026-12-21",
           "close": 465.93
+        },
+        {
+          "date": "2026-12-22",
+          "close": 443.85
+        },
+        {
+          "date": "2026-12-23",
+          "close": 451.68
+        },
+        {
+          "date": "2026-12-24",
+          "close": 448.65
         }
       ]
     },
@@ -2651,14 +2655,6 @@
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=2y&interval=1d",
       "sourceLabel": "Yahoo Finance daily close",
       "points": [
-        {
-          "date": "2024-12-23",
-          "close": 5974.07
-        },
-        {
-          "date": "2024-12-24",
-          "close": 6040.04
-        },
         {
           "date": "2024-12-26",
           "close": 6037.59
@@ -4650,6 +4646,18 @@
         {
           "date": "2026-12-21",
           "close": 7349.16
+        },
+        {
+          "date": "2026-12-22",
+          "close": 7318.07
+        },
+        {
+          "date": "2026-12-23",
+          "close": 7378.44
+        },
+        {
+          "date": "2026-12-24",
+          "close": 7430.93
         }
       ]
     },
@@ -8508,6 +8516,83 @@
                 "LLY"
               ],
               "weight": 1.6602
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "share": 38.28,
+          "companies": [
+            {
+              "name": "APPLE INC",
+              "tickers": [
+                "AAPL"
+              ],
+              "weight": 7.8286
+            },
+            {
+              "name": "MICROSOFT CORP",
+              "tickers": [
+                "MSFT"
+              ],
+              "weight": 5.3765
+            },
+            {
+              "name": "NVIDIA CORP",
+              "tickers": [
+                "NVDA"
+              ],
+              "weight": 5.3386
+            },
+            {
+              "name": "ALPHABET INC",
+              "tickers": [
+                "GOOGL",
+                "GOOG"
+              ],
+              "weight": 4.8358
+            },
+            {
+              "name": "AMAZON.COM INC",
+              "tickers": [
+                "AMZN"
+              ],
+              "weight": 4.2298
+            },
+            {
+              "name": "BROADCOM INC",
+              "tickers": [
+                "AVGO"
+              ],
+              "weight": 3.0013
+            },
+            {
+              "name": "META PLATFORMS INC",
+              "tickers": [
+                "META"
+              ],
+              "weight": 2.5439
+            },
+            {
+              "name": "TESLA INC",
+              "tickers": [
+                "TSLA"
+              ],
+              "weight": 1.7487
+            },
+            {
+              "name": "BERKSHIRE HATHAWAY INC",
+              "tickers": [
+                "BRK.B"
+              ],
+              "weight": 1.7023
+            },
+            {
+              "name": "ELI LILLY + CO",
+              "tickers": [
+                "LLY"
+              ],
+              "weight": 1.6721
             }
           ]
         }
