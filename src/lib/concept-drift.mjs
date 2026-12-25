@@ -169,6 +169,8 @@ export function reachabilityDrift(outDir, sitemapPaths, site = 'https://rycode.d
     const route = queue.pop();
     if (seen.has(route)) continue;
     seen.add(route);
+    // The site map lists every page, so following it would hide a page nothing else links to.
+    if (route === '/sitemap/') continue;
     const file = builtFile(outDir, route);
     if (!file || !file.endsWith('.html')) continue;
     const html = fs.readFileSync(file, 'utf8');

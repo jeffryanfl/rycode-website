@@ -29,7 +29,7 @@ public/        fonts, logo, chrome, og-hub.png. HTML apps go here when added.
 scripts/       local helpers, including og-card.html
 ```
 
-`/sitemap.xml` lists the Astro routes.
+`/sitemap.xml` lists the Astro routes for search engines. `/sitemap/` is the same list for people. Both read `src/lib/routes.ts`.
 
 ## Social card
 
