@@ -11154,6 +11154,183 @@
         "collaboration": 87.55,
         "creative-vertical": 88.3
       }
+    },
+    {
+      "date": "2026-12-25",
+      "prices": {
+        "CRM": {
+          "date": "2026-12-24",
+          "close": 156.67,
+          "shares": 813000000,
+          "marketCap": 127372710000,
+          "sharesSource": "10-Q 0001108524-26-000260, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "HUBS": {
+          "date": "2026-12-24",
+          "close": 160.99,
+          "shares": 49472000,
+          "marketCap": 7964497280,
+          "sharesSource": "10-Q 0001193125-26-447363, weighted average basic shares, quarter ended 2026-09-30"
+        },
+        "NOW": {
+          "date": "2026-12-24",
+          "close": 80.26,
+          "shares": 1034942000,
+          "marketCap": 83064444920,
+          "sharesSource": "10-Q 0001373715-26-000096, weighted average basic shares, quarter ended 2026-09-30"
+        },
+        "WDAY": {
+          "date": "2026-12-24",
+          "close": 167.04,
+          "shares": 240490000,
+          "marketCap": 40171449600,
+          "sharesSource": "10-Q 0001327811-26-000058, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "PAYC": {
+          "date": "2026-12-24",
+          "close": 245.56,
+          "shares": 44300000,
+          "marketCap": 10878308000,
+          "sharesSource": "10-Q 0001193125-26-449828, weighted average basic shares, quarter ended 2026-09-30"
+        },
+        "INTU": {
+          "date": "2026-12-24",
+          "close": 284.41,
+          "shares": 267000000,
+          "marketCap": 75937470000,
+          "sharesSource": "10-Q 0000896878-26-000045, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "BILL": {
+          "date": "2026-12-24",
+          "close": 61.71,
+          "shares": 87016000,
+          "marketCap": 5369757360,
+          "sharesSource": "10-Q 0001628280-26-071196, weighted average basic shares, quarter ended 2026-09-30"
+        },
+        "CRWD": {
+          "date": "2026-12-24",
+          "close": 259.64,
+          "shares": 1025830000,
+          "marketCap": 266346501200,
+          "sharesSource": "10-Q 0001535527-26-000038, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "PANW": {
+          "date": "2026-12-24",
+          "close": 500.95,
+          "shares": 819000000,
+          "marketCap": 410278050000,
+          "sharesSource": "10-Q 0001327567-26-000033, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "ZS": {
+          "date": "2026-12-24",
+          "close": 289.42,
+          "shares": 163121000,
+          "marketCap": 47210479820,
+          "sharesSource": "10-Q 0001713683-26-000257, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "OKTA": {
+          "date": "2026-12-24",
+          "close": 230.47,
+          "shares": 174936000,
+          "marketCap": 40317499920,
+          "sharesSource": "10-Q 0001660134-26-000087, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "NET": {
+          "date": "2026-12-24",
+          "close": 396.92,
+          "shares": 357126000,
+          "marketCap": 141750451920,
+          "sharesSource": "10-Q 0001477333-26-000061, weighted average basic shares, quarter ended 2026-09-30"
+        },
+        "SNOW": {
+          "date": "2026-12-24",
+          "close": 298.45,
+          "shares": 353467000,
+          "marketCap": 105492226150,
+          "sharesSource": "10-Q 0001640147-26-000051, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "DDOG": {
+          "date": "2026-12-24",
+          "close": 196.83,
+          "shares": 358617000,
+          "marketCap": 70586584110,
+          "sharesSource": "10-Q 0001628280-26-070292, weighted average basic shares, quarter ended 2026-09-30"
+        },
+        "MDB": {
+          "date": "2026-12-24",
+          "close": 282.11,
+          "shares": 80589805,
+          "marketCap": 22735189889,
+          "sharesSource": "10-Q 0001628280-26-076464, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "TEAM": {
+          "date": "2026-12-24",
+          "close": 128.68,
+          "shares": 252060000,
+          "marketCap": 32435080800,
+          "sharesSource": "10-Q 0001650372-26-000054, weighted average basic shares, quarter ended 2026-09-30"
+        },
+        "GTLB": {
+          "date": "2026-12-24",
+          "close": 53.01,
+          "shares": 166870000,
+          "marketCap": 8845778700,
+          "sharesSource": "10-Q 0001628280-26-076558, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "ZM": {
+          "date": "2026-12-24",
+          "close": 88.43,
+          "shares": 291158204,
+          "marketCap": 25747119980,
+          "sharesSource": "10-Q 0001585521-26-000173, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "MNDY": {
+          "date": "2026-12-24",
+          "close": 67.58,
+          "shares": 43697057,
+          "marketCap": 2953047112,
+          "sharesSource": "earnings release 2026-08-10 (https://www.sec.gov/Archives/edgar/data/1845338/000117891326003971/exhibit_99-1.htm), weighted average basic shares, quarter ended 2026-06-30"
+        },
+        "DOCU": {
+          "date": "2026-12-24",
+          "close": 80.84,
+          "shares": 187916000,
+          "marketCap": 15191129440,
+          "sharesSource": "10-Q 0001261333-26-000112, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "ADBE": {
+          "date": "2026-12-24",
+          "close": 209.3,
+          "shares": 395000000,
+          "marketCap": 82673500000,
+          "sharesSource": "10-Q 0000796343-26-000156, weighted average basic shares, quarter ended 2026-08-28"
+        },
+        "VEEV": {
+          "date": "2026-12-24",
+          "close": 274.38,
+          "shares": 162661000,
+          "marketCap": 44630925180,
+          "sharesSource": "10-Q 0001393052-26-000050, weighted average basic shares, quarter ended 2026-10-31"
+        },
+        "SHOP": {
+          "date": "2026-12-24",
+          "close": 179.99,
+          "shares": 1286866079,
+          "marketCap": 231623025559,
+          "sharesSource": "10-Q 0001594805-26-000068, weighted average basic shares, quarter ended 2026-09-30"
+        }
+      },
+      "index": 112.38,
+      "sectorIndex": {
+        "front-office": 50.72,
+        "back-office": 45.16,
+        "hr-finance": 90.98,
+        "security": 197.51,
+        "data-infra": 112.32,
+        "dev-tools": 103.92,
+        "collaboration": 88.29,
+        "creative-vertical": 92.31
+      }
     }
   ],
   "fundamentals": {
@@ -15886,5 +16063,5 @@
     }
   },
   "fundamentalsUpdated": "2026-12-18T22:56:57.727Z",
-  "pricesUpdated": "2026-12-18T22:57:04.720Z"
+  "pricesUpdated": "2026-12-25T23:00:00.000Z"
 }
