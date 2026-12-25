@@ -88,6 +88,21 @@ node scripts/update-jobs.mjs             # public/jobs.json
 node scripts/update-inflation.mjs        # public/inflation.json
 ```
 
+## Shipping
+
+Daily data (every file in `scripts/data-feeds.txt`) goes straight to main. Everything else is a pull request that waits for Jeffrey's own yes. Times are New York, about when each run lands.
+
+| Run | Writes |
+|---|---|
+| 8:50 AM weekdays | `ai-tape.json`, then `update-ai-feed-history.mjs` |
+| 4:15 PM market days | `tape.json`, `macro-history.json`, then the after-close scripts above plus `update-ai-contagion.mjs` and `update-debt-refi.mjs` |
+| 5:45 PM market days | Final oil close in `tape.json` and `macro-history.json`, then `update-economics-rail.mjs` |
+| 6 PM Friday | `update-saas-prices.mjs` |
+
+1. Start from the newest main. Check that the last run's date is in the feed, and backfill it if not.
+2. Commit as `Jeffrey Ryan <contact@rycode.dev>`.
+3. Run `bash scripts/push-main.sh`. The run is done only when it prints `Shipped`. Otherwise report its full output as a failure.
+
 ## Brief format (locked 5 Oct 2026)
 
 Every page behind a `/risk/` or `/economics/` watch-list row is a short brief. Model: `src/pages/risk/when-force-majeure-hits-the-ai-build-out.astro`.
