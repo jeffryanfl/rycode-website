@@ -5,13 +5,14 @@
  * `crossed` is true only when a reading is at or past its line. It is the only
  * thing that turns a HOME number orange, and the caption always says it in words.
  */
+import { aiImpact } from './ai-impact';
 import { compareRows } from './model-compare';
 import { TEN_YEAR_LINE } from './briefs';
 import { dateLabel, feedPoints, rowWindows } from './risk-watch';
 
 /** Drawing box for the small pictures. They stretch to the column width. */
 export const W = 300;
-export const H = 48;
+export const H = 64;
 
 const money = (n: number) => `$${n.toFixed(2)}`;
 const at = (n: number) => Number(n.toFixed(2));
@@ -38,8 +39,27 @@ export function economicsDoor() {
   };
 }
 
-/** Risk: how far oil is from $100. The bar runs from the 52-week low to the line. */
+/** Risk: how far chip stocks and the S&P 500 sit below their 52-week peaks while AI building goes on. */
 export function riskDoor() {
+  const { shared, chips, market, bear } = aiImpact();
+  const deepest = Math.max(bear, ...shared.flatMap((p) => [-p.chips, -p.market]));
+  const y = (drop: number) => at(2 + (-drop / deepest) * (H - 4));
+  const step = W / Math.max(shared.length - 1, 1);
+  const draw = (key: 'chips' | 'market') =>
+    shared.map((p, i) => `${i ? 'L' : 'M'}${at(i * step)} ${y(p[key])}`).join('');
+  return {
+    value: `${chips.below < 0.05 ? '' : '\u2212'}${chips.below.toFixed(1)}%`,
+    caption: `AI build-out: chip stocks are ${chips.state}`,
+    note: `The S&P 500 is ${market.state}`,
+    crossed: chips.crossed,
+    chips: draw('chips'),
+    market: draw('market'),
+    lineY: y(-bear),
+  };
+}
+
+/** Risk, second reading: how far oil is from $100. The bar runs from the 52-week low to the line. */
+export function oilReading() {
   const { last, key, year, riskLine } = rowWindows('wti');
   if (riskLine === null) throw new Error('HOME: wti row needs a risk line');
   const value = last[key] as number;

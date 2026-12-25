@@ -1,12 +1,13 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { LIVE_HUB_TAPES_ENABLED } from '../lib/live-hub-tapes';
-import { H, W, aiDoor, economicsDoor, riskDoor } from '../lib/home-doors';
+import { H, W, aiDoor, economicsDoor, oilReading, riskDoor } from '../lib/home-doors';
 import '../styles/landing.css';
 import '../styles/hub.css';
 
 const economics = economicsDoor();
 const risk = riskDoor();
+const oil = oilReading();
 const ai = aiDoor();
 const box = { viewBox: `0 0 ${W} ${H}`, preserveAspectRatio: 'none', 'aria-hidden': 'true', focusable: 'false' } as const;
 ---
@@ -42,7 +43,7 @@ const box = { viewBox: `0 0 ${W} ${H}`, preserveAspectRatio: 'none', 'aria-hidde
     )}
 
     <div class="hub-front">
-      <h1 class="hub-claim">I'm Jeffrey Ryan. I use this site to learn how AI works and to watch the economy and its risks.</h1>
+      <h1 class="visually-hidden">Rycode</h1>
       <nav aria-label="Doors">
         <ul class="hub-doors">
           <li>
@@ -68,12 +69,22 @@ const box = { viewBox: `0 0 ${W} ${H}`, preserveAspectRatio: 'none', 'aria-hidde
               </span>
               <span class:list={["hub-door-value", { "is-crossed": risk.crossed }]}>{risk.value}</span>
               <svg class="hub-door-plot" {...box}>
-                <line class="plot-rail" x1="0" x2={W} y1={H / 2} y2={H / 2} />
-                <line class="plot-fill" x1="0" x2={risk.x} y1={H / 2} y2={H / 2} />
-                <line class="plot-limit" x1={W - 1} x2={W - 1} y1="6" y2={H - 6} />
+                <line class="plot-limit" x1="0" x2={W} y1={risk.lineY} y2={risk.lineY} />
+                <path class="plot-second" d={risk.market} />
+                <path class:list={["plot-line", { "is-crossed": risk.crossed }]} d={risk.chips} />
               </svg>
               <span class="hub-door-caption">{risk.caption}</span>
-              <span class="hub-door-note">{risk.note}</span>
+              <span class="hub-door-note hub-door-note--keyed">{risk.note}</span>
+              <span class="hub-door-second">
+                <span class:list={["hub-door-value", { "is-crossed": oil.crossed }]}>{oil.value}</span>
+                <svg class="hub-door-plot hub-door-plot--bar" viewBox={`0 0 ${W} 16`} preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                  <line class="plot-rail" x1="0" x2={W} y1="8" y2="8" />
+                  <line class="plot-fill" x1="0" x2={oil.x} y1="8" y2="8" />
+                  <line class="plot-limit" x1={W - 1} x2={W - 1} y1="0" y2="16" />
+                </svg>
+                <span class="hub-door-caption">{oil.caption}</span>
+                <span class="hub-door-note">{oil.note}</span>
+              </span>
             </a>
           </li>
           <li>
@@ -84,7 +95,7 @@ const box = { viewBox: `0 0 ${W} ${H}`, preserveAspectRatio: 'none', 'aria-hidde
               </span>
               <span class="hub-door-value">{ai.value}</span>
               <svg class="hub-door-plot" {...box}>
-                {ai.ticks.map((t) => <line class:list={["plot-tick", { "is-top": t.top }]} x1={t.x} x2={t.x} y1={t.top ? 6 : 16} y2={H - 6} />)}
+                {ai.ticks.map((t) => <line class:list={["plot-tick", { "is-top": t.top }]} x1={t.x} x2={t.x} y1={t.top ? 8 : 24} y2={H - 8} />)}
               </svg>
               <span class="hub-door-caption">{ai.caption}</span>
               {ai.note && <span class="hub-door-note">{ai.note}</span>}

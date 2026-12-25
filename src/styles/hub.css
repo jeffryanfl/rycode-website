@@ -1,7 +1,7 @@
 /* ==================================================================
-   HUB — charcoal. One serif sentence, then three doors, each with one live
-   number and a small drawing of it. Newsreader for the sentence and the
-   numbers, Inter for the rest. Orange only for a number past its line.
+   HUB — charcoal. Three doors, each with a live number and a small drawing
+   of it. Newsreader for the numbers, Inter for the rest. Orange only for a
+   number past its line.
    No cyan, no glass, no coverflow.
    ================================================================== */
 
@@ -366,23 +366,12 @@ html:has(.landing-stage--charcoal) body {
   padding: clamp(2.5rem, 7vh, 5rem) 1.5rem;
 }
 
-.hub-claim {
-  max-width: 21em;
-  margin: 0;
-  font-family: var(--font-serif);
-  font-size: clamp(1.9rem, 1.2rem + 2.5vw, 3.1rem);
-  font-weight: 400;
-  letter-spacing: -0.015em;
-  line-height: 1.16;
-  color: var(--ink-1);
-  text-wrap: balance;
-}
-
 .hub-doors {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   column-gap: clamp(2rem, 5vw, 4.5rem);
-  margin: clamp(3rem, 9vh, 5.5rem) 0 0;
+  align-items: start;
+  margin: 0;
   padding: 0;
   list-style: none;
 }
@@ -421,7 +410,7 @@ img.hub-glyph {
 .hub-door-value {
   margin-top: 1.4rem;
   font-family: var(--font-serif);
-  font-size: clamp(2.2rem, 1.6rem + 1.6vw, 2.9rem);
+  font-size: 1.9rem;
   font-weight: 400;
   font-variant-numeric: lining-nums tabular-nums;
   letter-spacing: -0.02em;
@@ -435,8 +424,8 @@ img.hub-glyph {
 .hub-door-plot {
   display: block;
   width: 100%;
-  height: 48px;
-  margin: 1rem 0 0.9rem;
+  height: 64px;
+  margin: 0.9rem 0;
   overflow: visible;
   fill: none;
 }
@@ -447,6 +436,16 @@ img.hub-glyph {
 
 .plot-line {
   stroke: var(--ink-2);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+
+.plot-line.is-crossed {
+  stroke: var(--accent-soft);
+}
+
+.plot-second {
+  stroke: var(--ink-3);
   stroke-width: 1.5;
   stroke-linejoin: round;
 }
@@ -488,6 +487,32 @@ img.hub-glyph {
   font-size: 0.82rem;
   line-height: 1.45;
   color: var(--ink-3);
+}
+
+/* The short rule matches the grey line in the drawing above. */
+.hub-door-note--keyed::before {
+  content: "";
+  display: inline-block;
+  width: 0.9rem;
+  height: 1.5px;
+  margin-right: 0.45rem;
+  vertical-align: middle;
+  background: var(--ink-3);
+}
+
+.hub-door-second {
+  display: grid;
+  margin-top: 1.75rem;
+}
+
+.hub-door-second .hub-door-value {
+  margin-top: 0;
+  font-size: 1.35rem;
+}
+
+.hub-door-plot--bar {
+  height: 16px;
+  margin: 0.55rem 0 0.6rem;
 }
 
 .hub-door:hover .hub-door-name,
@@ -677,7 +702,6 @@ img.hub-glyph {
   .hub-doors {
     grid-template-columns: minmax(0, 1fr);
     row-gap: 2.75rem;
-    margin-top: 2.75rem;
   }
 
   .hub-branch-mark {
