@@ -14,7 +14,7 @@ export interface ModelFacts {
   statusNote?: string;
   replacedBy?: { name: string; href: string };
   recommended?: { by: string; name: string; href: string };
-  aa?: { value: number; effort?: string; label?: string; fetched?: string; fromFeed?: boolean };
+  aa?: { value: number; effort?: string; label?: string; fetched?: string };
   price?: string;
   released?: string;
   checked?: string;
@@ -43,7 +43,6 @@ function feedAa(): Map<string, NonNullable<ModelFacts['aa']>> {
         value: aa.value,
         effort: typeof aa.effort === 'string' ? aa.effort : undefined,
         fetched: typeof aa.fetched === 'string' ? isoToLabel(aa.fetched) : undefined,
-        fromFeed: true,
       });
     }
   } catch {
@@ -116,11 +115,10 @@ export function aaText(f: ModelFacts): string | undefined {
 
 /**
  * AA rebuilds its index from time to time, and scores from two versions do not compare.
- * True when this score comes from the feed or was fetched after the current version came out.
+ * True only when this score was fetched on or after the day the current version came out.
  */
 export function isComparableAa(f: ModelFacts): boolean {
   if (!f.aa) return false;
-  if (f.aa.fromFeed) return true;
   const m = /^(\d{1,2}) (\w{3}) (\d{4})$/.exec(f.aa.fetched ?? '');
   if (!m || !AA_INDEX) return false;
   const iso = `${m[3]}-${String(MONTHS.indexOf(m[2]) + 1).padStart(2, '0')}-${m[1].padStart(2, '0')}`;
