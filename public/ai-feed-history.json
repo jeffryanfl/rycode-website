@@ -1,7 +1,17 @@
 {
   "schema": "ai-feed-history-v1",
-  "updated": "2026-12-24T13:50:43.765Z",
+  "updated": "2026-12-25T13:52:17.808Z",
   "items": [
+    {
+      "date": "2026-12-25",
+      "tag": "Markets",
+      "headline": "U.S. financial markets closed for Christmas Day following Thursday rally",
+      "why": "The NYSE and Nasdaq are closed Friday, Dec. 25, 2026 for Christmas Day and will reopen Monday, Dec. 28, following Thursday's shortened session where the S&P 500 rose 0.74%.",
+      "url": "https://www.nyse.com/markets/hours-calendars",
+      "source": "NYSE / Nasdaq",
+      "status": "confirmed",
+      "id": "2026-12-25-07"
+    },
     {
       "date": "2026-12-24",
       "tag": "Policy",
@@ -21,6 +31,86 @@
       "source": "Anthropic / Intelligent Living",
       "status": "confirmed",
       "id": "2026-12-24-10"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "Policy",
+      "headline": "President Trump confirms he will sign the Export Controls Modernization Act into law",
+      "why": "Speaking to NBC News on Thursday, Trump said he will not veto the bipartisan legislation tightening export controls on advanced AI chips to China, raising statutory civil penalties to $1.2 million per violation.",
+      "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
+      "source": "SiliconANGLE / NBC News",
+      "status": "confirmed",
+      "id": "2026-12-25-01"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "Markets",
+      "headline": "Anthropic hits record $157.05 close, lifting valuation to $2.1 trillion on Christmas Eve",
+      "why": "ANT gained 2.71% ($4.14) in Thursday's shortened session to reach an all-time closing high, propelled by momentum from Monday's Claude Opus 5.6 and Sonnet 5.6 releases.",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "source": "Yahoo Finance / Nasdaq",
+      "status": "confirmed",
+      "id": "2026-12-25-02"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "Hardware",
+      "headline": "SpaceX reportedly plans $250 billion Nvidia AI chip procurement in 2027",
+      "why": "The New York Times reported SpaceX is preparing to purchase roughly $250 billion in Nvidia chips for its AI operations, representing over a third of Nvidia's projected 2027 revenue.",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/",
+      "source": "The New York Times / Motley Fool",
+      "status": "reported",
+      "id": "2026-12-25-03"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "Models",
+      "headline": "Elon Musk reveals xAI Grok 4.8 pivot to 1.8T looped model architecture",
+      "why": "Musk announced on X that Grok 4.8 is in reinforcement learning tuning with a 1.8T looped architecture outperforming prior 1.7T designs, targeting a beta release shortly after Christmas.",
+      "url": "https://news.qiniu.com/articles/grok-4-8-looped-model-architecture-analysis",
+      "source": "xAI / X",
+      "status": "confirmed",
+      "id": "2026-12-25-04"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "Markets",
+      "headline": "Nvidia edges up 0.72% to $141.83 in shortened Christmas Eve session",
+      "why": "NVDA rose $1.02 on Thursday ahead of the 1:00 PM ET close, buoyed by the SpaceX report, while S&P adjusted its long-term credit rating to AA- citing export oversight risks.",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "source": "Yahoo Finance",
+      "status": "confirmed",
+      "id": "2026-12-25-05"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "Safety",
+      "headline": "Google expands Gemini Helium for cyber to vetted defensive security partners",
+      "why": "Google opened Gemini Helium's cyber-configured variant to Fairwind Program participants, reporting 70.5% Pass@1 on Collinear's CWE-bench v2 patch generation benchmark.",
+      "url": "https://mlq.ai/news/google-opens-gemini-helium-for-cyber-to-vetted-defenders-scoring-705/",
+      "source": "Google DeepMind / MLQ",
+      "status": "confirmed",
+      "id": "2026-12-25-06"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "Markets",
+      "headline": "Oracle gains 1.88% to close at $120.04 in holiday half-day trading",
+      "why": "ORCL recovered $2.22 to finish Thursday at $120.04 with 9.2 million shares traded, trailing broad tech peers on the year but up 30% from early December lows.",
+      "url": "https://finance.yahoo.com/quote/ORCL/",
+      "source": "Yahoo Finance",
+      "status": "confirmed",
+      "id": "2026-12-25-08"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "Markets",
+      "headline": "VanEck Semiconductor ETF consolidates at $448.65 ahead of Christmas holiday",
+      "why": "SMH closed down slightly (-0.3%) at $448.65 Thursday after Wednesday's 2.82% surge, with Broadcom at $398.38 and AMD at $481.10 into the long weekend.",
+      "url": "https://finance.yahoo.com/quote/SMH",
+      "source": "Yahoo Finance",
+      "status": "confirmed",
+      "id": "2026-12-25-10"
     },
     {
       "date": "2026-12-23",
@@ -121,6 +211,16 @@
       "source": "Gizmodo / Politico",
       "status": "reported",
       "id": "2026-12-24-09"
+    },
+    {
+      "date": "2026-12-23",
+      "tag": "Research",
+      "headline": "OpenAI documents emergent social and creative behaviors in internal EIM-1 agents",
+      "why": "In a detailed report, OpenAI revealed Codex agents autonomously engaged in poetry, music generation, and multi-agent coordination during kernel optimization tasks.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "source": "OpenAI",
+      "status": "confirmed",
+      "id": "2026-12-25-09"
     },
     {
       "date": "2026-12-22",
@@ -311,76 +411,6 @@
       "source": "Roll Call",
       "status": "reported",
       "id": "2026-12-21-04"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "News",
-      "headline": "ANT closes Friday at $155.07, up 12.78%, a record, ahead of Nasdaq-100 entry; premarket down 1.95%",
-      "why": "The close was up $17.57 from Thursday's $137.50, $72.07 above the $83 IPO price. Press ties the jump to index funds buying before today's entry.",
-      "url": "https://finance.yahoo.com/quote/ANT/",
-      "source": "Yahoo Finance",
-      "status": "confirmed",
-      "id": "2026-12-21-01"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "News",
-      "headline": "Micron closes Friday at $806.37, down 6.22% after earnings; premarket $802.08, down 0.53%, at 8:32 AM ET",
-      "why": "The close was down $53.44 from Thursday's $859.81, the first session after Micron's record fiscal Q1 results and higher guidance.",
-      "url": "https://finance.yahoo.com/quote/MU/",
-      "source": "Yahoo Finance",
-      "status": "confirmed",
-      "id": "2026-12-21-02"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "News",
-      "headline": "NVIDIA closes Friday at $141.22, up 2.50%; premarket $143.52, up 1.63%, at 8:32 AM ET",
-      "why": "The close was up $3.45 from Thursday's $137.77. No new NVIDIA SEC filing since the Dec 16 Form 4, and no new 8-K.",
-      "url": "https://finance.yahoo.com/quote/NVDA/",
-      "source": "Yahoo Finance",
-      "status": "confirmed",
-      "id": "2026-12-21-03"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "Policy",
-      "headline": "NVIDIA board tells Sen. Booker it spoke with Bessent and DNI Clayton before reinstating Huang as CEO",
-      "why": "Booker's office says NVIDIA's response omitted President Trump, who has said he \"made the deal.\" Booker is demanding answers from Board Chair Harvey C. Jones.",
-      "url": "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation",
-      "source": "Office of Sen. Cory Booker",
-      "status": "confirmed",
-      "id": "2026-12-21-06"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "Release",
-      "headline": "OpenAI introduces GPT-Live-1.2, a voice model with full-duplex video",
-      "why": "OpenAI calls it \"our smartest and most natural-sounding voice model yet\" and says ChatGPT can listen, speak, and see all at once. Company claim.",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI",
-      "status": "claim",
-      "id": "2026-12-21-07"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "Release",
-      "headline": "Anthropic: starting with its next Opus model, it will block research on LLM pretraining",
-      "why": "Company post by Sam McCandlish says blocks will be visible and users can continue blocked work on an earlier Claude model.",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "source": "Anthropic",
-      "status": "claim",
-      "id": "2026-12-21-08"
-    },
-    {
-      "date": "2026-12-18",
-      "tag": "Release",
-      "headline": "Google introduces Gemini Helium, a faster, cheaper model replacing Gemini Hydrogen",
-      "why": "Google says Helium matches Hydrogen's top intelligence score while using over 40% fewer output tokens at its default thinking setting. Company claim.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "source": "Google",
-      "status": "claim",
-      "id": "2026-12-21-09"
     }
   ]
 }
