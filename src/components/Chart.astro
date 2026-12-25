@@ -35,6 +35,8 @@ interface Props {
   series?: TimeSeries[];
   unit?: string;
   threshold?: number;
+  /** Fixed y-axis values for a line chart. Left out, the axis is split evenly between the lowest and highest point. */
+  yTickValues?: number[];
   sourceLabel?: string;
   sourceHref?: string;
   asOf?: string;
@@ -61,6 +63,7 @@ const {
   series = [],
   unit = 'percent',
   threshold,
+  yTickValues,
   sourceLabel,
   sourceHref,
   asOf,
@@ -152,8 +155,9 @@ function lineGeom(): LineGeom | null {
     const token = s.token ?? (`s${Math.min(si + 1, 9)}` as TimeSeries['token']);
     return { token: `chart-series-${token}`, d: cmds.join(' '), main: Boolean(s.main) || si === 0 };
   });
-  const yValues =
-    size === 'page'
+  const yValues = yTickValues
+    ? yTickValues.filter((v) => v >= min && v <= max)
+    : size === 'page'
       ? Array.from({ length: 5 }, (_, i) => min + (span * i) / 4)
       : [max, (max + min) / 2, min];
   const yTicks = yValues

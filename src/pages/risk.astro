@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import Layout from '../layouts/Layout.astro';
+import AiImpact from '../components/AiImpact.astro';
 import RiskWatchList from '../components/RiskWatchList.astro';
 import cardRecords from '../data/risk-cards.json';
 import { articles, formatDate, readingMinutes } from '../lib/site';
@@ -52,6 +53,8 @@ const cards = cardRecords
       Risk
     </h1>
   </div>
+
+  <AiImpact />
 
   <RiskWatchList />
 

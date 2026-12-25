@@ -1,0 +1,53 @@
+.site-map h1 {
+  margin: 0 0 1rem;
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.site-map-groups {
+  columns: 3 15rem;
+  column-gap: 3rem;
+  margin-top: 2.5rem;
+}
+
+.site-map section {
+  break-inside: avoid;
+  margin-bottom: 2.25rem;
+}
+
+.site-map h2 {
+  margin: 0 0 0.6rem;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ink-1);
+}
+
+.site-map h2 a {
+  color: inherit;
+}
+
+.site-map ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-map li a {
+  display: inline-block;
+  padding: 0.25rem 0;
+  font-size: 0.92rem;
+  line-height: 1.4;
+  color: var(--ink-2);
+  text-decoration: none;
+}
+
+.site-map li a:hover,
+.site-map li a:focus-visible {
+  color: #f8fafc;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}

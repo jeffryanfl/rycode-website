@@ -1,0 +1,50 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { pageRoutes, routeName } from '../lib/routes';
+import '../styles/site-map.css';
+
+const title = 'Site map - Rycode';
+const description = 'Every page on Rycode, grouped by section.';
+
+/** A page goes in the group with the longest matching address, so a new page lands in its place on its own. */
+const groups = [
+  { name: 'Main pages', at: '/' },
+  { name: 'Economics', at: '/economics/' },
+  { name: 'Risk', at: '/risk/' },
+  { name: 'Opinions', at: '/opinions/' },
+  { name: 'How AI works', at: '/ai/' },
+  { name: 'Agent tools', at: '/ai/agents/' },
+  { name: 'Hardware', at: '/ai/hardware/' },
+  { name: 'Chips', at: '/ai/hardware/chips/' },
+  { name: 'Data centers', at: '/ai/hardware/data-centers/' },
+  { name: 'Anthropic models', at: '/ai/models/anthropic/' },
+  { name: 'OpenAI models', at: '/ai/models/openai/' },
+  { name: 'Google models', at: '/ai/models/google/' },
+  { name: 'xAI models', at: '/ai/models/xai/' },
+  { name: 'Meta models', at: '/ai/models/meta/' },
+  { name: 'DeepSeek models', at: '/ai/models/deepseek/' },
+  { name: 'Open-weight models', at: '/ai/models/open-weight/' },
+  { name: 'Other models', at: '/ai/models/' },
+].map((group) => ({ ...group, pages: [] as string[] }));
+
+const byLength = [...groups].sort((a, b) => b.at.length - a.at.length);
+const routes = pageRoutes();
+for (const route of routes) byLength.find((group) => route.startsWith(group.at))!.pages.push(route);
+---
+
+<Layout title={title} description={description}>
+  <article class="site-map">
+    <h1>Site map</h1>
+    <p>All {routes.length} pages. Search engines read the <a href="/sitemap.xml">XML version</a>.</p>
+    <div class="site-map-groups">
+      {groups.filter((group) => group.pages.length > 0).map((group) => (
+        <section>
+          <h2>{group.at !== '/' && group.pages.includes(group.at) ? <a href={group.at}>{group.name}</a> : group.name}</h2>
+          <ul>
+            {group.pages.filter((route) => route === '/' || route !== group.at).map((route) => <li><a href={route}>{routeName(route)}</a></li>)}
+          </ul>
+        </section>
+      ))}
+    </div>
+  </article>
+</Layout>
