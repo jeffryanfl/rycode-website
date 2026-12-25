@@ -1,0 +1,171 @@
+---
+/**
+ * The compare table on /ai/. One row per model still offered, built from
+ * src/data/model-facts.json and public/ai-benchmarks.json (see src/lib/model-compare.ts).
+ * The view buttons are plain radios and CSS, so they work without a script.
+ * Sorting is public/ai-bench-sort.js; the search box is public/model-search.js.
+ */
+import { AA_INDEX } from '../lib/model-facts';
+import { compareRows, newestRows } from '../lib/model-compare';
+
+const rows = compareRows();
+const newest = newestRows(rows, 5);
+const flagshipCount = rows.filter((r) => r.flagship).length;
+const openCount = rows.filter((r) => r.weights === 'open').length;
+const mediaCount = rows.filter((r) => r.kind).length;
+
+const views = [
+  { id: 'flagship', label: 'Flagships', count: flagshipCount },
+  { id: 'all', label: 'All current', count: rows.length },
+  { id: 'open', label: 'Open weight', count: openCount },
+  { id: 'media', label: 'Image, voice, other', count: mediaCount },
+];
+
+const dollars = (price?: string) => (price ? Number(price.slice(1)) : '');
+const shortDate = (date: string) => date.split(' ').slice(0, 2).join(' ');
+---
+
+<section class="mc" aria-labelledby="compare">
+  <h2 class="mc-title" id="compare">Compare models</h2>
+  <p class="mc-newest">
+    <span>Newest</span>
+    {newest.map((r) => <a href={r.href}>{r.name} <time>{shortDate(r.released!)}</time></a>)}
+  </p>
+
+  <div class="mc-board" data-model-compare>
+    {views.map((v, i) => (
+      <input class="mc-radio" type="radio" name="mc-view" id={`mc-${v.id}`} value={v.id} checked={i === 0} />
+    ))}
+    <div class="mc-controls">
+      <div class="mc-views">
+        {views.map((v) => <label for={`mc-${v.id}`}>{v.label} <span>{v.count}</span></label>)}
+      </div>
+      <label class="mc-search" hidden data-model-search>
+        <span class="visually-hidden">Search all current models by name or company</span>
+        <input type="search" placeholder="Search a model or company" autocomplete="off" spellcheck="false" />
+      </label>
+    </div>
+
+    <div class="abb-wrap mc-wrap" aria-label="Scrollable table: compare models">
+      <table class="mc-table" data-abb>
+        <caption class="visually-hidden">Current AI models by score, price, weights, and release date</caption>
+        <thead>
+          <tr>
+            <th scope="col"><button type="button">Model</button></th>
+            <th scope="col" aria-sort="descending"><button type="button">Score</button></th>
+            <th scope="col"><button type="button">Price in</button></th>
+            <th scope="col"><button type="button">Price out</button></th>
+            <th scope="col" class="mc-wide"><button type="button">Weights</button></th>
+            <th scope="col"><button type="button">Released</button></th>
+            <th scope="col" class="mc-wide"><button type="button">Checked</button></th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr
+              data-flagship={r.flagship ? '' : undefined}
+              data-open={r.weights === 'open' ? '' : undefined}
+              data-media={r.kind ? '' : undefined}
+              data-find={`${r.name} ${r.maker} ${r.kind ?? ''}`.toLowerCase()}
+            >
+              <th scope="row" data-v={r.name}>
+                <a href={r.href}>{r.name}</a>
+                <span class="mc-sub">{[r.maker, r.kind, r.tag].filter(Boolean).join(' · ')}</span>
+              </th>
+              <td data-v={r.score ?? ''}>{r.score ?? '-'}</td>
+              <td data-v={dollars(r.priceIn)}>{r.priceIn ?? (r.priceText ? <a href={r.href}>See page</a> : '-')}</td>
+              <td data-v={dollars(r.priceOut)}>{r.priceOut ?? '-'}</td>
+              <td class="mc-wide" data-v={r.weights === 'open' ? 2 : r.weights === 'planned' ? 1 : ''}>{r.weights === 'open' ? 'Open' : r.weights === 'planned' ? 'Promised' : '-'}</td>
+              <td data-v={r.releasedSort ?? ''}>{r.released ?? '-'}</td>
+              <td class="mc-wide" data-v={r.checkedSort ?? ''}>{r.checked ?? '-'}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="mc-empty" data-model-empty role="status" hidden>No current model matches. Try the <a href="/ai/models/archive/">model archive</a>.</p>
+  </div>
+
+  <dl class="mc-key">
+    <div><dt>Score</dt><dd><a href="https://artificialanalysis.ai/leaderboards/models">Artificial Analysis</a> Intelligence Index{AA_INDEX && ` ${AA_INDEX.version}`}: one outside group, the same tests on every model. Scores from older versions are left out because they do not compare.</dd></div>
+    <div><dt>Price</dt><dd>US dollars per million <a href="/ai/glossary/#token">tokens</a> (word pieces), going in and coming out.</dd></div>
+    <div><dt>Weights</dt><dd>Open means you can download the model and run it yourself.</dd></div>
+    <div><dt>Dash</dt><dd>Not offered, or not confirmed on this site yet.</dd></div>
+  </dl>
+</section>
+
+<script is:inline src="/model-search.js" defer></script>
+
+<style>
+  .mc { margin: 0; }
+  .mc-title { margin: 0; font-family: var(--font-sans); font-size: 1.35rem; font-weight: 600; letter-spacing: -0.01em; color: var(--ink-1); }
+
+  .mc-newest { display: flex; flex-wrap: wrap; gap: 0.2rem 1.1rem; margin: 0.45rem 0 1.15rem; font-family: var(--font-sans); font-size: 0.84rem; line-height: 1.7; color: var(--ink-3); }
+  .mc-newest a { color: var(--ink-2); text-decoration: none; }
+  .mc-newest a:hover { color: var(--ink-1); text-decoration: underline; text-underline-offset: 0.2em; }
+  .mc-newest time { color: var(--ink-3); }
+
+  .mc-radio { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; pointer-events: none; }
+  .mc-board { position: relative; }
+  .mc-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1rem; margin-bottom: 0.6rem; }
+  .mc-views { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .mc-views label { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2.25rem; padding: 0 0.85rem; border: 1px solid var(--border); border-radius: 999px; font-family: var(--font-sans); font-size: 0.84rem; color: var(--ink-2); cursor: pointer; }
+  .mc-views label:hover { border-color: var(--border-strong); color: var(--ink-1); }
+  .mc-views label span { color: var(--ink-3); font-variant-numeric: tabular-nums; }
+
+  #mc-flagship:checked ~ .mc-controls label[for='mc-flagship'],
+  #mc-all:checked ~ .mc-controls label[for='mc-all'],
+  #mc-open:checked ~ .mc-controls label[for='mc-open'],
+  #mc-media:checked ~ .mc-controls label[for='mc-media'] { background: var(--ink-1); border-color: transparent; color: var(--bg); }
+  #mc-flagship:checked ~ .mc-controls label[for='mc-flagship'] span,
+  #mc-all:checked ~ .mc-controls label[for='mc-all'] span,
+  #mc-open:checked ~ .mc-controls label[for='mc-open'] span,
+  #mc-media:checked ~ .mc-controls label[for='mc-media'] span { color: inherit; }
+  #mc-flagship:focus-visible ~ .mc-controls label[for='mc-flagship'],
+  #mc-all:focus-visible ~ .mc-controls label[for='mc-all'],
+  #mc-open:focus-visible ~ .mc-controls label[for='mc-open'],
+  #mc-media:focus-visible ~ .mc-controls label[for='mc-media'] { outline: 2px solid rgba(248, 250, 252, 0.85); outline-offset: 3px; }
+
+  #mc-flagship:checked ~ .mc-wrap tbody tr:not([data-flagship]),
+  #mc-open:checked ~ .mc-wrap tbody tr:not([data-open]),
+  #mc-media:checked ~ .mc-wrap tbody tr:not([data-media]) { display: none; }
+
+  .mc-search[hidden] { display: none; }
+  .mc-search input { width: 16rem; max-width: 100%; min-height: 2.25rem; padding: 0 0.85rem; border: 1px solid var(--border-strong); border-radius: var(--radius-md, 10px); background: var(--surface); color: var(--ink-1); font-family: var(--font-sans); font-size: 1rem; }
+  .mc-search input::placeholder { color: var(--ink-3); opacity: 1; }
+  .mc-search input:focus-visible { outline: 2px solid rgba(248, 250, 252, 0.85); outline-offset: 2px; }
+
+  .mc-wrap { overflow-x: auto; }
+  .mc-table { width: 100%; border-collapse: collapse; font-family: var(--font-sans); font-size: 0.92rem; line-height: 1.35; font-variant-numeric: tabular-nums; }
+  .mc-table th, .mc-table td { padding: 0.55rem 0.75rem; border-bottom: 1px solid var(--border-subtle); text-align: right; white-space: nowrap; color: var(--ink-2); }
+  .mc-table th:first-child { padding-left: 0; text-align: left; white-space: normal; }
+  .mc-table th:last-child, .mc-table td:last-child { padding-right: 0; }
+  .mc-table thead th { border-bottom-color: var(--border-strong); font-size: 0.8rem; font-weight: 500; color: var(--ink-3); }
+  .mc-table thead button { all: unset; min-height: 24px; cursor: pointer; }
+  .mc-table thead button:hover { color: var(--ink-1); }
+  .mc-table thead button:focus-visible { outline: 2px solid rgba(248, 250, 252, 0.85); outline-offset: 2px; }
+  .mc-table thead th[aria-sort] { color: var(--ink-1); }
+  .mc-table thead th[aria-sort='descending'] button::after { content: ' ▾'; }
+  .mc-table thead th[aria-sort='ascending'] button::after { content: ' ▴'; }
+  .mc-table tbody th { font-weight: 600; }
+  .mc-table tbody th a { color: var(--ink-1); text-decoration: none; }
+  .mc-table tbody a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+  .mc-table tbody td:nth-child(2) { font-weight: 600; color: var(--ink-1); }
+  .mc-table tbody tr:hover { background: rgba(248, 250, 252, 0.035); }
+  .mc-sub { display: block; font-size: 0.8rem; font-weight: 400; color: var(--ink-3); }
+  .mc-empty { margin: 1rem 0; font-family: var(--font-sans); font-size: 0.92rem; color: var(--ink-2); }
+
+  .mc-key { display: grid; gap: 0.3rem; max-width: 52rem; margin: 1rem 0 0; font-family: var(--font-sans); font-size: 0.8rem; line-height: 1.5; color: var(--ink-3); }
+  .mc-key div { display: grid; grid-template-columns: 4.2rem 1fr; }
+  .mc-key dt { font-weight: 600; color: var(--ink-2); }
+  .mc-key dd { margin: 0; }
+
+  @media (max-width: 700px) {
+    .mc-wide { display: none; }
+    .mc-search, .mc-search input { width: 100%; }
+    .mc-table { font-size: 0.84rem; }
+    .mc-table th, .mc-table td { padding: 0.55rem 0.4rem; }
+    .mc-table td:nth-child(6) { width: 4.2rem; white-space: normal; }
+    .mc-table td:last-child, .mc-table th:nth-child(6), .mc-table td:nth-child(6) { padding-right: 0; }
+  }
+</style>

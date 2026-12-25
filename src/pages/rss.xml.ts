@@ -24,7 +24,7 @@ export const GET: APIRoute = () => {
   <channel>
     <title>Rycode</title>
     <link>${site}/</link>
-    <description>Economics, risk, and systems.</description>
+    <description>Economics, risk, and A.I.</description>
     <language>en</language>
     <atom:link href="${site}/rss.xml" rel="self" type="application/rss+xml"/>
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>

@@ -1,6 +1,6 @@
 {
   "schema": "model-facts-v1",
-  "note": "Fact box at the top of each /ai/models page (src/components/ModelFacts.astro) and the lab comparison tables (src/components/LabTable.astro). Every value is copied from the model page itself or from public/ai-benchmarks.json. The AA score comes from public/ai-benchmarks.json when that feed has a row whose doorHref matches the page; the aa field here is used only for pages without a feed row. checked is the newest date the page says its sources were fetched or checked. Leave a field out rather than guess. Never invent. status archived means a newer model from the same lab took its place: the page stays live with a banner naming replacedBy, it drops off lab tables, and it is listed on /ai/models/archive/. status older plus recommended means the lab still lists it but points users to a newer model; it is archived the same way, with no successor claim.",
+  "note": "Fact box at the top of each /ai/models page (src/components/ModelFacts.astro) and the lab comparison tables (src/components/LabTable.astro). Every value is copied from the model page itself or from public/ai-benchmarks.json. The AA score comes from public/ai-benchmarks.json when that feed has a row whose doorHref matches the page; the aa field here is used only for pages without a feed row. checked is the newest date the page says its sources were fetched or checked. Leave a field out rather than guess. Never invent. status archived means a newer model from the same lab took its place: the page stays live with a banner naming replacedBy, it drops off lab tables, and it is listed on /ai/models/archive/. status older plus recommended means the lab still lists it but points users to a newer model; it is archived the same way, with no successor claim. maker names the company when the URL folder does not (open-weight, more-labs). weights is open when anyone can download the model today, planned when the lab has promised them but the page has not confirmed the download; leave it out for hosted-only models. kind is set only for models that are not general text models. These three fields feed the compare table on /ai/ (src/lib/model-compare.ts).",
   "models": {
     "/ai/models/anthropic/claude-opus-5-6/": {
       "name": "Claude Opus 5.6",
@@ -330,18 +330,20 @@
     "/ai/models/xai/imagine/": {
       "name": "Imagine",
       "status": "current",
-      "checked": "13 Sep 2026"
+      "checked": "13 Sep 2026",
+      "kind": "Image and video"
     },
     "/ai/models/xai/voice/": {
       "name": "Voice",
       "status": "current",
-      "checked": "15 Oct 2026"
+      "checked": "15 Oct 2026",
+      "kind": "Voice"
     },
     "/ai/models/google/gemini-4-carbon/": {
       "name": "Gemini 4 Carbon",
       "status": "current",
       "statusNote": "on the paid Gemini API and in Google AI Studio",
-      "price": "$2 in, $10 out through 30 Nov 2026, then $4 in, $20 out starting 1 Dec 2026",
+      "price": "$4 in, $20 out",
       "released": "28 Oct 2026 (announced); available 10 Nov 2026",
       "checked": "1 Dec 2026"
     },
@@ -420,7 +422,8 @@
         "label": "Gemma 4 31B",
         "fetched": "22 Sep 2026"
       },
-      "checked": "22 Sep 2026"
+      "checked": "22 Sep 2026",
+      "weights": "open"
     },
     "/ai/models/google/gemini-omni-1-2-flash/": {
       "name": "Gemini Omni 1.2 Flash",
@@ -428,7 +431,8 @@
       "statusNote": "generally available on the Gemini API and Google Cloud",
       "price": "About $0.07 per second of 720p video",
       "released": "5 Nov 2026",
-      "checked": "5 Nov 2026"
+      "checked": "5 Nov 2026",
+      "kind": "Video"
     },
     "/ai/models/google/gemini-4-hydrogen/": {
       "name": "Gemini 4 Hydrogen",
@@ -467,7 +471,8 @@
       "status": "current",
       "statusNote": "open weights",
       "released": "15 Oct 2026",
-      "checked": "15 Oct 2026"
+      "checked": "15 Oct 2026",
+      "weights": "open"
     },
     "/ai/models/meta/muse/glimmer/": {
       "name": "Muse Glimmer",
@@ -489,26 +494,30 @@
         "value": 31,
         "effort": "xhigh",
         "fetched": "21 Dec 2026"
-      }
+      },
+      "weights": "open"
     },
     "/ai/models/meta/muse/realtime-voice/": {
       "name": "Muse Realtime Voice",
       "status": "current",
       "statusNote": "speech-to-speech on Meta Model API; session time $0.02/min plus backend tokens",
       "released": "17 Dec 2026",
-      "checked": "21 Dec 2026"
+      "checked": "21 Dec 2026",
+      "kind": "Voice"
     },
     "/ai/models/meta/muse/image-2/": {
       "name": "Muse Image 2",
       "status": "current",
       "released": "16 Dec 2026",
-      "checked": "21 Dec 2026"
+      "checked": "21 Dec 2026",
+      "kind": "Image"
     },
     "/ai/models/meta/muse/video-2/": {
       "name": "Muse Video 2",
       "status": "current",
       "released": "16 Dec 2026",
-      "checked": "21 Dec 2026"
+      "checked": "21 Dec 2026",
+      "kind": "Video"
     },
     "/ai/models/meta/muse/code/": {
       "name": "Muse Code",
@@ -520,7 +529,8 @@
       "name": "Muse Image",
       "status": "current",
       "released": "7 Jul 2026",
-      "checked": "12 Oct 2026"
+      "checked": "12 Oct 2026",
+      "kind": "Image"
     },
     "/ai/models/meta/muse/video/": {
       "name": "Muse Video",
@@ -536,7 +546,8 @@
     "/ai/models/meta/llama/llama-4/": {
       "name": "Llama 4",
       "status": "current",
-      "statusNote": "open weights"
+      "statusNote": "open weights",
+      "weights": "open"
     },
     "/ai/models/deepseek/flash/": {
       "name": "DeepSeek Flash (V4.1-Flash-1214)",
@@ -548,8 +559,9 @@
         "fetched": "21 Dec 2026"
       },
       "price": "$0.15 in, $0.60 out (off-peak, cache miss)",
-      "released": "17 Oct 2026",
-      "checked": "21 Dec 2026"
+      "released": "14 Dec 2026",
+      "checked": "21 Dec 2026",
+      "weights": "open"
     },
     "/ai/models/deepseek/v4-1-flash/": {
       "name": "DeepSeek-V4.1-Flash-1017",
@@ -560,7 +572,7 @@
       },
       "statusNote": "upgraded to V4.1-Flash-1214 on 14 Dec 2026",
       "price": "$0.15 in, $0.60 out (off-peak, cache miss)",
-      "released": "14 Dec 2026",
+      "released": "17 Oct 2026",
       "checked": "21 Dec 2026"
     },
     "/ai/models/deepseek/v4-pro/": {
@@ -604,7 +616,9 @@
         "fetched": "22 Sep 2026"
       },
       "released": "22 Sep 2026 (announced)",
-      "checked": "22 Sep 2026"
+      "checked": "22 Sep 2026",
+      "maker": "Xiaomi",
+      "weights": "open"
     },
     "/ai/models/open-weight/glm-5-3/": {
       "name": "GLM-5.3",
@@ -633,7 +647,8 @@
         "value": 37,
         "effort": "max",
         "fetched": "21 Dec 2026"
-      }
+      },
+      "maker": "Z.ai"
     },
     "/ai/models/open-weight/minimax-m4/": {
       "name": "MiniMax M4",
@@ -646,7 +661,9 @@
         "value": 43,
         "effort": "max",
         "fetched": "21 Dec 2026"
-      }
+      },
+      "maker": "MiniMax",
+      "weights": "planned"
     },
     "/ai/models/open-weight/kimi-k3-1-pro/": {
       "name": "Kimi K3.1 Pro",
@@ -654,7 +671,9 @@
       "statusNote": "Open weights out 4 Nov 2026, also on the Kimi API",
       "price": "$2 in, $10 out",
       "released": "23 Oct 2026",
-      "checked": "5 Nov 2026"
+      "checked": "5 Nov 2026",
+      "maker": "Moonshot",
+      "weights": "open"
     },
     "/ai/models/open-weight/kimi-k3/": {
       "name": "Kimi K3",
@@ -672,6 +691,14 @@
       },
       "checked": "22 Sep 2026"
     },
+    "/ai/models/open-weight/qwen4-35b-a3b/": {
+      "name": "Qwen4-35B-A3B",
+      "status": "current",
+      "statusNote": "open weights, Apache 2.0",
+      "released": "4 Dec 2026",
+      "maker": "Alibaba",
+      "weights": "open"
+    },
     "/ai/models/open-weight/qwen/": {
       "name": "Qwen3.8 Max",
       "status": "current",
@@ -680,7 +707,8 @@
         "label": "Qwen3.8 Max (0902)",
         "fetched": "22 Sep 2026"
       },
-      "checked": "22 Sep 2026"
+      "checked": "22 Sep 2026",
+      "maker": "Alibaba"
     },
     "/ai/models/open-weight/step-5/": {
       "name": "Step 5 Preview",
@@ -690,7 +718,9 @@
         "value": 44,
         "fetched": "22 Sep 2026"
       },
-      "checked": "17 Oct 2026"
+      "checked": "17 Oct 2026",
+      "maker": "StepFun",
+      "weights": "open"
     },
     "/ai/models/open-weight/beam/": {
       "name": "Beam 1.0",
@@ -702,14 +732,17 @@
         "fetched": "16 Oct 2026"
       },
       "released": "16 Oct 2026",
-      "checked": "16 Oct 2026"
+      "checked": "16 Oct 2026",
+      "maker": "Reflection",
+      "weights": "open"
     },
     "/ai/models/typesafe/jev/": {
       "name": "Jev",
       "status": "preview",
       "statusNote": "early access",
       "released": "15 Sep 2026 (announced)",
-      "checked": "15 Sep 2026"
+      "checked": "15 Sep 2026",
+      "kind": "Typed decisions"
     },
     "/ai/models/more-labs/mistral-large-4/": {
       "name": "Mistral Large 4",
@@ -717,30 +750,38 @@
       "statusNote": "open weights out 29 Oct 2026",
       "price": "$0.70 in, $2.10 out",
       "released": "6 Oct 2026 (preview); weights 29 Oct 2026",
-      "checked": "29 Oct 2026"
+      "checked": "29 Oct 2026",
+      "maker": "Mistral",
+      "weights": "open"
     },
     "/ai/models/more-labs/cohere-command-a-plus/": {
       "name": "Command A+",
       "status": "current",
       "released": "20 May 2026",
-      "checked": "12 Oct 2026"
+      "checked": "12 Oct 2026",
+      "maker": "Cohere",
+      "weights": "open"
     },
     "/ai/models/more-labs/inkling/": {
       "name": "Inkling",
       "status": "current",
       "released": "15 Jul 2026",
-      "checked": "12 Oct 2026"
+      "checked": "12 Oct 2026",
+      "maker": "Thinking Machines",
+      "weights": "open"
     },
     "/ai/models/more-labs/apple-foundation-models/": {
       "name": "Apple Foundation Models 3",
       "status": "current",
       "released": "8 Jun 2026",
-      "checked": "12 Oct 2026"
+      "checked": "12 Oct 2026",
+      "maker": "Apple"
     },
     "/ai/models/more-labs/amazon-nova-2/": {
       "name": "Amazon Nova 2",
       "status": "current",
-      "checked": "12 Oct 2026"
+      "checked": "12 Oct 2026",
+      "maker": "Amazon"
     },
     "/ai/models/more-labs/mistral-5-flash/": {
       "name": "Mistral 5 Flash",
@@ -753,7 +794,9 @@
         "value": 37,
         "effort": "max",
         "fetched": "21 Dec 2026"
-      }
+      },
+      "maker": "Mistral",
+      "weights": "open"
     },
     "/ai/models/more-labs/mistral-5-nano/": {
       "name": "Mistral 5 Nano",
@@ -766,7 +809,9 @@
         "value": 33,
         "effort": "max",
         "fetched": "21 Dec 2026"
-      }
+      },
+      "maker": "Mistral",
+      "weights": "open"
     },
     "/ai/models/more-labs/amazon-ergo/": {
       "name": "Amazon Ergo",
@@ -779,7 +824,9 @@
         "value": 35,
         "effort": "max",
         "fetched": "21 Dec 2026"
-      }
+      },
+      "maker": "Amazon",
+      "weights": "open"
     }
   }
 }

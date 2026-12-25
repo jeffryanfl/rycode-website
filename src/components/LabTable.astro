@@ -2,7 +2,7 @@
 // Lab comparison table. Replaces the plain link list on lab index pages.
 // Facts come from src/lib/model-facts.ts (model-facts.json + ai-benchmarks.json).
 // Archived (superseded) models leave the table; a one-line door points to the archive.
-import { factsFor, statusText, aaText, isArchived, ARCHIVE_HREF } from '../lib/model-facts';
+import { factsFor, statusText, aaText, isArchived, isComparableAa, AA_INDEX, ARCHIVE_HREF } from '../lib/model-facts';
 
 interface Row { href: string; title: string; dek?: string; meta?: string[] }
 interface Props { rows: Row[]; caption?: string; splitProducts?: boolean }
@@ -14,6 +14,7 @@ const products = withFacts.filter((r) => !isArchived(r.f) && isProduct(r));
 const main = withFacts.filter((r) => !isArchived(r.f) && !isProduct(r));
 const archivedCount = withFacts.filter((r) => isArchived(r.f)).length;
 const anyAa = main.some((r) => r.f?.aa);
+const anyOldAa = main.some((r) => r.f?.aa && !isComparableAa(r.f));
 const groups = [{ label: caption ?? 'Lineup', items: main }].filter((g) => g.items.length > 0);
 ---
 {groups.map((g, i) => (
@@ -42,7 +43,7 @@ const groups = [{ label: caption ?? 'Lineup', items: main }].filter((g) => g.ite
               <td>
                 {f ? (f.status === 'replaced' && f.replacedBy ? <>Replaced by <a href={f.replacedBy.href}>{f.replacedBy.name}</a>{f.statusNote && `, ${f.statusNote}`}</> : statusText(f)) : 'See page'}
               </td>
-              {anyAa && <td>{f && aaText(f) ? aaText(f) : 'Not on file'}</td>}
+              {anyAa && <td>{f && aaText(f) ? <>{aaText(f)}{!isComparableAa(f) && <span class="ai-model-facts-sub">older index</span>}</> : 'Not on file'}</td>}
               <td>{f?.price ?? 'See page'}</td>
               <td>{f?.released ?? 'Not on file'}</td>
             </tr>
@@ -67,7 +68,7 @@ const groups = [{ label: caption ?? 'Lineup', items: main }].filter((g) => g.ite
   <p class="ai-lab-table-note">{archivedCount === 1 ? 'One older model' : `${archivedCount} older models`} from this lab {archivedCount === 1 ? 'is' : 'are'} in the <a href={ARCHIVE_HREF}>archive</a>.</p>
 )}
 {anyAa && (
-  <p class="ai-lab-table-note">AA score is the <a href="https://artificialanalysis.ai/leaderboards/models">Artificial Analysis</a> Intelligence Index, one independent score built from the same tests on every model. Prices are US dollars per million <a href="/ai/glossary/#token">tokens</a> (word pieces) in and out unless noted. "Not on file" means this site has no checked value yet.</p>
+  <p class="ai-lab-table-note">AA score is the <a href="https://artificialanalysis.ai/leaderboards/models">Artificial Analysis</a> Intelligence Index, one independent score built from the same tests on every model.{anyOldAa && AA_INDEX && ` Scores marked "older index" come from before ${AA_INDEX.version} and do not compare with the others.`} Prices are US dollars per million <a href="/ai/glossary/#token">tokens</a> (word pieces) in and out unless noted. "Not on file" means this site has no checked value yet.</p>
 )}
 {!anyAa && (
   <p class="ai-lab-table-note">Prices are US dollars per million <a href="/ai/glossary/#token">tokens</a> (word pieces) in and out unless noted. "Not on file" means this site has no checked value yet.</p>

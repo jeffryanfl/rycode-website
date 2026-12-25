@@ -49,6 +49,8 @@
     {
       "id": "aaIndex",
       "label": "AA Intelligence Index",
+      "indexVersion": "v5.1",
+      "indexSince": "2026-12-18",
       "href": "https://artificialanalysis.ai/leaderboards/models",
       "notes": "Artificial Analysis composite (Index v5.1 on AA site, launched 18 Dec 2026; #aiBench rows re-fetched 21 Dec 2026, v5.0.1 scores retired). Independent of lab announces. Always store effort label (max/xhigh/high/\u2026). Do not mix with CursorBench, OSWorld, or ARC-AGI cells. sourceKind must be aa.",
       "sourceKind": "aa",
