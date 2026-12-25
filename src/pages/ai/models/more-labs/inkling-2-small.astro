@@ -1,0 +1,32 @@
+---
+import Layout from '../../../../layouts/Layout.astro';
+import ModelFacts from '../../../../components/ModelFacts.astro';
+import '../../../../styles/ai.css';
+---
+
+<Layout
+  title="Inkling 2 Small - A.I. - Rycode"
+  description="Inkling 2 Small, an open-weight model from Thinking Machines Lab, released 5 November 2026: 594B total, 17B active, Apache 2.0."
+  variant="ai"
+>
+  <article class="ai-model">
+    <p class="ai-model-kicker">More labs</p>
+    <h1 class="ai-model-title">Inkling 2 Small</h1>
+    <p class="ai-model-dek">Inkling 2 Small is an open-weight model from Thinking Machines Lab, released 5 November 2026 under the Apache 2.0 license [1][2]. It is a newer, smaller design than the first <a href="/ai/models/more-labs/inkling/">Inkling</a>. The version that fits on a laptop is <a href="/ai/models/more-labs/inkling-2-mini/">Inkling 2 Mini</a>.</p>
+    <hr class="ai-model-rule" />
+    <ModelFacts />
+    <h2 class="ai-model-section">How it is built</h2>
+    <p>It has 594 billion parameters and uses 17 billion for each token. Each token goes to 8 of 384 experts, the specialist parts inside the model [1]. It reads text and images, writes text, and handles up to one million tokens [1].</p>
+    <h2 class="ai-model-section">Running it yourself</h2>
+    <p>The main version needs at least 500 GB of GPU memory, such as two Nvidia B300 or four H200 GPUs [1].</p>
+    <h2 class="ai-model-section">Access and pricing</h2>
+    <p>The weights are on Hugging Face, and it is hosted by Nvidia, Fireworks, Together, Baseten, and others [1]. Artificial Analysis lists $0.30 per million input tokens and $1.00 per million output tokens [2].</p>
+    <h2 class="ai-model-section">Benchmarking</h2>
+    <p>Artificial Analysis scores it 28 on its Intelligence Index, fetched 25 December 2026 [2].</p>
+    <h2 class="ai-model-section">Sources</h2>
+    <ol class="ai-model-sources">
+      <li><a href="https://huggingface.co/thinkingmachines/Inkling-2-Small">Inkling 2 Small model card</a> (Thinking Machines Lab, checked 25 Dec 2026)</li>
+      <li><a href="https://artificialanalysis.ai/models/inkling-2-small">Inkling 2 Small</a> (Artificial Analysis, checked 25 Dec 2026)</li>
+    </ol>
+  </article>
+</Layout>

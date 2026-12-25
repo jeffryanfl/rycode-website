@@ -12,23 +12,24 @@ import '../../../../styles/ai.css';
   <article class="ai-model">
     <p class="ai-model-kicker">Hardware · Chips</p>
     <h1 class="ai-model-title">TPU 8t and TPU 8i</h1>
-    <p class="ai-model-dek">A TPU, or tensor processing unit, is the AI chip Google designs for its own data centers and rents through Google Cloud. The eighth generation, announced 22 April 2026, is the first to split into two chips: TPU 8t for training, which is teaching a model, and TPU 8i for inference, which is running it (<a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/">Google</a>). The generation before is <a href="/ai/hardware/chips/ironwood/">Ironwood</a>. Google says both chips are generally available later in 2026.</p>
+    <p class="ai-model-dek">A TPU, or tensor processing unit, is the AI chip Google designs for its own data centers and rents through Google Cloud. The eighth generation, announced 22 April 2026, is the first to split into two chips: TPU 8t for training, which is teaching a model, and TPU 8i for inference, which is running it (<a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/">Google</a>). The generation before is <a href="/ai/hardware/chips/ironwood/">Ironwood</a>. In April Google said both chips would be generally available later in 2026.</p>
     <ChipFigure src="/ai/hardware/chips/tpu-8.jpg" alt="Google TPU 8t and TPU 8i accelerator packages side by side on a dark background." caption="Google TPU 8t and TPU 8i packages." credit="Image: Google" />
     <hr class="ai-model-rule" />
 
-    <h2 class="ai-model-section">TPU 8i, one chip</h2>
+    <h2 class="ai-model-section">One chip of each</h2>
     <div class="ai-model-table-wrap">
       <table class="ai-model-table ai-model-table--prose">
-        <thead><tr><th scope="col">Figure</th><th scope="col">One TPU 8i chip</th></tr></thead>
+        <thead><tr><th scope="col">Figure</th><th scope="col">TPU 8t</th><th scope="col">TPU 8i</th></tr></thead>
         <tbody>
-          <tr><td>Memory</td><td>288 GB HBM</td></tr>
-          <tr><td>On-chip SRAM</td><td>384 MB, three times the prior generation</td></tr>
-          <tr><td>Chip-to-chip network (ICI)</td><td>19.2 Tb/s, double the prior generation</td></tr>
-          <tr><td>Compute</td><td>not stated per chip</td></tr>
+          <tr><td>Memory</td><td>216 GB HBM</td><td>288 GB HBM</td></tr>
+          <tr><td>Memory bandwidth</td><td>6,528 GB/s</td><td>8,601 GB/s</td></tr>
+          <tr><td>On-chip SRAM</td><td>128 MB</td><td>384 MB, three times the prior generation</td></tr>
+          <tr><td>Chip-to-chip network (ICI)</td><td>Double the prior generation</td><td>19.2 Tb/s, double the prior generation</td></tr>
+          <tr><td>Peak compute, FP4</td><td>12.6 PFLOPS</td><td>10.1 PFLOPS</td></tr>
         </tbody>
       </table>
     </div>
-    <p>SRAM is small, very fast memory on the chip itself. ICI, inter-chip interconnect, is Google's own link between TPUs. Tb/s is terabits per second; one byte is 8 bits, so 19.2 Tb/s is 2.4 TB/s.</p>
+    <p>The per-chip figures are from <a href="https://cloud.google.com/blog/products/compute/tpu-8t-and-tpu-8i-technical-deep-dive">Google Cloud’s technical deep dive</a>. SRAM is small, very fast memory on the chip itself. ICI, inter-chip interconnect, is Google's own link between TPUs. Tb/s is terabits per second; one byte is 8 bits, so 19.2 Tb/s is 2.4 TB/s.</p>
     <h2 class="ai-model-section">TPU 8t, the superpod</h2>
     <div class="ai-model-table-wrap">
       <table class="ai-model-table ai-model-table--prose">
@@ -41,7 +42,7 @@ import '../../../../styles/ai.css';
         </tbody>
       </table>
     </div>
-    <p>A superpod is Google's largest group of TPUs wired as one machine. Google calls 121 exaflops its compute figure and, in its Next '26 keynote video, says native FP4. Google has not printed per-chip compute for TPU 8t in the posts cited here.</p>
+    <p>A superpod is Google's largest group of TPUs wired as one machine. Google calls 121 exaflops its compute figure and, in its Next '26 keynote video, says native FP4. That matches 9,600 chips at 12.6 PFLOPS each.</p>
     <h2 class="ai-model-section">What Google claims</h2>
     <ul>
       <li>TPU 8t: nearly 3 times the compute of previous generations.</li>
@@ -51,6 +52,7 @@ import '../../../../styles/ai.css';
 
     <h2 class="ai-model-section">Sources</h2>
     <ul class="ai-model-sources">
+      <li><a href="https://cloud.google.com/blog/products/compute/tpu-8t-and-tpu-8i-technical-deep-dive">Google Cloud Blog, TPU 8t and TPU 8i technical deep dive</a> (checked 25 Dec 2026)</li>
       <li><a href="https://cloud.google.com/blog/products/compute/ai-infrastructure-at-next26">Google Cloud Blog, AI infrastructure at Next '26</a></li>
       <li><a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/">Google, Two chips for the agentic era</a></li>
     </ul>

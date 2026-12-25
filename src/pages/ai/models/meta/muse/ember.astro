@@ -1,0 +1,33 @@
+---
+import Layout from '../../../../../layouts/Layout.astro';
+import ModelFacts from '../../../../../components/ModelFacts.astro';
+import '../../../../../styles/ai.css';
+---
+
+<Layout
+  title="Muse Ember 1.1 - A.I. - Rycode"
+  description="Muse Ember 1.1, Meta’s low-cost Muse model for repeated work, released 8 December 2026: 1M context, $0.07 in and $0.35 out."
+  variant="ai"
+>
+  <article class="ai-model">
+    <p class="ai-model-kicker">Meta · Muse</p>
+    <h1 class="ai-model-title">Muse Ember 1.1</h1>
+    <p class="ai-model-dek">Muse Ember is the low-cost model in the Muse family, built for “high-volume, repeated work” [1]. Version 1.1 came out on 8 December 2026 [3]. Meta suggests letting <a href="/ai/models/meta/muse/wonder/">Muse Wonder</a> or <a href="/ai/models/meta/muse/spark/">Muse Spark</a> plan a job and handing the repeated steps to Ember [1].</p>
+    <hr class="ai-model-rule" />
+    <ModelFacts />
+    <h2 class="ai-model-section">What it is for</h2>
+    <p>Meta lists small coding tasks, tool calls, sorting requests, and running one task over thousands of images or files. For hard one-shot coding or questions that need a lot of knowledge, Meta points to Spark or Wonder [1].</p>
+    <h2 class="ai-model-section">What it takes in</h2>
+    <p>It reads text, images, video, audio, and PDFs, and writes text. The context window is 1,048,576 tokens, and it can write up to 524,288 tokens [1].</p>
+    <h2 class="ai-model-section">Access and pricing</h2>
+    <p>It is on Meta Model API and in Muse Code [1]. Version 1.1 costs $0.07 per million input tokens, $0.002 per million cached input tokens, and $0.35 per million output tokens, at any prompt length [2]. Version 1.0 costs $0.10 and $0.50 [2]. The API ids are <code>muse-ember-1.1</code> and <code>muse-ember-1.0</code>.</p>
+    <h2 class="ai-model-section">Benchmarking</h2>
+    <p>Artificial Analysis scores version 1.1 at 37 on its Intelligence Index at max effort, fetched 25 December 2026 [3]. Muse Wonder scores 40 at $4 and $20.</p>
+    <h2 class="ai-model-section">Sources</h2>
+    <ol class="ai-model-sources">
+      <li><a href="https://dev.meta.ai/docs/muse-ember">Muse Ember</a> (Meta Model API docs, checked 25 Dec 2026)</li>
+      <li><a href="https://dev.meta.ai/docs/pricing-rate-limits">Pricing</a> (Meta Model API docs, checked 25 Dec 2026)</li>
+      <li><a href="https://artificialanalysis.ai/models/muse-ember-1-1">Muse Ember 1.1</a> (Artificial Analysis, checked 25 Dec 2026)</li>
+    </ol>
+  </article>
+</Layout>

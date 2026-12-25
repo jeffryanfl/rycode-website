@@ -4,8 +4,13 @@ import Layout from '../../../../layouts/Layout.astro';
 import '../../../../styles/ai.css';
 
 const rows = [
-  { href: '/ai/models/more-labs/mistral-5-flash/', title: 'Mistral 5 Flash', dek: 'Mistral NemoChonk preview, 17 Dec 2026.', meta: ['422B · 24B active · AA max 37'] },
-  { href: '/ai/models/more-labs/mistral-5-nano/', title: 'Mistral 5 Nano', dek: 'Smaller NemoChonk preview.', meta: ['95B · 7B active · AA max 33'] },
+  { href: '/ai/models/more-labs/kimi-k3-2-flash/', title: 'Kimi K3.2 Flash', dek: 'Moonshot AI, China. Lower-cost Kimi, 21 Dec 2026.', meta: ['1M · $0.30/$1.20'] },
+  { href: '/ai/models/more-labs/step-5/', title: 'Step 5', dek: 'StepFun, China. Hosted reasoning model, 30 Nov 2026.', meta: ['1M · $1.00/$2.70'] },
+  { href: '/ai/models/more-labs/qwen4-max/', title: 'Qwen4-Max', dek: 'Alibaba, China. Its most capable Qwen, 16 Nov 2026.', meta: ['2.4T total · 71B active · 1M'] },
+  { href: '/ai/models/more-labs/inkling-2-small/', title: 'Inkling 2 Small', dek: 'Thinking Machines Lab. Open weights, Apache 2.0.', meta: ['594B total · 17B active · 1M'] },
+  { href: '/ai/models/more-labs/inkling-2-mini/', title: 'Inkling 2 Mini', dek: 'Thinking Machines Lab. Runs on a Mac with 32 GB of memory.', meta: ['26.4B total · 3.4B active'] },
+  { href: '/ai/models/more-labs/mistral-5-flash/', title: 'Mistral 5 Flash', dek: 'Mistral NemoChonk preview, 17 Dec 2026.', meta: ['422B · 24B active'] },
+  { href: '/ai/models/more-labs/mistral-5-nano/', title: 'Mistral 5 Nano', dek: 'Smaller NemoChonk preview.', meta: ['95B · 7B active'] },
   { href: '/ai/models/more-labs/amazon-ergo/', title: 'Amazon Ergo', dek: 'Amazon Bedrock open-weight Ergo-1.0.', meta: ['1.1T · 55B active · $1/$3'] },
   { href: '/ai/models/more-labs/mistral-large-4/', title: 'Mistral Large 4', dek: 'Mistral AI, France. Open weights, Mistral license.', meta: ['1.05T total · 52B active · 1M'] },
   { href: '/ai/models/more-labs/cohere-command-a-plus/', title: 'Command A+', dek: 'Cohere, Canada. Apache 2.0.', meta: ['218B total · 25B active'] },
@@ -17,12 +22,12 @@ const rows = [
 
 <Layout
   title="More labs - A.I. - Rycode"
-  description="Current flagship models from Mistral, Cohere, Thinking Machines, Apple, and Amazon."
+  description="Current models from Alibaba, Moonshot, StepFun, Mistral, Cohere, Thinking Machines, Apple, and Amazon."
   variant="ai"
 >
   <div class="ai-lab-head">
     <h1 class="ai-lab-title">More labs</h1>
-    <p class="ai-lab-dek">Current flagship models from labs without their own section here yet. Each row links a page built from the lab's own docs. Perplexity is not listed: it now routes its API to other labs' models and has not published specs for its own Sonar model in the docs checked.</p>
+    <p class="ai-lab-dek">Current models from labs without their own section here yet. Older and downloadable Kimi, Qwen, and Step models are under <a href="/ai/models/open-weight/">Open-weight frontier</a>. Each row links a page built from the lab's own docs. Perplexity is not listed: it now routes its API to other labs' models and has not published specs for its own Sonar model in the docs checked.</p>
   </div>
 
   <LabTable rows={rows} />

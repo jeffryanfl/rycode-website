@@ -316,7 +316,7 @@
       "date": "2026-12-21",
       "tag": "Release",
       "headline": "Anthropic introduces Claude Opus 5.6 and Sonnet 5.6 with enhanced coding and 3D capabilities",
-      "why": "Opus 5.6 and Sonnet 5.6 introduce deeper agentic coding workflows, while keeping API token pricing at $4/$20 and $3/$15 per million tokens respectively.",
+      "why": "Opus 5.6 and Sonnet 5.6 introduce deeper agentic coding workflows, while keeping API token pricing at $4/$20 and $2/$10 per million tokens respectively.",
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "source": "Anthropic",
       "status": "claim",

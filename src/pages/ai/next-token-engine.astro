@@ -317,14 +317,14 @@ const sleds = Array.from({ length: 18 }, (_, i) => 78 + i * 15.6);
             <aside class="dated-callout">
               <h3>As of mid-2026</h3>
               <p>OSWorld 2.0 (paper, 28 June 2026): 108 workflows, human median 1.6 hours. Opus 4.8, max thinking plus batched, 500-step budget: 20.6% binary and 54.8% partial. Above about 163 minutes, binary completion was zero for every model in that paper’s plot.</p>
-              <p>ARC Prize reported GPT-5.6 Sol Max at 7.78% on ARC-AGI-3 semi-private (9 July 2026).</p>
+              <p>ARC Prize reported GPT-5.6 Sol Max at 7.78% on ARC-AGI-3 semi-private (9 July 2026). By December the best was 86.6%, from Claude Opus 5.6 (<a href="https://arcprize.org/leaderboard">ARC Prize</a>, read 25 December 2026).</p>
               <p>METR measured an early Mythos Preview at a 50% time horizon of ≥16 hours (CI 8.5 to 55h) and warned measurements above 16 hours are unreliable on the current suite.</p>
               <p class="dated-keep">An 8-hour horizon is not an 8-hour employee.</p>
             </aside>
           </div>
 
           <div class="paper-body">
-            <p><a href="/ai/models/anthropic/claude-opus-5/">Claude Opus 5</a> is $5 / $25 per million tokens, 1M context. <a href="/ai/models/anthropic/claude-sonnet-5/">Sonnet 5</a> is $2 / $10. Fable 5 is $10 / $50. Dual-use classifiers and 30-day retention are Mythos-class terms, including Mythos 5; Fable is the generally available SKU in that class, and Mythos 5 is trusted access with the classifiers lifted. <a href="/ai/models/xai/models/grok-4-6/">Grok 4.6</a> (xAI, 12 August 2026) is 500k context; $2 / $6 per million tokens when the prompt is below 200k, and $4 / $12 for the whole request at or above 200k prompt tokens (xAI pricing). GPT-5.6 Sol, Terra, and Luna, and Gemini 3.x, are closed SKUs; prices and parameter counts for those lines are not published here.</p>
+            <p>Prices for the same job vary widely. Per million tokens, <a href="/ai/models/anthropic/claude-opus-5-6/">Claude Opus 5.6</a> is $4 in and $20 out, <a href="/ai/models/openai/gpt-6-3-astra/">GPT-6.3 Astra</a> is $8 and $40, and <a href="/ai/models/xai/grok-4-7/">Grok 4.7</a> is $2 and $6 for prompts under 200,000 tokens. Smaller models such as <a href="/ai/models/openai/gpt-6-luna/">GPT-6 Luna</a> cost $0.10 and $0.50. The <a href="/ai/#compare">compare table</a> has every current model, side by side.</p>
             <p>SWE-Verified and GPQA Diamond are saturated. OpenAI stopped reporting SWE-Verified for frontier launches. Epoch found scaffold choice alone moved Verified by about 11 to 15 points. What still discriminates: Terminal-Bench 3.0, OSWorld 2.0 binary success, ARC-AGI-3, and METR’s time horizon.</p>
             <p>The failure mode is state, not mouse-clicking. The working layer is a coding agent with a human on the irreversible step. Unattended multi-hour <a href="/ai/glossary/#computer-use">computer use</a>, and “the model that thinks for days,” are still demo.</p>
           </div>
@@ -443,7 +443,7 @@ const sleds = Array.from({ length: 18 }, (_, i) => 78 + i * 15.6);
           </figure>
 
           <div class="paper-body">
-            <p>The unit you buy is a liquid-cooled 72-GPU rack (NVIDIA GB200 or GB300 NVL72), not a GPU. <a href="/ai/hardware/chips/blackwell/">Blackwell</a> is the 2026 fleet. <a href="/ai/hardware/chips/rubin/">Rubin</a> is announced as next; treat a GA date as unconfirmed until it is fleet.</p>
+            <p>The unit you buy is a liquid-cooled 72-GPU rack (NVIDIA GB200 or GB300 NVL72), not a GPU. <a href="/ai/hardware/chips/blackwell/">Blackwell</a> is the 2026 fleet. <a href="/ai/hardware/chips/rubin/">Rubin</a> is next, and it is already shipping. NVIDIA said in November 2026 that Vera Rubin racks can be rented on Oracle Cloud Infrastructure and Google Cloud (<a href="https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027">NVIDIA</a>).</p>
             <p>This essay’s rank of the bind (the glossary lists the same four unranked): grid interconnect, then Chip-on-Wafer-on-Substrate (<button type="button" class="term-ref" data-term="cowos" aria-controls="term-cowos">CoWoS</button>) and other advanced packaging, then high-bandwidth memory (<button type="button" class="term-ref" data-term="hbm" aria-controls="term-hbm">HBM</button>), then liquid-cooled rack integration.</p>
           </div>
 

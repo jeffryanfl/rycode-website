@@ -1,0 +1,30 @@
+---
+import Layout from '../../../../layouts/Layout.astro';
+import ModelFacts from '../../../../components/ModelFacts.astro';
+import '../../../../styles/ai.css';
+---
+
+<Layout
+  title="Step 5 - A.I. - Rycode"
+  description="Step 5, StepFun’s reasoning model, released 30 November 2026: text and image input, 1M context, $1.00 in and $2.70 out."
+  variant="ai"
+>
+  <article class="ai-model">
+    <p class="ai-model-kicker">More labs</p>
+    <h1 class="ai-model-title">Step 5</h1>
+    <p class="ai-model-dek">Step 5 is StepFun’s current reasoning model, released 30 November 2026 [2]. It follows <a href="/ai/models/open-weight/step-5/">Step 5 Preview</a>, which has weights you can download. Artificial Analysis lists Step 5 itself as a hosted model [2].</p>
+    <hr class="ai-model-rule" />
+    <ModelFacts />
+    <h2 class="ai-model-section">What it takes in</h2>
+    <p>It reads text and images, writes text, and has a context window of one million tokens [2].</p>
+    <h2 class="ai-model-section">Access and pricing</h2>
+    <p>StepFun charges $1.00 per million input tokens, $0.10 per million cached input tokens, and $2.70 per million output tokens, at all hours [1]. The API id is <code>step-5</code>. Step 5 Preview costs the same [1].</p>
+    <h2 class="ai-model-section">Benchmarking</h2>
+    <p>Artificial Analysis scores it 37 on its Intelligence Index, fetched 25 December 2026 [2].</p>
+    <h2 class="ai-model-section">Sources</h2>
+    <ol class="ai-model-sources">
+      <li><a href="https://platform.stepfun.ai/docs/en/guides/pricing/details">Pricing and Rate Limits</a> (StepFun, checked 25 Dec 2026)</li>
+      <li><a href="https://artificialanalysis.ai/models/step-5">Step 5</a> (Artificial Analysis, checked 25 Dec 2026)</li>
+    </ol>
+  </article>
+</Layout>

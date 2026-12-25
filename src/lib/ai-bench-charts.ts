@@ -330,7 +330,7 @@ const DEFS: Record<string, string> = {
   arcAgi: 'ARC-AGI-3: the ARC Prize test of learning and beating new games without instructions.',
 };
 const HEAD_VERSION: Record<string, string> = {
-  aaIndex: 'v5.1',
+  aaIndex: String((data.columns.find((c) => c.id === 'aaIndex') as { indexVersion?: string } | undefined)?.indexVersion ?? ''),
   cursorBench: '4.0',
   deepSwe: 'v1.1',
   terminalBench: '4.0',
@@ -379,7 +379,7 @@ export function benchBoard(): { columns: BoardColumn[]; rows: BoardRow[]; notes:
         cellNotes.push(add(`${lab.model} is scored on CursorBench ${c.version}, a different version from the others, do not compare directly.`));
       }
       if (col.id === 'arcAgi') {
-        cellNotes.push(add(`ARC-AGI-3 Standard harness: a harness is the setup a model runs inside during a test. The Standard harness lets the model carry forward only the notes it chooses to keep. ${lab.model} ran at ${c.effort} effort.`));
+        cellNotes.push(add(`ARC-AGI-3 Standard harness: a harness is the setup a model runs inside during a test. The Standard harness lets the model carry forward only the notes it chooses to keep.${c.effort ? ` ${lab.model} ran at ${c.effort} effort.` : ''}`));
         if (c.altSetup) {
           const a = c.altSetup;
           cellNotes.push(add(`Special setup for ${lab.model}: ${a.value} with the ${a.setup}${a.effort ? ` (${a.effort} effort)` : ''}, which keeps the model's hidden reasoning between steps.`, a.labClaim));
