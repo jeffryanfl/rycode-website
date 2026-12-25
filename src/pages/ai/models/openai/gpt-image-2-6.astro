@@ -1,0 +1,29 @@
+---
+import Layout from '../../../../layouts/Layout.astro';
+import ModelFacts from '../../../../components/ModelFacts.astro';
+import '../../../../styles/ai.css';
+---
+
+<Layout
+  title="GPT-Image-2.6 - A.I. - Rycode"
+  description="GPT-Image-2.6 Sunburst and Flare, OpenAI’s image models, released 4 November 2026: image making and editing, SVG and animated GIF output."
+  variant="ai"
+>
+  <article class="ai-model">
+    <p class="ai-model-kicker">OpenAI · image</p>
+    <h1 class="ai-model-title">GPT-Image-2.6</h1>
+    <p class="ai-model-dek">GPT-Image-2.6 is OpenAI’s current image model, released on the API on 4 November 2026 in two versions [1]. Sunburst is for detailed pictures and editing. Flare is for quick drafts [2].</p>
+    <hr class="ai-model-rule" />
+    <ModelFacts />
+    <h2 class="ai-model-section">What it does</h2>
+    <p>It makes and edits images from text and pictures you give it. New in this version: a setting for how complex the picture should be, SVG files (drawings that stay sharp at any size), and animated GIFs [1].</p>
+    <h2 class="ai-model-section">Access and pricing</h2>
+    <p>Both versions cost the same: $8 per million image tokens in, $30 per million image tokens out, and $5 per million text tokens in [3]. The API ids are <code>gpt-image-2.6-sunburst</code> and <code>gpt-image-2.6-flare</code>.</p>
+    <h2 class="ai-model-section">Sources</h2>
+    <ol class="ai-model-sources">
+      <li><a href="https://developers.openai.com/api/docs/changelog">API changelog</a> (OpenAI, entry of 4 Nov 2026)</li>
+      <li><a href="https://developers.openai.com/api/docs/models">All models</a> (OpenAI, checked 25 Dec 2026)</li>
+      <li><a href="https://developers.openai.com/api/docs/pricing">Pricing</a> (OpenAI, checked 25 Dec 2026)</li>
+    </ol>
+  </article>
+</Layout>

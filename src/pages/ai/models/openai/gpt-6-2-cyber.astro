@@ -1,0 +1,31 @@
+---
+import Layout from '../../../../layouts/Layout.astro';
+import ModelFacts from '../../../../components/ModelFacts.astro';
+import '../../../../styles/ai.css';
+---
+
+<Layout
+  title="GPT-6.2 Cyber - A.I. - Rycode"
+  description="GPT-6.2 Cyber, OpenAI’s model for authorized security research, released 21 December 2026 to approved Daybreak Red customers."
+  variant="ai"
+>
+  <article class="ai-model">
+    <p class="ai-model-kicker">OpenAI · limited access</p>
+    <h1 class="ai-model-title">GPT-6.2 Cyber</h1>
+    <p class="ai-model-dek">GPT-6.2 Cyber is OpenAI’s reasoning model for authorized security research, on the API since 21 December 2026 [1][2]. It looks for weaknesses in code and compiled programs, then checks the fixes [1]. The one before it is <a href="/ai/models/openai/gpt-6-cyber/">GPT-6 Cyber</a>, which is still offered.</p>
+    <hr class="ai-model-rule" />
+    <ModelFacts />
+    <h2 class="ai-model-section">Who can use it</h2>
+    <p>An organization needs Daybreak Red, OpenAI’s access program for security work, plus approval for this model [1].</p>
+    <h2 class="ai-model-section">What it takes in</h2>
+    <p>It reads and writes text only. The context window is 1,050,000 tokens, and it can write up to 128,000 tokens [1].</p>
+    <h2 class="ai-model-section">Access and pricing</h2>
+    <p>It costs $40 per million input tokens, $2 per million cached input tokens, and $200 per million output tokens. Above 272,000 input tokens, that rises to $80 and $300 [1]. GPT-6 Cyber costs half as much, at $20 and $100 [3]. The API id is <code>gpt-6.2-cyber</code>.</p>
+    <h2 class="ai-model-section">Sources</h2>
+    <ol class="ai-model-sources">
+      <li><a href="https://developers.openai.com/api/docs/models/gpt-6.2-cyber">GPT-6.2 Cyber</a> (OpenAI, checked 25 Dec 2026)</li>
+      <li><a href="https://developers.openai.com/api/docs/changelog">API changelog</a> (OpenAI, entry of 21 Dec 2026)</li>
+      <li><a href="https://developers.openai.com/api/docs/pricing">Pricing</a> (OpenAI, checked 25 Dec 2026)</li>
+    </ol>
+  </article>
+</Layout>

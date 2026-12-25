@@ -562,7 +562,7 @@
   {
     "href": "/ai/agents/claude-duet/",
     "title": "Claude Duet",
-    "description": "Anthropic's always-on personal agent on a cloud virtual machine for US Claude Pro and Max.",
+    "description": "Anthropic's always-on personal agent on its own cloud computer, for Claude Pro, Max, Ultra, and Team.",
     "date": "2026-10-22",
     "section": "ai",
     "series": "ai-agents",
@@ -759,7 +759,7 @@
   {
     "href": "/ai/ai-regulation/",
     "title": "AI regulation - A.I.",
-    "description": "Where AI rules stand: the EU AI Act, enforced from 2 August 2026, and what it asks of model makers and apps.",
+    "description": "Where AI rules stand: the EU AI Act and its new dates, state laws in California, Colorado, and New York, and the US chip export bill.",
     "date": "2026-10-13",
     "section": "ai",
     "series": "ai-dive",
@@ -775,7 +775,7 @@
   {
     "href": "/ai/hardware/ai-clouds/",
     "title": "AI cloud providers - Hardware",
-    "description": "AI clouds rent GPUs by the hour to labs and companies. CoreWeave and Nebius, with figures from their Q2 2026 results.",
+    "description": "AI clouds rent GPUs by the hour to labs and companies. CoreWeave and Nebius, with figures from their Q3 2026 results.",
     "date": "2026-10-13",
     "section": "ai",
     "series": "ai-hardware",
@@ -2525,5 +2525,185 @@
     ],
     "file": "src/pages/ai/next-token-engine.astro",
     "slug": "ai-next-token-engine"
+  },
+  {
+    "href": "/ai/models/more-labs/qwen4-max/",
+    "title": "Qwen4-Max",
+    "description": "Alibaba's most capable Qwen model, hosted only.",
+    "date": "2026-11-16",
+    "section": "ai",
+    "series": "ai-more-labs",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/more-labs/",
+        "label": "More labs"
+      }
+    ],
+    "file": "src/pages/ai/models/more-labs/qwen4-max.astro",
+    "slug": "ai-models-more-labs-qwen4-max"
+  },
+  {
+    "href": "/ai/models/more-labs/step-5/",
+    "title": "Step 5",
+    "description": "StepFun's current reasoning model.",
+    "date": "2026-11-30",
+    "section": "ai",
+    "series": "ai-more-labs",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/more-labs/",
+        "label": "More labs"
+      }
+    ],
+    "file": "src/pages/ai/models/more-labs/step-5.astro",
+    "slug": "ai-models-more-labs-step-5"
+  },
+  {
+    "href": "/ai/models/more-labs/kimi-k3-2-flash/",
+    "title": "Kimi K3.2 Flash",
+    "description": "Moonshot's lower-cost Kimi model.",
+    "date": "2026-12-21",
+    "section": "ai",
+    "series": "ai-more-labs",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/more-labs/",
+        "label": "More labs"
+      }
+    ],
+    "file": "src/pages/ai/models/more-labs/kimi-k3-2-flash.astro",
+    "slug": "ai-models-more-labs-kimi-k3-2-flash"
+  },
+  {
+    "href": "/ai/models/more-labs/inkling-2-small/",
+    "title": "Inkling 2 Small",
+    "description": "Open-weight model from Thinking Machines Lab.",
+    "date": "2026-11-05",
+    "section": "ai",
+    "series": "ai-more-labs",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/more-labs/",
+        "label": "More labs"
+      }
+    ],
+    "file": "src/pages/ai/models/more-labs/inkling-2-small.astro",
+    "slug": "ai-models-more-labs-inkling-2-small"
+  },
+  {
+    "href": "/ai/models/more-labs/inkling-2-mini/",
+    "title": "Inkling 2 Mini",
+    "description": "Small open-weight model that runs on a Mac.",
+    "date": "2026-11-20",
+    "section": "ai",
+    "series": "ai-more-labs",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/more-labs/",
+        "label": "More labs"
+      }
+    ],
+    "file": "src/pages/ai/models/more-labs/inkling-2-mini.astro",
+    "slug": "ai-models-more-labs-inkling-2-mini"
+  },
+  {
+    "href": "/ai/models/meta/muse/ember/",
+    "title": "Muse Ember 1.1",
+    "description": "Low-cost Muse model for repeated work.",
+    "date": "2026-12-08",
+    "section": "ai",
+    "series": "ai-meta-muse",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/meta/muse/",
+        "label": "Muse"
+      }
+    ],
+    "file": "src/pages/ai/models/meta/muse/ember.astro",
+    "slug": "ai-models-meta-muse-ember"
+  },
+  {
+    "href": "/ai/models/openai/gpt-6-2-cyber/",
+    "title": "GPT-6.2 Cyber",
+    "description": "Security research model, Daybreak Red only.",
+    "date": "2026-12-21",
+    "section": "ai",
+    "series": "ai-openai",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/openai/",
+        "label": "OpenAI"
+      }
+    ],
+    "file": "src/pages/ai/models/openai/gpt-6-2-cyber.astro",
+    "slug": "ai-models-openai-gpt-6-2-cyber"
+  },
+  {
+    "href": "/ai/models/openai/gpt-image-2-6/",
+    "title": "GPT-Image-2.6",
+    "description": "OpenAI image model, in two versions.",
+    "date": "2026-11-04",
+    "section": "ai",
+    "series": "ai-openai",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/openai/",
+        "label": "OpenAI"
+      }
+    ],
+    "file": "src/pages/ai/models/openai/gpt-image-2-6.astro",
+    "slug": "ai-models-openai-gpt-image-2-6"
+  },
+  {
+    "href": "/ai/models/openai/gpt-live-1-2/",
+    "title": "GPT-Live-1.2",
+    "description": "Voice model that can also see live video.",
+    "date": "2026-12-18",
+    "section": "ai",
+    "series": "ai-openai",
+    "crumbs": [
+      {
+        "href": "/ai/",
+        "label": "A.I."
+      },
+      {
+        "href": "/ai/models/openai/",
+        "label": "OpenAI"
+      }
+    ],
+    "file": "src/pages/ai/models/openai/gpt-live-1-2.astro",
+    "slug": "ai-models-openai-gpt-live-1-2"
   }
 ]

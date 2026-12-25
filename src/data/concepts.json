@@ -25,7 +25,9 @@
         "/ai/models/meta/muse/glimmer-1-5/",
         "/ai/models/more-labs/mistral-5-flash/",
         "/ai/models/more-labs/mistral-5-nano/",
-        "/ai/models/more-labs/amazon-ergo/"
+        "/ai/models/more-labs/amazon-ergo/",
+        "/ai/models/more-labs/inkling-2-small/",
+        "/ai/models/more-labs/inkling-2-mini/"
       ],
       "links": [
         "frontier-pricing",
@@ -69,7 +71,11 @@
         "/ai/models/more-labs/mistral-5-flash/",
         "/ai/models/more-labs/mistral-5-nano/",
         "/ai/models/more-labs/amazon-ergo/",
-        "/ai/models/meta/muse/realtime-voice/"
+        "/ai/models/meta/muse/realtime-voice/",
+        "/ai/models/more-labs/qwen4-max/",
+        "/ai/models/more-labs/step-5/",
+        "/ai/models/more-labs/kimi-k3-2-flash/",
+        "/ai/models/meta/muse/ember/"
       ],
       "links": [
         "open-weights",
@@ -118,7 +124,8 @@
         "/ai/ai-regulation/",
         "/ai/models/anthropic/claude-fable-5-2/",
         "/ai/models/anthropic/claude-mythos-5-2/",
-        "/ai/models/reflection/beam-2-0-base/"
+        "/ai/models/reflection/beam-2-0-base/",
+        "/ai/models/openai/gpt-6-2-cyber/"
       ],
       "links": [
         "agent-swarms",
@@ -383,7 +390,16 @@
         "/ai/models/meta/muse/video-2/",
         "/ai/models/more-labs/mistral-5-flash/",
         "/ai/models/more-labs/mistral-5-nano/",
-        "/ai/models/more-labs/amazon-ergo/"
+        "/ai/models/more-labs/amazon-ergo/",
+        "/ai/models/more-labs/qwen4-max/",
+        "/ai/models/more-labs/step-5/",
+        "/ai/models/more-labs/kimi-k3-2-flash/",
+        "/ai/models/more-labs/inkling-2-small/",
+        "/ai/models/more-labs/inkling-2-mini/",
+        "/ai/models/meta/muse/ember/",
+        "/ai/models/openai/gpt-6-2-cyber/",
+        "/ai/models/openai/gpt-image-2-6/",
+        "/ai/models/openai/gpt-live-1-2/"
       ],
       "links": [
         "open-weights",

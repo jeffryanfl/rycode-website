@@ -1,0 +1,29 @@
+---
+import Layout from '../../../../layouts/Layout.astro';
+import ModelFacts from '../../../../components/ModelFacts.astro';
+import '../../../../styles/ai.css';
+---
+
+<Layout
+  title="Kimi K3.2 Flash - A.I. - Rycode"
+  description="Kimi K3.2 Flash, Moonshot’s lower-cost Kimi model, released 21 December 2026: 1M context, $0.30 in and $1.20 out."
+  variant="ai"
+>
+  <article class="ai-model">
+    <p class="ai-model-kicker">More labs</p>
+    <h1 class="ai-model-title">Kimi K3.2 Flash</h1>
+    <p class="ai-model-dek">Kimi K3.2 Flash is Moonshot AI’s lower-cost Kimi model, released 21 December 2026 [1]. The larger one is <a href="/ai/models/open-weight/kimi-k3-1-pro/">Kimi K3.1 Pro</a>.</p>
+    <hr class="ai-model-rule" />
+    <ModelFacts />
+    <h2 class="ai-model-section">What it takes in</h2>
+    <p>It reads text and images, writes text, and has a context window of one million tokens [1].</p>
+    <h2 class="ai-model-section">Access and pricing</h2>
+    <p>Artificial Analysis lists $0.30 per million input tokens and $1.20 per million output tokens [1]. Kimi K3.1 Pro costs $2 and $10.</p>
+    <h2 class="ai-model-section">Benchmarking</h2>
+    <p>Artificial Analysis scores it 44 on its Intelligence Index at max effort, fetched 25 December 2026 [1]. That is one point above the larger Kimi K3.1 Pro on the same page.</p>
+    <h2 class="ai-model-section">Sources</h2>
+    <ol class="ai-model-sources">
+      <li><a href="https://artificialanalysis.ai/models/kimi-k3-2-flash">Kimi K3.2 Flash (Max)</a> (Artificial Analysis, checked 25 Dec 2026)</li>
+    </ol>
+  </article>
+</Layout>

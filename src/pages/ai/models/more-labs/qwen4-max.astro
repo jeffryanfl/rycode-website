@@ -1,0 +1,31 @@
+---
+import Layout from '../../../../layouts/Layout.astro';
+import ModelFacts from '../../../../components/ModelFacts.astro';
+import '../../../../styles/ai.css';
+---
+
+<Layout
+  title="Qwen4-Max - A.I. - Rycode"
+  description="Qwen4-Max, Alibaba’s most capable Qwen model, released 16 November 2026: 2.4 trillion parameters, 71 billion active, 1M context."
+  variant="ai"
+>
+  <article class="ai-model">
+    <p class="ai-model-kicker">More labs</p>
+    <h1 class="ai-model-title">Qwen4-Max</h1>
+    <p class="ai-model-dek">Qwen4-Max is what Alibaba calls “the most capable model in the Qwen family to date,” released 16 November 2026 [1]. It follows <a href="/ai/models/open-weight/qwen/">Qwen3.8 Max</a>. Alibaba runs it as a hosted model; the smaller <a href="/ai/models/open-weight/qwen4-35b-a3b/">Qwen4-35B-A3B</a> is the one you can download.</p>
+    <hr class="ai-model-rule" />
+    <ModelFacts />
+    <h2 class="ai-model-section">How it is built</h2>
+    <p>It has 2.4 trillion parameters in total and uses 71 billion for each token [1]. This is a mixture-of-experts design: the model is split into many parts, and only a few work on any one word piece. Alibaba says that is 25% fewer active parameters than Qwen3.8-Max at the same total size [1].</p>
+    <p>It takes images as well as text and reads up to one million tokens at once [1]. Artificial Analysis also lists video input [2].</p>
+    <h2 class="ai-model-section">Access and pricing</h2>
+    <p>It is on QwenCloud, through the API and the Token Plan [1]. Artificial Analysis lists $1.50 per million input tokens and $4.50 per million output tokens [2]. Alibaba prices cached input at $0.075 per million [1].</p>
+    <h2 class="ai-model-section">Benchmarking</h2>
+    <p>Artificial Analysis scores it 39 on its Intelligence Index, fetched 25 December 2026 [2]. Alibaba says it beats Qwen3.8-Max on Work360, Alibaba’s own test, with 35% fewer tokens and about 60% lower cost per task [1]. That is a company claim.</p>
+    <h2 class="ai-model-section">Sources</h2>
+    <ol class="ai-model-sources">
+      <li><a href="https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max">Alibaba Unveils Qwen4-Max</a> (Alibaba Cloud, 16 Nov 2026)</li>
+      <li><a href="https://artificialanalysis.ai/models/qwen4-max">Qwen4 Max</a> (Artificial Analysis, checked 25 Dec 2026)</li>
+    </ol>
+  </article>
+</Layout>

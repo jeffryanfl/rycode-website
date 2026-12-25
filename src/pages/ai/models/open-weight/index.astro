@@ -8,13 +8,13 @@ const rows = [
     href: '/ai/models/open-weight/minimax-m4/',
     title: 'MiniMax M4',
     dek: 'MiniMax. 2.74T / 66B active, API live from 3 Dec 2026; weights promised.',
-    meta: ['1M · $0.80/$3.10 · AA max 43'],
+    meta: ['1M · $0.80/$3.10'],
   },
   {
     href: '/ai/models/open-weight/glm-5-4/',
     title: 'GLM-5.4',
     dek: 'Z.ai Loop Transformer flagship. API live; weights on Hugging Face.',
-    meta: ['1M · $1.40/$4.40 · AA max 37'],
+    meta: ['1M · $1.40/$4.40'],
   },
   {
     href: '/ai/models/open-weight/qwen4-35b-a3b/',
@@ -26,43 +26,43 @@ const rows = [
     href: '/ai/models/open-weight/kimi-k3-1-pro/',
     title: 'Kimi K3.1 Pro',
     dek: 'Moonshot. 2.8T parameters, 104B active. Weights out 4 Nov 2026.',
-    meta: ['1M · $2/$10 · AA 43'],
+    meta: ['1M · $2/$10'],
   },
   {
     href: '/ai/models/open-weight/mimo/',
     title: 'MiMo-V2.6-Pro',
-    dek: 'Xiaomi. Downloadable weights near the closed frontier.',
-    meta: ['AA Index 46'],
+    dek: 'Xiaomi. Open weights, MIT license, released 22 Sep 2026.',
+    meta: ['1.02T total · 42B active · 1M'],
   },
   {
     href: '/ai/models/open-weight/glm-5-3/',
     title: 'GLM-5.3',
     dek: 'Earlier Z.ai line. Z.ai now recommends GLM-5.4 on the API.',
-    meta: ['AA Index 45'],
+    meta: ['Archived'],
   },
   {
     href: '/ai/models/open-weight/qwen/',
     title: 'Qwen3.8 Max',
-    dek: 'Alibaba. Open checkpoint noted beside the Max SKU.',
-    meta: ['AA Index 45'],
+    dek: 'Alibaba. Earlier hosted model, with an open version beside it.',
+    meta: ['Archived'],
   },
   {
     href: '/ai/models/open-weight/step-5/',
     title: 'Step 5 Preview',
     dek: 'StepFun. API live. Open weights on Hugging Face (checked 17 Oct 2026).',
-    meta: ['Stub · AA Index 44'],
+    meta: ['600B total · 27B active · 1M'],
   },
   {
     href: '/ai/models/open-weight/kimi-k3/',
     title: 'Kimi K3',
     dek: 'Moonshot. Max effort on the AA Index.',
-    meta: ['AA Index 44'],
+    meta: ['Archived'],
   },
   {
     href: '/ai/models/open-weight/beam/',
     title: 'Beam 1.0',
     dek: 'Reflection. First model. Apache 2.0, released 16 Oct 2026.',
-    meta: ['#2 US open weight (AA)¹'],
+    meta: ['Apache 2.0'],
   },
 ];
 ---
@@ -79,7 +79,5 @@ const rows = [
 
   <LabTable rows={rows} />
 
-  <p class="ai-lab-note">AA Index is an independent composite, not a lab announce score. Rows marked "older index" use figures from September and October 2026. Effort labels matter when you compare rows.</p>
-  <p class="ai-lab-note">¹ Beam was added on 16 Oct 2026, after the 22 Sep snapshot. AA scores it 30 on its Intelligence Index v4.3 (the version named on AA's Beam page) and ranks it second among US open-weight models (<a href="https://artificialanalysis.ai/articles/reflection-beam">AA, 16 Oct 2026</a>). That version does not compare with the current v5.1 scores.</p>
-  <p class="ai-lab-note">Kimi K3.1 Pro was added on 23 Oct 2026. AA scores it 43 on its Intelligence Index v5.1 (<a href="https://artificialanalysis.ai/models/kimi-k3-1-pro">AA model page</a>, fetched 21 Dec 2026). Moonshot released the full weights on 4 Nov 2026. Kimi K3 is in the <a href="/ai/models/archive/">archive</a>.</p>
+  <p class="ai-lab-note">The AA score is one independent score across many tests, not a company's own number. A score marked "older index" was taken before the current version and does not compare with the rest. Moonshot released the full Kimi K3.1 Pro weights on 4 Nov 2026.</p>
 </Layout>

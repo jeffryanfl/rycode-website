@@ -6,17 +6,17 @@
       "name": "Claude Duet",
       "maker": "Anthropic",
       "makerShort": "Anthropic",
-      "statusChip": "Waitlist",
-      "doorLine": "Always-on agent on a cloud VM for Pro and Max.",
-      "dek": "Anthropic's always-on personal agent on a cloud virtual machine, included with US Claude Pro and Max during the research preview.",
+      "statusChip": "Live",
+      "doorLine": "Always-on agent on a cloud computer for Pro, Max, Ultra, and Team.",
+      "dek": "Anthropic's always-on personal agent on its own cloud computer, included with Claude Pro, Max, Ultra, and Team plans in supported countries.",
       "cardLine": "Morning briefs, background checks, and admin work through connectors and a cloud browser.",
-      "lastChecked": "22 Oct 2026",
-      "updated": "22 Oct 2026",
+      "lastChecked": "25 Dec 2026",
+      "updated": "25 Dec 2026",
       "compare": {
-        "underlyingModels": "Claude Opus 5.6 (fixed)",
-        "modalities": "In: text, voice messages. Out: text, files",
-        "whereRuns": "iOS, Android, claude.ai; cloud VM",
-        "price": "US Pro and Max, no extra cost in preview"
+        "underlyingModels": "You choose in Settings (Pro, Max, Ultra); designed around Claude Opus 5.5",
+        "modalities": "In: text, voice, files. Out: text, files",
+        "whereRuns": "iPhone, Android, Mac, claude.ai/duet; cloud computer",
+        "price": "Pro, Max, Ultra, and Team, no extra cost"
       },
       "specRows": [
         {
@@ -32,11 +32,11 @@
           "label": "Status and access",
           "parts": [
             {
-              "text": "Research preview opened 21 Oct 2026 by waitlist.",
+              "text": "Out of research preview since 10 Dec 2026, with no waitlist.",
               "sourceKey": "D1"
             },
             {
-              "text": " Access opens in waves; features can change during the preview.",
+              "text": " Works where your paid plan is billed in one of 153 countries. The UK, Switzerland, and the EEA are not included yet and have a waitlist. Enterprise is a private beta on request. The Free plan does not include it.",
               "sourceKey": "D2"
             }
           ]
@@ -45,11 +45,7 @@
           "label": "Price",
           "parts": [
             {
-              "text": "Included in US Claude Pro and Max at no extra cost during the preview. Not on Team or Enterprise yet; Anthropic plans to bring it to those plans later.",
-              "sourceKey": "D2"
-            },
-            {
-              "text": " Dollar prices for Pro and Max are not listed on these pages.",
+              "text": "Included in Pro, Max, Ultra, and Team at no additional cost. It uses the same plan limits as the rest of Claude.",
               "sourceKey": "D2"
             }
           ]
@@ -58,7 +54,11 @@
           "label": "Underlying models",
           "parts": [
             {
-              "text": "Claude Opus 5.6 for all work. You cannot choose a model; Duet decides how much effort a job needs.",
+              "text": "Designed around Claude Opus 5.5.",
+              "sourceKey": "D1"
+            },
+            {
+              "text": " On Pro, Max, and Ultra you can choose a model and effort level in Settings; on Team and Enterprise, only if the organization allows it. The choice covers chat and tasks you start. Briefs, check-ins, and scheduled tasks use Duet's defaults. Claude Fable is on Max, Ultra, and most Team Premium seats.",
               "sourceKey": "D2"
             }
           ]
@@ -67,16 +67,11 @@
           "label": "Modalities in",
           "parts": [
             {
-              "text": "Typed text and recorded voice messages.",
+              "text": "Typed text, recorded voice messages, and files you attach.",
               "sourceKey": "D2"
             },
             {
-              "text": " Every says there is no real voice mode yet, just transcription.",
-              "sourceKey": "D4",
-              "tag": "reported"
-            },
-            {
-              "text": " Image or video input is not described on Anthropic's Duet pages.",
+              "text": " Voice calls that edit an open page, deck, or doc are in beta.",
               "sourceKey": "D2"
             }
           ]
@@ -89,16 +84,12 @@
               "sourceKey": "D1"
             },
             {
-              "text": " Files you can review and edit: research briefs, financial models, slide decks, dashboards, and web apps.",
+              "text": " Files you can review and edit: research briefs, financial models, slide decks, and dashboards.",
               "sourceKey": "D2"
             },
             {
-              "text": " Image or video output is not described on these pages.",
-              "sourceKey": "D2"
-            },
-            {
-              "text": " You cannot watch or take over its browser.",
-              "sourceKey": "D2"
+              "text": " You can watch its browser as it works and take over.",
+              "sourceKey": "D1"
             }
           ]
         },
@@ -106,20 +97,12 @@
           "label": "Where it runs",
           "parts": [
             {
-              "text": "Standalone app on iOS and Android, plus claude.ai. Works from its own cloud virtual machine with its own browser.",
-              "sourceKey": "D1"
-            },
-            {
-              "text": " Separate from the main Claude app for now.",
-              "sourceKey": "D1"
-            },
-            {
-              "text": " It cannot see files on your computer.",
+              "text": "Apps for iPhone, Android, and Mac, plus claude.ai/duet. It works on its own cloud computer with its own browser, so it keeps going after you close the app.",
               "sourceKey": "D2"
             },
             {
-              "text": " A desktop app is not listed on these pages.",
-              "sourceKey": "D1"
+              "text": " It cannot see files on your computer unless you attach them. The Mac app can also open files, use apps, and read folders you allow.",
+              "sourceKey": "D2"
             }
           ]
         },
@@ -131,7 +114,7 @@
               "sourceKey": "D1"
             },
             {
-              "text": " Morning brief once each morning; checks at set intervals.",
+              "text": " Morning brief once each morning.",
               "sourceKey": "D2"
             },
             {
@@ -140,19 +123,11 @@
               "tag": "claim"
             },
             {
-              "text": " Uses the plan's five-hour session and weekly limits at the same rate as chat; background checks count.",
-              "sourceKey": "D2"
-            },
-            {
-              "text": " One full reset of both limits on admission, usable until 30 Nov 2026.",
+              "text": " Background work such as briefs and check-ins counts toward the weekly limit, not the five-hour limit.",
               "sourceKey": "D2"
             },
             {
               "text": " One main thread plus separate channels that share memory.",
-              "sourceKey": "D2"
-            },
-            {
-              "text": " Context window size, memory size, and task-count limits are not listed on these pages.",
               "sourceKey": "D2"
             }
           ]
@@ -160,7 +135,7 @@
       ],
       "sections": {
         "capabilities": {
-          "lead": "What Anthropic says Duet can do during the research preview.",
+          "lead": "What Anthropic says Duet can do.",
           "bullets": [
             [
               {
@@ -240,7 +215,13 @@
             ],
             [
               {
-                "text": "Partner services: Stripe, Link, and Shop Pay. Link and Shop Pay are Duet-only for now. Slack works with limits. Microsoft 365 is not available yet.",
+                "text": "Partner services: Stripe, Link, and Shop Pay. Link works in the US, Brazil, Canada, Japan, Mexico, and Singapore; Shop Pay works in the US. Both are on Pro, Max, and Ultra only. Slack works with limits.",
+                "sourceKey": "D2"
+              }
+            ],
+            [
+              {
+                "text": "Can also start or message your Claude Code sessions, Cowork tasks, and projects. It is designed to ask before it messages one, unless you choose to always allow it.",
                 "sourceKey": "D2"
               }
             ]
@@ -251,8 +232,14 @@
           "bullets": [
             [
               {
-                "text": "Before it sends a message, makes a payment, signs a document, or deletes anything, it shows you exactly what it will do and waits for approval.",
-                "sourceKey": "D1"
+                "text": "Before important actions, such as sending an email or making a payment, it shows you what it is about to do and waits for approval.",
+                "sourceKey": "D2"
+              }
+            ],
+            [
+              {
+                "text": "Choose \"Allow once\" for a single action, or set a standing rule for steps it can take without asking. It still asks before higher-risk actions and before any payment. Small changes, such as saving a draft, may happen without asking.",
+                "sourceKey": "D2"
               }
             ],
             [
@@ -317,7 +304,7 @@
             ],
             [
               {
-                "text": "Disconnecting an app keeps memory of past info. Past-chat search can be turned off in Settings > Memory.",
+                "text": "Disconnecting an app stops new access, but information it already read can stay in chats, tasks, and memory. Past-chat search can be turned off in Settings.",
                 "sourceKey": "D2"
               }
             ],
@@ -340,7 +327,7 @@
             ],
             [
               {
-                "text": "Doesn't make phone calls or text other people. Can read your Claude work but can't change it. Can't show its browser.",
+                "text": "Doesn't make phone calls or text other people. With your approval it can send email from accounts you connected.",
                 "sourceKey": "D2"
               }
             ],
@@ -348,6 +335,12 @@
               {
                 "text": "Personal errands, such as booking tickets, are weaker. Bigger tasks use more of your plan limits.",
                 "sourceKey": "D1"
+              }
+            ],
+            [
+              {
+                "text": "When you reach a usage limit, the morning brief and check-ins pause until it resets.",
+                "sourceKey": "D2"
               }
             ]
           ]
@@ -363,7 +356,7 @@
             ],
             [
               {
-                "text": "When a site asks for a password, you type it into a separate form on your device, and the form sends it straight to the browser.",
+                "text": "When a site asks for a password, you type it into a separate form on your device, and the form sends it straight to the browser. You can save the login so Duet can use it again.",
                 "sourceKey": "D2"
               }
             ],
@@ -386,25 +379,13 @@
           "bullets": [
             [
               {
-                "text": "Team and Enterprise plans later.",
+                "text": "The UK, Switzerland, and the EEA. Anthropic says it is working to bring Duet there.",
                 "sourceKey": "D2"
               }
             ],
             [
               {
-                "text": "Signing in with 1Password logins.",
-                "sourceKey": "D1"
-              }
-            ],
-            [
-              {
-                "text": "A richer Shopify visual editor: coming soon.",
-                "sourceKey": "D1"
-              }
-            ],
-            [
-              {
-                "text": "More safety details in the coming days.",
+                "text": "A richer Shopify visual editor.",
                 "sourceKey": "D1"
               }
             ]
@@ -431,6 +412,10 @@
       ],
       "updates": [
         {
+          "date": "10 Dec 2026",
+          "text": "Out of research preview. Included in Pro, Max, Ultra, and Team, with no waitlist."
+        },
+        {
           "date": "21 Oct 2026",
           "text": "Research preview and waitlist opened for US Claude Pro and Max subscribers."
         }
@@ -441,12 +426,12 @@
       "name": "Muse",
       "maker": "Meta (Meta Superintelligence Labs)",
       "makerShort": "Meta",
-      "statusChip": "Rolling out",
+      "statusChip": "Live",
       "doorLine": "Personal agent in a secure VM; free tier plus paid plans.",
-      "dek": "Meta's personal agent in an isolated cloud virtual machine, rolling out in the US with optional paid token plans.",
+      "dek": "Meta's personal agent in an isolated cloud virtual machine, free to use in the US and the EU, with optional paid plans.",
       "cardLine": "Email, travel, forms, and long-term goals with connectors and a browser you can watch.",
-      "lastChecked": "22 Oct 2026",
-      "updated": "22 Oct 2026",
+      "lastChecked": "25 Dec 2026",
+      "updated": "25 Dec 2026",
       "compare": {
         "underlyingModels": "Muse Spark family (1.3 in safety post)",
         "modalities": "In: text, files. Out: text, docs, images, podcasts",
@@ -467,12 +452,12 @@
           "label": "Status and access",
           "parts": [
             {
-              "text": "Introduced 8 Sep 2026, rolling out in the US.",
+              "text": "Introduced in the US on 8 Sep 2026.",
               "sourceKey": "M1"
             },
             {
-              "text": " Muse and its subscriptions are in limited testing and aren't available in all locations yet.",
-              "sourceKey": "M5"
+              "text": " In the EU since 7 Dec 2026, for anyone 18 and over, on iOS, Android, and muse.ai.",
+              "sourceKey": "M13"
             }
           ]
         },
@@ -902,9 +887,19 @@
           "key": "M12",
           "label": "WIRED, Meta's Muse Is Better at Surveilling Than Helping Me",
           "url": "https://www.wired.com/story/metas-muse-is-better-at-surveilling-than-helping-me/"
+        },
+        {
+          "key": "M13",
+          "label": "Meta Newsroom, Meet Muse: Now in the EU",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "primary": true
         }
       ],
       "updates": [
+        {
+          "date": "7 Dec 2026",
+          "text": "Launches in the EU."
+        },
         {
           "date": "30 Sep 2026",
           "text": "Newsroom post updated."
@@ -921,16 +916,16 @@
       "maker": "OpenAI",
       "makerShort": "OpenAI",
       "statusChip": "Live",
-      "doorLine": "Always-on ChatGPT agent with its own cloud computer.",
-      "dek": "OpenAI's always-on personal agent inside ChatGPT, powered by GPT-6 Astra, with its own cloud computer and browser.",
+      "doorLine": "Always-on ChatGPT agent with its own cloud computer, on Plus, Pro, and Business.",
+      "dek": "OpenAI's always-on personal agent inside ChatGPT, with its own cloud computer and browser, included with Plus, Pro, and Business plans.",
       "cardLine": "Software, creative, and ops work with plugins, optional use of your PC, and voice calls.",
-      "lastChecked": "30 Oct 2026",
-      "updated": "30 Oct 2026",
+      "lastChecked": "25 Dec 2026",
+      "updated": "25 Dec 2026",
       "compare": {
-        "underlyingModels": "GPT-6 Astra",
+        "underlyingModels": "GPT-6 Astra and GPT-6.1 Terra",
         "modalities": "In: text, voice, files. Out: text, docs, code, video",
-        "whereRuns": "ChatGPT apps, Slack, Teams, texting (US Pro beta); cloud PC",
-        "price": "Pro (~$100 reported), Business Premium, Enterprise"
+        "whereRuns": "ChatGPT apps, Slack, Teams, email; texting beta (US, Canada, Mexico Pro); cloud PC",
+        "price": "Included with Plus, Pro, and Business"
       },
       "specRows": [
         {
@@ -946,11 +941,11 @@
           "label": "Status and access",
           "parts": [
             {
-              "text": "Announced and rolling out 29 Sep 2026.",
-              "sourceKey": "O1"
+              "text": "Announced 29 Sep 2026. On Plus since 2 Dec 2026, for users 18 and older, including the EEA, the UK, and Switzerland.",
+              "sourceKey": "O2"
             },
             {
-              "text": " Gradual rollout; access may take several days. Enterprise is a beta, off by default.",
+              "text": " Also on Business Standard and Premium seats, and generally available to eligible Enterprise, Edu, and Healthcare workspaces.",
               "sourceKey": "O2"
             }
           ]
@@ -959,17 +954,12 @@
           "label": "Price",
           "parts": [
             {
-              "text": "OpenAI lists Pro (18+ outside the EEA, Switzerland, and the UK), Business Premium, and Enterprise, Edu, and Healthcare when an admin enables it. Plus is not listed on these pages.",
+              "text": "Included with ChatGPT Plus, Pro, and Business. Tasks a dot starts in ChatGPT Work or Codex count toward your limits for those tools.",
               "sourceKey": "O2"
             },
             {
-              "text": " First dot included at no extra cost with an allowance for deeper work in the first month.",
-              "sourceKey": "O1"
-            },
-            {
-              "text": " Pro costs $100/month.",
-              "sourceKey": "O8",
-              "tag": "reported"
+              "text": " Enterprise pays no fee through 13 Jan 2027; billing starts 14 Jan 2027.",
+              "sourceKey": "O2"
             }
           ]
         },
@@ -977,7 +967,7 @@
           "label": "Underlying models",
           "parts": [
             {
-              "text": "GPT-6 Astra for all dot work.",
+              "text": "GPT-6 Astra, and since 3 Nov 2026 also GPT-6.1 Terra. A dot can use different models for different parts of its work.",
               "sourceKey": "O1"
             }
           ]
@@ -1041,12 +1031,12 @@
               "sourceKey": "O2"
             },
             {
-              "text": " OpenAI Help (updated 30 Oct 2026) says dots are not supported on mobile web.",
+              "text": " Not supported on mobile web.",
               "sourceKey": "O2"
             },
             {
-              "text": " Texting over iMessage or RCS is rolling out in beta to US Pro users.",
-              "sourceKey": "O9"
+              "text": " Texting over iMessage or RCS is in beta for a limited number of Pro users in the US, Canada, and Mexico.",
+              "sourceKey": "O2"
             },
             {
               "text": " Also on Microsoft Teams.",
@@ -1164,7 +1154,7 @@
             ],
             [
               {
-                "text": "Slack and personal email. It can't have its own standalone email address at launch.",
+                "text": "Slack and personal email. On Plus, Pro, and Business, a dot can also have its own email address; Plus is still rolling out.",
                 "sourceKey": "O2"
               },
               {
@@ -1184,8 +1174,14 @@
             ],
             [
               {
-                "text": "Text messages over iMessage or RCS (US Pro beta). Texts run through Linq, a third-party messaging provider, and share the dot's memory and plugins.",
+                "text": "Text messages over iMessage or RCS (limited Pro beta in the US, Canada, and Mexico). Texts run through Linq, a third-party messaging provider, and share the dot's memory and plugins.",
                 "sourceKey": "O9"
+              }
+            ],
+            [
+              {
+                "text": "Sign in to websites with 1Password on Plus, Pro, and Business. The model does not see the password.",
+                "sourceKey": "O2"
               }
             ]
           ]
@@ -1281,7 +1277,7 @@
           "bullets": [
             [
               {
-                "text": "Not for under-18s; not in the EEA, Switzerland, or UK.",
+                "text": "Not for under-18s. It cannot start a call to you.",
                 "sourceKey": "O2"
               }
             ],
@@ -1334,12 +1330,6 @@
             [
               {
                 "text": "More dots per user; scaling speed or monthly work.",
-                "sourceKey": "O1"
-              }
-            ],
-            [
-              {
-                "text": "Expansion to more users soon.",
                 "sourceKey": "O1"
               }
             ],
@@ -1406,6 +1396,18 @@
         }
       ],
       "updates": [
+        {
+          "date": "14 Dec 2026",
+          "text": "Available on Plus, Pro, and all Business plans worldwide where ChatGPT is supported."
+        },
+        {
+          "date": "2 Dec 2026",
+          "text": "Opens to Plus, and to Pro in the EEA, the UK, and Switzerland."
+        },
+        {
+          "date": "3 Nov 2026",
+          "text": "GPT-6.1 Terra joins GPT-6 Astra as a model behind dots."
+        },
         {
           "date": "28 Oct 2026",
           "text": "Texting beta starts for US Pro users over iMessage or RCS."

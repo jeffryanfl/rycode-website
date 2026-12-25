@@ -1,0 +1,32 @@
+---
+import Layout from '../../../../layouts/Layout.astro';
+import ModelFacts from '../../../../components/ModelFacts.astro';
+import '../../../../styles/ai.css';
+---
+
+<Layout
+  title="Inkling 2 Mini - A.I. - Rycode"
+  description="Inkling 2 Mini, a small open-weight model from Thinking Machines Lab, released 20 November 2026: runs on a Mac with 32 GB of memory."
+  variant="ai"
+>
+  <article class="ai-model">
+    <p class="ai-model-kicker">More labs</p>
+    <h1 class="ai-model-title">Inkling 2 Mini</h1>
+    <p class="ai-model-dek">Inkling 2 Mini is a small open-weight model from Thinking Machines Lab, released 20 November 2026 under the Apache 2.0 license [1]. It can run on your own computer. The bigger one is <a href="/ai/models/more-labs/inkling-2-small/">Inkling 2 Small</a>.</p>
+    <hr class="ai-model-rule" />
+    <ModelFacts />
+    <h2 class="ai-model-section">How it is built</h2>
+    <p>It has 26.4 billion parameters and uses 3.4 billion for each token [1]. It is the lab’s first looped transformer, which means it runs the same layers more than once instead of stacking more of them [1]. It reads text and images and writes text [1].</p>
+    <h2 class="ai-model-section">Running it yourself</h2>
+    <p>The download is about 20 GB. The lab supports an Nvidia DGX Spark, or an Apple silicon Mac with 32 GB of memory or more [1].</p>
+    <h2 class="ai-model-section">Access and pricing</h2>
+    <p>The weights are on Hugging Face, and the Tinker service offers it by API [1]. Artificial Analysis lists $0.15 per million input tokens and $0.50 per million output tokens [2].</p>
+    <h2 class="ai-model-section">Benchmarking</h2>
+    <p>Artificial Analysis scores it 19 on its Intelligence Index, fetched 25 December 2026 [2].</p>
+    <h2 class="ai-model-section">Sources</h2>
+    <ol class="ai-model-sources">
+      <li><a href="https://huggingface.co/thinkingmachines/Inkling-2-Mini">Inkling 2 Mini model card</a> (Thinking Machines Lab, checked 25 Dec 2026)</li>
+      <li><a href="https://artificialanalysis.ai/models/inkling-2-mini">Inkling 2 Mini</a> (Artificial Analysis, checked 25 Dec 2026)</li>
+    </ol>
+  </article>
+</Layout>

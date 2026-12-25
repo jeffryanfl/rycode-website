@@ -12,7 +12,7 @@ import '../../../../../styles/ai.css';
   <article class="ai-model">
     <p class="ai-model-kicker">Meta · Muse</p>
     <h1 class="ai-model-title">Muse Spark</h1>
-    <p class="ai-model-dek">Muse Spark is Meta Superintelligence Labs’ lighter Muse model: a natively multimodal reasoning model for agentic work, coding, and Meta AI. Current developer pages highlight Muse Spark 1.3. It is available through Meta AI products and the Meta Model API (public preview language on Meta pages). Since 12 Oct 2026 Meta’s most capable model to date is <a href="/ai/models/meta/muse/wonder/">Muse Wonder</a>, which builds on Spark. Since 15 Oct 2026 there is also an open-weight version, <a href="/ai/models/meta/muse/spark-open/">Muse Spark Open</a>.</p>
+    <p class="ai-model-dek">Muse Spark is Meta Superintelligence Labs’ lighter Muse model: a natively multimodal reasoning model for agentic work, coding, and Meta AI. Current developer pages highlight Muse Spark 1.3. It is available through Meta AI products and the Meta Model API. Since 12 Oct 2026 Meta’s most capable model to date is <a href="/ai/models/meta/muse/wonder/">Muse Wonder</a>, which builds on Spark. Since 15 Oct 2026 there is also an open-weight version, <a href="/ai/models/meta/muse/spark-open/">Muse Spark Open</a>.</p>
     <hr class="ai-model-rule" />
     <ModelFacts />
     <h2 class="ai-model-section">Training</h2>
@@ -20,7 +20,7 @@ import '../../../../../styles/ai.css';
     <h2 class="ai-model-section">Inference</h2>
     <p>Multimodal perception (video, images, documents on Meta’s Spark product pages). Tool use and agentic workflows. Reasoning modes appear on Meta blogs (for example max / Contemplating language). The Meta Model API is documented in an OpenAI-compatible style (<code>api.meta.ai</code>).</p>
     <h2 class="ai-model-section">Context</h2>
-    <p>Developer Muse Spark materials list a 1M token context for <code>muse-spark-1.3</code> SKUs. Confirm on the live developer model page.</p>
+    <p>Muse Spark 1.3 has a context window of one million tokens.</p>
     <h2 class="ai-model-section">Methods</h2>
     <p>Multimodal reasoning, tool use, visual chain of thought, and multi-agent orchestration are named on the MSL introduce blog. Exact train-time RL recipe is not published on those pages.</p>
     <h2 class="ai-model-section">Benchmarking</h2>
@@ -28,12 +28,13 @@ import '../../../../../styles/ai.css';
     <h2 class="ai-model-section">Hardware</h2>
     <p>Meta has not published training or serving silicon details for Muse Spark on the model pages cited here. Hyperion and other infra claims belong on the hardware map when Meta publishes them.</p>
     <h2 class="ai-model-section">Access and pricing</h2>
-    <p>API ids named on Meta’s Muse Spark model page include <code>muse-spark-1.3</code> and <code>muse-spark-1.3-contributor</code>. Dual price tiers and cache rates appear on that page. Prefer live prices at ship. The contributor tier is described as used to improve Meta products; the higher-priced tier as not used to improve products (Meta wording).</p>
+    <p>Muse Spark 1.3 costs $1.25 per million input tokens, $0.15 per million cached input tokens, and $4.25 per million output tokens (<a href="https://dev.meta.ai/docs/pricing-rate-limits">Meta Model API pricing</a>, checked 25 Dec 2026). The API id is <code>muse-spark-1.3</code>. Meta removed the cheaper contributor versions from the API on 16 December 2026.</p>
     <h2 class="ai-model-section">Sources</h2>
     <ul class="ai-model-sources">
       <li><a href="https://developer.meta.com/ai/models/muse-spark/">Muse Spark developer page</a></li>
       <li><a href="https://ai.meta.com/blog/introducing-muse-spark-msl/">Introducing Muse Spark (MSL)</a></li>
       <li><a href="https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/">Muse Spark on Meta Model API</a></li>
+      <li><a href="https://dev.meta.ai/docs/pricing-rate-limits">Meta Model API pricing</a></li>
       <li><a href="https://developer.meta.com/ai/">Meta AI developer hub</a></li>
       <li><a href="https://ai.meta.com/static-resource/muse-spark-1-1-evaluation-report/">Muse Spark 1.1 evaluation report</a></li>
     </ul>

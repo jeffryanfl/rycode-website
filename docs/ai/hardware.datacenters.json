@@ -87,6 +87,11 @@
       "url": "https://openai.com/index/five-new-stargate-sites/",
       "primary": false
     },
+    "oracle-2026-12": {
+      "label": "Oracle Q2 FY27 results (14 Dec 2026)",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion",
+      "primary": true
+    },
     "oracle-call-2026-09": {
       "label": "Oracle Q1 FY27 earnings call transcript (10 Sep 2026)",
       "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-oracle-beats-q1-2026-estimates-lifts-guidance-93CH-4897013",
@@ -309,7 +314,7 @@
       "name": "Stargate Abilene",
       "ownerName": "OpenAI",
       "dek": "OpenAI's flagship Stargate campus in Abilene, Texas: Crusoe builds it, Oracle runs it on OCI, with GB200 racks.",
-      "asOf": "25 Oct 2026",
+      "asOf": "25 Dec 2026",
       "location": {
         "text": "Lancium Clean Campus, Abilene, Texas",
         "source": "crusoe-2025-03"
@@ -323,23 +328,23 @@
         "source": "crusoe-2025-09"
       },
       "status": {
-        "value": "partly-running",
-        "note": "6 of 8 buildings delivered to the customer (Oracle, 10 Sep 2026). Crusoe expects campus completion by end of 2026.",
-        "source": "oracle-call-2026-09"
+        "value": "running",
+        "note": "Oracle announced the campus complete on 14 Dec 2026, ahead of schedule.",
+        "source": "oracle-2026-12"
       },
       "statusSegments": [
         {
-          "text": "6 of 8 buildings delivered to the customer (Oracle, 10 Sep 2026).",
-          "source": "oracle-call-2026-09"
-        },
-        {
-          "text": "Crusoe expects campus completion by end of 2026.",
-          "source": "crusoe-2026-03"
+          "text": "Oracle announced the campus complete on 14 Dec 2026, ahead of schedule.",
+          "source": "oracle-2026-12"
         }
       ],
       "powerSegments": [
         {
-          "text": "618 MW delivered (6 of 8 buildings, 75% of total capacity per Oracle).",
+          "text": "Oracle calls the finished campus gigawatt-scale.",
+          "source": "oracle-2026-12"
+        },
+        {
+          "text": "618 MW was delivered by 10 Sep 2026, with 6 of 8 buildings done.",
           "source": "oracle-call-2026-09"
         },
         {
@@ -349,9 +354,9 @@
       ],
       "power": {
         "mw": 618,
-        "text": "618 MW delivered (6 of 8 buildings, 75% of total capacity per Oracle). Campus planned at 1.2 GW (8 buildings, about 4 million sq ft).",
+        "text": "618 MW delivered by 10 Sep 2026 (6 of 8 buildings, 75% of total capacity per Oracle). Campus planned at 1.2 GW (8 buildings, about 4 million sq ft).",
         "kind": "running",
-        "homesQualifier": "delivered capacity",
+        "homesQualifier": "capacity delivered by 10 Sep 2026",
         "source": "oracle-call-2026-09"
       },
       "powerPlanned": {
@@ -389,7 +394,7 @@
       "network": null,
       "cost": null,
       "site": {
-        "text": "8 buildings planned, about 4 million sq ft",
+        "text": "8 buildings, about 4 million sq ft",
         "source": "crusoe-2025-03"
       },
       "extraRows": [],
@@ -413,6 +418,11 @@
         }
       ],
       "updates": [
+        {
+          "date": "14 Dec 2026",
+          "text": "Oracle announces the campus complete, ahead of schedule.",
+          "source": "oracle-2026-12"
+        },
         {
           "date": "10 Sep 2026",
           "text": "6 of 8 buildings, 618 MW, and 75% of total capacity delivered; 131,000 GPUs delivered in the quarter.",
@@ -445,6 +455,7 @@
         "crusoe-2026-03",
         "openai-2025-09",
         "oracle-call-2026-09",
+        "oracle-2026-12",
         "eia-home"
       ]
     },

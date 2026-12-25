@@ -1,8 +1,8 @@
 {
   "schema": "ai-benchmarks-v1",
-  "asOf": "2026-12-21",
-  "updated": "2026-12-21T21:15:00-05:00",
-  "note": "Highest-reasoning / flagship living comparison for /ai landing (#aiBench). Thirteen rows: Claude Opus 5.5, Claude Sonnet 5.5 (added 29 Sep 2026; Terminal-Bench 4.0 and CursorBench 4.0; AA Index 56, effort max, fetched 2 Oct 2026), Claude Haiku 5.5 (added 7 Oct 2026; AA Index 43, effort max, fetched 7 Oct 2026; AA Index only), Claude Fable 5.2 \u00b7 GPT-6.2 Astra (added 19 Nov 2026; AA Index 62, effort max, fetched 19 Nov 2026) \u00b7 GPT-6.2 Sol (added 19 Nov 2026; AA Index 57, effort max, fetched 19 Nov 2026) \u00b7 Grok 4.7 \u00b7 Gemini 4 Argon (added 1 Oct 2026; DeepSWE 77.9% and AutomationBench 51.3% are lab claims; AA Index 53) \u00b7 Muse Wonder (added 12 Oct 2026; Meta returns with Wonder; DeepSWE v1.1 78.8% is a lab claim; Terminal-Bench, OSWorld and AutomationBench blank because Meta prints 4.0-AA, V2.1 and -AA versions that do not match these columns; AA Index 52, effort max, fetched 12 Oct 2026) \u00b7 Kimi K3.1 Pro (added 24 Oct 2026; weights promised by 4 Nov; DeepSWE v1.1 75.5%, Terminal-Bench 4.0 65.7% and HLE 70.0% with tools are lab claims; OSWorld and AutomationBench blank because Moonshot prints V2.1 and -AA versions that do not match these columns; AA Index 55, fetched 24 Oct 2026; aaIndex effort is null because the AA page shows one entry with no effort label, an exception to the always-store-effort rule) \u00b7 GPT-6.1 Terra (added 26 Oct 2026; Terminal-Bench 4.0 50.3% at max effort is a lab claim; OSWorld blank because OpenAI prints OSWorld 2.1, which does not match this column; AA Index 48, effort max, fetched 26 Oct 2026)) \u00b7 Gemini 4 Carbon (added 28 Oct 2026; Google frontier model, Fairwind cyber defenders first, not generally available; AA Index 59, effort high, fetched 28 Oct 2026 from the v5.0 leaderboard, #1 on Index v5.0; lab columns blank because Google prints only cyber evals and WebDev Arena, none of which match these columns; Argon stays a live row because Google says Carbon builds on Argon, not that it replaces it). Muse Spark and DeepSeek Flash dropped from the table; their model pages stay live. Shared lab columns only when a lab primary publishes that eval for this SKU. aaIndex is Artificial Analysis Intelligence Index (independent composite); never paste aaIndex into CursorBench/OSWorld/ARC. Label AA vs lab in UI. Blank means no shared primary in this pack. Never invent. TypeSafe Jev is not a living-table row; System One section stays on /ai below the agent tools band. Living CursorBench cells are all version 4.0 (Opus 5.5, Sonnet 5.5, Grok 4.7); name the version in prose and do not mix without naming it. Labels pass 12 Oct 2026: every non-AA cell carries sourceKind lab (company's own claim) or verifier (third party that ran the test, e.g. ARC Prize); null renders as 'not reported'. Astra ARC-AGI-3 now shows ARC Prize Standard harness 62.7% first; the Provider Adapter 99.9% is kept as altSetup. AA Index v5.0 pass 28 Oct 2026: Artificial Analysis replaced Index v4.3.2 with v5.0 on 27 Oct 2026 (nine evals, new scale). All eleven aaIndex cells re-fetched from the v5.0 leaderboard at each row's stored effort; earlier per-row AA numbers in this note are v4.3.2 history. Gemini 4 Carbon was added the same day as a twelfth row at 59 (high), #1 on v5.0 ahead of Claude Opus 5.5 (max) at 58. AA Index v5.0.1 pass 9 Nov 2026: Artificial Analysis published v5.0.1 on 3 Nov 2026 (same nine evals and weights; every model regraded on CritPt v2). All twelve aaIndex cells re-fetched 9 Nov 2026 at each row's stored effort. Five rounded scores moved: Gemini 4 Carbon 59 to 60, Claude Opus 5.5 58 to 59, Claude Sonnet 5.5 54 to 55, Muse Wonder 43 to 44, Grok 4.7 34 to 35. The other seven are unchanged. Among these twelve #aiBench rows Fable 5.2 leads at 65 and Carbon is next at 60. Living-table swap 17 Nov 2026: Claude Fable 5.1 left the table (archived); Claude Fable 5.2 replaced it with AutomationBench 51.4% and HLE with tools 74.2% from the Fable 5.2 announce, AA Index 65, effort max, fetched 17 Nov 2026; CursorBench, DeepSWE, Terminal-Bench, OSWorld, and ARC blank because Anthropic prints FrontierCode 2.0, FrontierSWE v2, Terminal-Bench-Science 0.1, and OSWorld 2.1, which do not match these columns. Living-table swap 19 Nov 2026: GPT-6 Astra and GPT-6.1 Sol left the table (their model pages stay live and current, with AA 57 and 55 kept in model-facts); GPT-6.2 Astra (AA Index 62, effort max) and GPT-6.2 Sol (AA Index 57, effort max) replaced them, fetched 19 Nov 2026 from the v5.0.1 leaderboard; all lab columns blank because OpenAI's 6.2 announce prints Agents' Last Exam, Terminal-Bench-Science 0.1, FrontierCode 2.0, and GDPval v2, which do not match these columns. Gemini 4 Neon (added 19 Nov 2026; AutomationBench 56.3% is a lab claim; AA Index 61, effort xhigh, fetched 19 Nov 2026, matching the 61 Google cites; Terminal-Bench and HLE blank because Google prints Terminal-Bench 4.1 and HLE-Diamond, which do not match these columns) is the thirteenth row. Among these thirteen rows Fable 5.2 leads at 65, then GPT-6.2 Astra 62, Gemini 4 Neon 61, and Gemini 4 Carbon 60. AA Index v5.1 pass 21 Dec 2026: Artificial Analysis published Intelligence Index v5.1 on 18 Dec 2026 (FrontierPhysics replaces CritPt v2; AutomationBench-AA 1.5; GDP.pdf v1.1; scores dropped ~3 points on average and are not comparable to v5.0.1/v5.0.2). All twelve living-row aaIndex cells re-fetched 21 Dec 2026 at each row's stored effort from the v5.1 leaderboard and model pages. GPT-6.3 Astra (added 21 Dec 2026; AA Index 61, effort max) replaced GPT-6.2 Astra in the OpenAI frontier slot. Among rows with v5.1 scores Claude Fable 5.2 leads at 62, then GPT-6.3 Astra 61, Gemini 4 Neon 59, Claude Opus 5.5 55, Gemini 4 Carbon 55. Living-table drop 21 Dec 2026 (Jeffrey approved): GPT-6.2 Astra and Gemini 4 Argon left #aiBench; model pages stay live (6.2 older \u2192 6.3, Argon archived \u2192 Carbon). Twelve rows remain. OpenAI frontier row is GPT-6.3 Astra (AA 61 max). Living-table swap 21 Dec 2026: Claude Opus 5.6 (AA Index 65, effort max, fetched 21 Dec 2026) and Claude Sonnet 5.6 (AA Index 59, effort max, fetched 21 Dec 2026) replaced Claude Opus 5.5 and Claude Sonnet 5.5 in #aiBench; 5.5 model pages stay live with older status recommending 5.6. Lab columns blank on 5.6 rows for eval version mismatch. Among twelve rows with v5.1 scores Claude Opus 5.6 leads at 65, then Claude Fable 5.2 62, GPT-6.3 Astra 61, Claude Sonnet 5.6 and Gemini 4 Neon 59.",
+  "asOf": "2026-12-25",
+  "updated": "2026-12-25T18:00:00-05:00",
+  "note": "Highest-reasoning / flagship living comparison for /ai landing (#aiBench). Thirteen rows: Claude Opus 5.5, Claude Sonnet 5.5 (added 29 Sep 2026; Terminal-Bench 4.0 and CursorBench 4.0; AA Index 56, effort max, fetched 2 Oct 2026), Claude Haiku 5.5 (added 7 Oct 2026; AA Index 43, effort max, fetched 7 Oct 2026; AA Index only), Claude Fable 5.2 \u00b7 GPT-6.2 Astra (added 19 Nov 2026; AA Index 62, effort max, fetched 19 Nov 2026) \u00b7 GPT-6.2 Sol (added 19 Nov 2026; AA Index 57, effort max, fetched 19 Nov 2026) \u00b7 Grok 4.7 \u00b7 Gemini 4 Argon (added 1 Oct 2026; DeepSWE 77.9% and AutomationBench 51.3% are lab claims; AA Index 53) \u00b7 Muse Wonder (added 12 Oct 2026; Meta returns with Wonder; DeepSWE v1.1 78.8% is a lab claim; Terminal-Bench, OSWorld and AutomationBench blank because Meta prints 4.0-AA, V2.1 and -AA versions that do not match these columns; AA Index 52, effort max, fetched 12 Oct 2026) \u00b7 Kimi K3.1 Pro (added 24 Oct 2026; weights promised by 4 Nov; DeepSWE v1.1 75.5%, Terminal-Bench 4.0 65.7% and HLE 70.0% with tools are lab claims; OSWorld and AutomationBench blank because Moonshot prints V2.1 and -AA versions that do not match these columns; AA Index 55, fetched 24 Oct 2026; aaIndex effort is null because the AA page shows one entry with no effort label, an exception to the always-store-effort rule) \u00b7 GPT-6.1 Terra (added 26 Oct 2026; Terminal-Bench 4.0 50.3% at max effort is a lab claim; OSWorld blank because OpenAI prints OSWorld 2.1, which does not match this column; AA Index 48, effort max, fetched 26 Oct 2026)) \u00b7 Gemini 4 Carbon (added 28 Oct 2026; Google frontier model, Fairwind cyber defenders first, not generally available; AA Index 59, effort high, fetched 28 Oct 2026 from the v5.0 leaderboard, #1 on Index v5.0; lab columns blank because Google prints only cyber evals and WebDev Arena, none of which match these columns; Argon stays a live row because Google says Carbon builds on Argon, not that it replaces it). Muse Spark and DeepSeek Flash dropped from the table; their model pages stay live. Shared lab columns only when a lab primary publishes that eval for this SKU. aaIndex is Artificial Analysis Intelligence Index (independent composite); never paste aaIndex into CursorBench/OSWorld/ARC. Label AA vs lab in UI. Blank means no shared primary in this pack. Never invent. TypeSafe Jev is not a living-table row; System One section stays on /ai below the agent tools band. Living CursorBench cells are all version 4.0 (Opus 5.5, Sonnet 5.5, Grok 4.7); name the version in prose and do not mix without naming it. Labels pass 12 Oct 2026: every non-AA cell carries sourceKind lab (company's own claim) or verifier (third party that ran the test, e.g. ARC Prize); null renders as 'not reported'. Astra ARC-AGI-3 now shows ARC Prize Standard harness 62.7% first; the Provider Adapter 99.9% is kept as altSetup. AA Index v5.0 pass 28 Oct 2026: Artificial Analysis replaced Index v4.3.2 with v5.0 on 27 Oct 2026 (nine evals, new scale). All eleven aaIndex cells re-fetched from the v5.0 leaderboard at each row's stored effort; earlier per-row AA numbers in this note are v4.3.2 history. Gemini 4 Carbon was added the same day as a twelfth row at 59 (high), #1 on v5.0 ahead of Claude Opus 5.5 (max) at 58. AA Index v5.0.1 pass 9 Nov 2026: Artificial Analysis published v5.0.1 on 3 Nov 2026 (same nine evals and weights; every model regraded on CritPt v2). All twelve aaIndex cells re-fetched 9 Nov 2026 at each row's stored effort. Five rounded scores moved: Gemini 4 Carbon 59 to 60, Claude Opus 5.5 58 to 59, Claude Sonnet 5.5 54 to 55, Muse Wonder 43 to 44, Grok 4.7 34 to 35. The other seven are unchanged. Among these twelve #aiBench rows Fable 5.2 leads at 65 and Carbon is next at 60. Living-table swap 17 Nov 2026: Claude Fable 5.1 left the table (archived); Claude Fable 5.2 replaced it with AutomationBench 51.4% and HLE with tools 74.2% from the Fable 5.2 announce, AA Index 65, effort max, fetched 17 Nov 2026; CursorBench, DeepSWE, Terminal-Bench, OSWorld, and ARC blank because Anthropic prints FrontierCode 2.0, FrontierSWE v2, Terminal-Bench-Science 0.1, and OSWorld 2.1, which do not match these columns. Living-table swap 19 Nov 2026: GPT-6 Astra and GPT-6.1 Sol left the table (their model pages stay live and current, with AA 57 and 55 kept in model-facts); GPT-6.2 Astra (AA Index 62, effort max) and GPT-6.2 Sol (AA Index 57, effort max) replaced them, fetched 19 Nov 2026 from the v5.0.1 leaderboard; all lab columns blank because OpenAI's 6.2 announce prints Agents' Last Exam, Terminal-Bench-Science 0.1, FrontierCode 2.0, and GDPval v2, which do not match these columns. Gemini 4 Neon (added 19 Nov 2026; AutomationBench 56.3% is a lab claim; AA Index 61, effort xhigh, fetched 19 Nov 2026, matching the 61 Google cites; Terminal-Bench and HLE blank because Google prints Terminal-Bench 4.1 and HLE-Diamond, which do not match these columns) is the thirteenth row. Among these thirteen rows Fable 5.2 leads at 65, then GPT-6.2 Astra 62, Gemini 4 Neon 61, and Gemini 4 Carbon 60. AA Index v5.1 pass 21 Dec 2026: Artificial Analysis published Intelligence Index v5.1 on 18 Dec 2026 (FrontierPhysics replaces CritPt v2; AutomationBench-AA 1.5; GDP.pdf v1.1; scores dropped ~3 points on average and are not comparable to v5.0.1/v5.0.2). All twelve living-row aaIndex cells re-fetched 21 Dec 2026 at each row's stored effort from the v5.1 leaderboard and model pages. GPT-6.3 Astra (added 21 Dec 2026; AA Index 61, effort max) replaced GPT-6.2 Astra in the OpenAI frontier slot. Among rows with v5.1 scores Claude Fable 5.2 leads at 62, then GPT-6.3 Astra 61, Gemini 4 Neon 59, Claude Opus 5.5 55, Gemini 4 Carbon 55. Living-table drop 21 Dec 2026 (Jeffrey approved): GPT-6.2 Astra and Gemini 4 Argon left #aiBench; model pages stay live (6.2 older \u2192 6.3, Argon archived \u2192 Carbon). Twelve rows remain. OpenAI frontier row is GPT-6.3 Astra (AA 61 max). Living-table swap 21 Dec 2026: Claude Opus 5.6 (AA Index 65, effort max, fetched 21 Dec 2026) and Claude Sonnet 5.6 (AA Index 59, effort max, fetched 21 Dec 2026) replaced Claude Opus 5.5 and Claude Sonnet 5.5 in #aiBench; 5.5 model pages stay live with older status recommending 5.6. Lab columns blank on 5.6 rows for eval version mismatch. Among twelve rows with v5.1 scores Claude Opus 5.6 leads at 65, then Claude Fable 5.2 62, GPT-6.3 Astra 61, Claude Sonnet 5.6 and Gemini 4 Neon 59. AA Index v5.1.1 pass 25 Dec 2026: all twelve aaIndex cells re-fetched from the v5.1.1 leaderboard; no rounded score on this board moved. ARC-AGI-3 filled for eight rows from the ARC Prize leaderboard (Standard harness first, Provider Adapter in altSetup).",
   "columns": [
     {
       "id": "cursorBench",
@@ -49,10 +49,10 @@
     {
       "id": "aaIndex",
       "label": "AA Intelligence Index",
-      "indexVersion": "v5.1",
-      "indexSince": "2026-12-18",
+      "indexVersion": "v5.1.1",
+      "indexSince": "2026-12-23",
       "href": "https://artificialanalysis.ai/leaderboards/models",
-      "notes": "Artificial Analysis composite (Index v5.1 on AA site, launched 18 Dec 2026; #aiBench rows re-fetched 21 Dec 2026, v5.0.1 scores retired). Independent of lab announces. Always store effort label (max/xhigh/high/\u2026). Do not mix with CursorBench, OSWorld, or ARC-AGI cells. sourceKind must be aa.",
+      "notes": "Artificial Analysis composite (Index v5.1.1 on AA site, published 23 Dec 2026; #aiBench rows re-fetched 25 Dec 2026). Independent of lab announces. Always store effort label (max/xhigh/high/\u2026). Do not mix with CursorBench, OSWorld, or ARC-AGI cells. sourceKind must be aa.",
       "sourceKind": "aa",
       "primaryUrl": "https://artificialanalysis.ai/leaderboards/models"
     }
@@ -71,16 +71,30 @@
         "osworld": null,
         "automationBench": null,
         "hle": null,
-        "arcAgi": null,
+        "arcAgi": {
+          "value": "86.6%",
+          "version": "ARC-AGI-3",
+          "setup": "Standard harness",
+          "sourceKind": "verifier",
+          "verifier": "ARC Prize",
+          "source": "https://arcprize.org/leaderboard",
+          "fetched": "2026-12-25",
+          "notes": "ARC Prize leaderboard, read 25 Dec 2026. The page does not print the effort setting in its table, so none is stored.",
+          "altSetup": {
+            "value": "100.0%",
+            "setup": "Provider Adapter harness",
+            "source": "https://arcprize.org/leaderboard"
+          }
+        },
         "aaIndex": {
           "value": 65,
           "effort": "max",
           "aaModelLabel": "Claude Opus 5.6 (max)",
           "source": "https://artificialanalysis.ai/leaderboards/models",
           "sourceKind": "aa",
-          "fetched": "2026-12-21",
-          "notes": "AA Intelligence Index v5.1 from the AA LLM leaderboard and model page fetched 21 Dec 2026. #1 overall on v5.1 at this refresh; +3 over Claude Fable 5.2 (62). Replaced Claude Opus 5.5 in #aiBench 21 Dec 2026. Lab columns blank because Anthropic prints Terminal-Bench 4.1, FrontierCode 2.0, and AutomationBench 1.5, which do not match these shared columns. Not a lab score.",
-          "version": "v5.1"
+          "fetched": "2026-12-25",
+          "notes": "AA Intelligence Index v5.1.1 (published 23 Dec 2026) from the AA LLM leaderboard fetched 25 Dec 2026. Not a lab score.",
+          "version": "v5.1.1"
         }
       },
       "sources": [
@@ -104,16 +118,30 @@
         "osworld": null,
         "automationBench": null,
         "hle": null,
-        "arcAgi": null,
+        "arcAgi": {
+          "value": "70.7%",
+          "version": "ARC-AGI-3",
+          "setup": "Standard harness",
+          "sourceKind": "verifier",
+          "verifier": "ARC Prize",
+          "source": "https://arcprize.org/leaderboard",
+          "fetched": "2026-12-25",
+          "notes": "ARC Prize leaderboard, read 25 Dec 2026. The page does not print the effort setting in its table, so none is stored.",
+          "altSetup": {
+            "value": "92.8%",
+            "setup": "Provider Adapter harness",
+            "source": "https://arcprize.org/leaderboard"
+          }
+        },
         "aaIndex": {
           "value": 59,
           "effort": "max",
           "aaModelLabel": "Claude Sonnet 5.6 (max)",
           "source": "https://artificialanalysis.ai/leaderboards/models",
           "sourceKind": "aa",
-          "fetched": "2026-12-21",
-          "notes": "AA Intelligence Index v5.1 from the AA LLM leaderboard and model page fetched 21 Dec 2026. Ties Gemini 4 Neon (59). Replaced Claude Sonnet 5.5 in #aiBench 21 Dec 2026. Lab columns blank for version mismatch with Anthropic announce evals. Not a lab score.",
-          "version": "v5.1"
+          "fetched": "2026-12-25",
+          "notes": "AA Intelligence Index v5.1.1 (published 23 Dec 2026) from the AA LLM leaderboard fetched 25 Dec 2026. Not a lab score.",
+          "version": "v5.1.1"
         }
       },
       "sources": [
@@ -148,16 +176,30 @@
           "source": "https://www.anthropic.com/claude-haiku-5-5",
           "sourceKind": "lab"
         },
-        "arcAgi": null,
+        "arcAgi": {
+          "value": "0.5%",
+          "version": "ARC-AGI-3",
+          "setup": "Standard harness",
+          "sourceKind": "verifier",
+          "verifier": "ARC Prize",
+          "source": "https://arcprize.org/leaderboard",
+          "fetched": "2026-12-25",
+          "notes": "ARC Prize leaderboard, read 25 Dec 2026. The page does not print the effort setting in its table, so none is stored.",
+          "altSetup": {
+            "value": "2.8%",
+            "setup": "Provider Adapter harness",
+            "source": "https://arcprize.org/leaderboard"
+          }
+        },
         "aaIndex": {
           "value": 34,
           "effort": "max",
           "aaModelLabel": "Claude Haiku 5.5 (max)",
           "source": "https://artificialanalysis.ai/leaderboards/models",
           "sourceKind": "aa",
-          "fetched": "2026-12-21",
-          "notes": "AA Intelligence Index v5.1 (published 18 Dec 2026; FrontierPhysics, AutomationBench-AA 1.5, GDP.pdf v1.1; not comparable to v5.0.1) from the AA LLM leaderboard and model page fetched 21 Dec 2026. Was 36 on v5.0.1. Not a lab score.",
-          "version": "v5.1"
+          "fetched": "2026-12-25",
+          "notes": "AA Intelligence Index v5.1.1 (published 23 Dec 2026) from the AA LLM leaderboard fetched 25 Dec 2026. Not a lab score.",
+          "version": "v5.1.1"
         }
       },
       "sources": [
@@ -189,16 +231,30 @@
           "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
           "sourceKind": "lab"
         },
-        "arcAgi": null,
+        "arcAgi": {
+          "value": "81.2%",
+          "version": "ARC-AGI-3",
+          "setup": "Standard harness",
+          "sourceKind": "verifier",
+          "verifier": "ARC Prize",
+          "source": "https://arcprize.org/leaderboard",
+          "fetched": "2026-12-25",
+          "notes": "ARC Prize leaderboard, read 25 Dec 2026. The page does not print the effort setting in its table, so none is stored.",
+          "altSetup": {
+            "value": "97.7%",
+            "setup": "Provider Adapter harness",
+            "source": "https://arcprize.org/leaderboard"
+          }
+        },
         "aaIndex": {
           "value": 62,
           "effort": "max",
           "aaModelLabel": "Claude Fable 5.2 (Max, Default Fallback)",
           "source": "https://artificialanalysis.ai/leaderboards/models",
           "sourceKind": "aa",
-          "fetched": "2026-12-21",
-          "notes": "AA Intelligence Index v5.1 (published 18 Dec 2026; FrontierPhysics, AutomationBench-AA 1.5, GDP.pdf v1.1; not comparable to v5.0.1) from the AA LLM leaderboard and model page fetched 21 Dec 2026. Was 65 on v5.0.1. Not a lab score.",
-          "version": "v5.1"
+          "fetched": "2026-12-25",
+          "notes": "AA Intelligence Index v5.1.1 (published 23 Dec 2026) from the AA LLM leaderboard fetched 25 Dec 2026. Not a lab score.",
+          "version": "v5.1.1"
         }
       },
       "sources": [
@@ -221,16 +277,30 @@
         "osworld": null,
         "automationBench": null,
         "hle": null,
-        "arcAgi": null,
+        "arcAgi": {
+          "value": "83.0%",
+          "version": "ARC-AGI-3",
+          "setup": "Standard harness",
+          "sourceKind": "verifier",
+          "verifier": "ARC Prize",
+          "source": "https://arcprize.org/leaderboard",
+          "fetched": "2026-12-25",
+          "notes": "ARC Prize leaderboard, read 25 Dec 2026. The page does not print the effort setting in its table, so none is stored.",
+          "altSetup": {
+            "value": "100.0%",
+            "setup": "Provider Adapter harness",
+            "source": "https://arcprize.org/leaderboard"
+          }
+        },
         "aaIndex": {
           "value": 61,
           "effort": "max",
           "aaModelLabel": "GPT-6.3 Astra (max)",
           "source": "https://artificialanalysis.ai/leaderboards/models",
           "sourceKind": "aa",
-          "fetched": "2026-12-21",
-          "notes": "AA Intelligence Index v5.1 from the AA LLM leaderboard and model page fetched 21 Dec 2026. Added to #aiBench 21 Dec 2026. Not a lab score.",
-          "version": "v5.1"
+          "fetched": "2026-12-25",
+          "notes": "AA Intelligence Index v5.1.1 (published 23 Dec 2026) from the AA LLM leaderboard fetched 25 Dec 2026. Not a lab score.",
+          "version": "v5.1.1"
         }
       },
       "sources": [
@@ -253,16 +323,30 @@
         "osworld": null,
         "automationBench": null,
         "hle": null,
-        "arcAgi": null,
+        "arcAgi": {
+          "value": "54.9%",
+          "version": "ARC-AGI-3",
+          "setup": "Standard harness",
+          "sourceKind": "verifier",
+          "verifier": "ARC Prize",
+          "source": "https://arcprize.org/leaderboard",
+          "fetched": "2026-12-25",
+          "notes": "ARC Prize leaderboard, read 25 Dec 2026. The page does not print the effort setting in its table, so none is stored.",
+          "altSetup": {
+            "value": "98.2%",
+            "setup": "Provider Adapter harness",
+            "source": "https://arcprize.org/leaderboard"
+          }
+        },
         "aaIndex": {
           "value": 54,
           "effort": "max",
           "aaModelLabel": "GPT-6.2 Sol (max)",
           "source": "https://artificialanalysis.ai/leaderboards/models",
           "sourceKind": "aa",
-          "fetched": "2026-12-21",
-          "notes": "AA Intelligence Index v5.1 (published 18 Dec 2026; FrontierPhysics, AutomationBench-AA 1.5, GDP.pdf v1.1; not comparable to v5.0.1) from the AA LLM leaderboard and model page fetched 21 Dec 2026. Was 57 on v5.0.1. Not a lab score.",
-          "version": "v5.1"
+          "fetched": "2026-12-25",
+          "notes": "AA Intelligence Index v5.1.1 (published 23 Dec 2026) from the AA LLM leaderboard fetched 25 Dec 2026. Not a lab score.",
+          "version": "v5.1.1"
         }
       },
       "sources": [
@@ -303,16 +387,30 @@
         "osworld": null,
         "automationBench": null,
         "hle": null,
-        "arcAgi": null,
+        "arcAgi": {
+          "value": "1.8%",
+          "version": "ARC-AGI-3",
+          "setup": "Standard harness",
+          "sourceKind": "verifier",
+          "verifier": "ARC Prize",
+          "source": "https://arcprize.org/leaderboard",
+          "fetched": "2026-12-25",
+          "notes": "ARC Prize leaderboard, read 25 Dec 2026. The page does not print the effort setting in its table, so none is stored.",
+          "altSetup": {
+            "value": "10.0%",
+            "setup": "Provider Adapter harness",
+            "source": "https://arcprize.org/leaderboard"
+          }
+        },
         "aaIndex": {
           "value": 34,
           "effort": "xhigh",
           "aaModelLabel": "Grok 4.7 (xhigh)",
           "source": "https://artificialanalysis.ai/leaderboards/models",
           "sourceKind": "aa",
-          "fetched": "2026-12-21",
-          "notes": "AA Intelligence Index v5.1 (published 18 Dec 2026; FrontierPhysics, AutomationBench-AA 1.5, GDP.pdf v1.1; not comparable to v5.0.1) from the AA LLM leaderboard and model page fetched 21 Dec 2026. Was 35 on v5.0.1. Not a lab score.",
-          "version": "v5.1"
+          "fetched": "2026-12-25",
+          "notes": "AA Intelligence Index v5.1.1 (published 23 Dec 2026) from the AA LLM leaderboard fetched 25 Dec 2026. Not a lab score.",
+          "version": "v5.1.1"
         }
       },
       "sources": [
@@ -336,16 +434,30 @@
         "osworld": null,
         "automationBench": null,
         "hle": null,
-        "arcAgi": null,
+        "arcAgi": {
+          "value": "65.1%",
+          "version": "ARC-AGI-3",
+          "setup": "Standard harness",
+          "sourceKind": "verifier",
+          "verifier": "ARC Prize",
+          "source": "https://arcprize.org/leaderboard",
+          "fetched": "2026-12-25",
+          "notes": "ARC Prize leaderboard, read 25 Dec 2026. The page does not print the effort setting in its table, so none is stored.",
+          "altSetup": {
+            "value": "99.1%",
+            "setup": "Provider Adapter harness",
+            "source": "https://arcprize.org/leaderboard"
+          }
+        },
         "aaIndex": {
           "value": 55,
           "effort": "high",
           "aaModelLabel": "Gemini 4 Carbon (high)",
           "source": "https://artificialanalysis.ai/leaderboards/models",
           "sourceKind": "aa",
-          "fetched": "2026-12-21",
-          "notes": "AA Intelligence Index v5.1 (published 18 Dec 2026; FrontierPhysics, AutomationBench-AA 1.5, GDP.pdf v1.1; not comparable to v5.0.1) from the AA LLM leaderboard and model page fetched 21 Dec 2026. Was 60 on v5.0.1. Not a lab score.",
-          "version": "v5.1"
+          "fetched": "2026-12-25",
+          "notes": "AA Intelligence Index v5.1.1 (published 23 Dec 2026) from the AA LLM leaderboard fetched 25 Dec 2026. Not a lab score.",
+          "version": "v5.1.1"
         }
       },
       "sources": [
@@ -382,9 +494,9 @@
           "aaModelLabel": "Muse Wonder (max)",
           "source": "https://artificialanalysis.ai/leaderboards/models",
           "sourceKind": "aa",
-          "fetched": "2026-12-21",
-          "notes": "AA Intelligence Index v5.1 (published 18 Dec 2026; FrontierPhysics, AutomationBench-AA 1.5, GDP.pdf v1.1; not comparable to v5.0.1) from the AA LLM leaderboard and model page fetched 21 Dec 2026. Was 44 on v5.0.1. Not a lab score.",
-          "version": "v5.1"
+          "fetched": "2026-12-25",
+          "notes": "AA Intelligence Index v5.1.1 (published 23 Dec 2026) from the AA LLM leaderboard fetched 25 Dec 2026. Not a lab score.",
+          "version": "v5.1.1"
         }
       },
       "sources": [
@@ -426,13 +538,13 @@
         "arcAgi": null,
         "aaIndex": {
           "value": 43,
-          "effort": null,
-          "aaModelLabel": "Kimi K3.1 Pro",
+          "effort": "max",
+          "aaModelLabel": "Kimi K3.1 Pro (Max)",
           "source": "https://artificialanalysis.ai/leaderboards/models",
           "sourceKind": "aa",
-          "fetched": "2026-12-21",
-          "notes": "AA Intelligence Index v5.1 (published 18 Dec 2026; FrontierPhysics, AutomationBench-AA 1.5, GDP.pdf v1.1; not comparable to v5.0.1) from the AA LLM leaderboard and model page fetched 21 Dec 2026. Was 46 on v5.0.1. Not a lab score.",
-          "version": "v5.1"
+          "fetched": "2026-12-25",
+          "notes": "AA Intelligence Index v5.1.1 (published 23 Dec 2026) from the AA LLM leaderboard fetched 25 Dec 2026. Not a lab score.",
+          "version": "v5.1.1"
         }
       },
       "sources": [
@@ -467,9 +579,9 @@
           "aaModelLabel": "GPT-6.1 Terra (max)",
           "source": "https://artificialanalysis.ai/leaderboards/models",
           "sourceKind": "aa",
-          "fetched": "2026-12-21",
-          "notes": "AA Intelligence Index v5.1 (published 18 Dec 2026; FrontierPhysics, AutomationBench-AA 1.5, GDP.pdf v1.1; not comparable to v5.0.1) from the AA LLM leaderboard and model page fetched 21 Dec 2026. Was 51 on v5.0.1. Not a lab score.",
-          "version": "v5.1"
+          "fetched": "2026-12-25",
+          "notes": "AA Intelligence Index v5.1.1 (published 23 Dec 2026) from the AA LLM leaderboard fetched 25 Dec 2026. Not a lab score.",
+          "version": "v5.1.1"
         }
       },
       "sources": [
@@ -504,9 +616,9 @@
           "aaModelLabel": "Gemini 4 Neon (xhigh)",
           "source": "https://artificialanalysis.ai/leaderboards/models",
           "sourceKind": "aa",
-          "fetched": "2026-12-21",
-          "notes": "AA Intelligence Index v5.1 (published 18 Dec 2026; FrontierPhysics, AutomationBench-AA 1.5, GDP.pdf v1.1; not comparable to v5.0.1) from the AA LLM leaderboard and model page fetched 21 Dec 2026. Was 61 on v5.0.1. Not a lab score.",
-          "version": "v5.1"
+          "fetched": "2026-12-25",
+          "notes": "AA Intelligence Index v5.1.1 (published 23 Dec 2026) from the AA LLM leaderboard fetched 25 Dec 2026. Not a lab score.",
+          "version": "v5.1.1"
         }
       },
       "sources": [
