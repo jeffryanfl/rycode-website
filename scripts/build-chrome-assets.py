@@ -537,7 +537,7 @@ def main() -> None:
         "economics": ("Economics", "Prices, cycles, and trade-offs."),
         "risk": ("Risk", "Tails and what actually breaks."),
         "ai": ("A.I.", "Compare models. Learn how the parts work."),
-        "about": ("About", "Jeffrey Ryan. GRC by day, learning AI in public."),
+        "about": ("About", "Jeffrey Ryan. GRC, and learning AI in public."),
         "contact": ("Contact", "Write to Rycode."),
     }
     for key, (name, dek) in sections.items():
