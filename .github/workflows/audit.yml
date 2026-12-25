@@ -1,0 +1,27 @@
+name: Audit
+
+# New advisories appear without any change here, so this runs on its own and
+# never turns a data ship red.
+
+on:
+  schedule:
+    - cron: '0 11 * * *'
+  workflow_dispatch:
+  pull_request:
+    paths: [package.json, package-lock.json]
+  push:
+    branches: [main]
+    paths: [package.json, package-lock.json]
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm audit --package-lock-only --audit-level=high
