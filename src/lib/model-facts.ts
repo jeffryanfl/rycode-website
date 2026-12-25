@@ -18,6 +18,9 @@ export interface ModelFacts {
   price?: string;
   released?: string;
   checked?: string;
+  maker?: string;
+  weights?: 'open' | 'planned';
+  kind?: string;
 }
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -48,6 +51,20 @@ function feedAa(): Map<string, NonNullable<ModelFacts['aa']>> {
   }
   return out;
 }
+
+/** The AA index version in use, from the aaIndex column of public/ai-benchmarks.json. */
+function feedIndex(): { version: string; since: string } | undefined {
+  try {
+    const raw = fs.readFileSync(path.join(process.cwd(), 'public', 'ai-benchmarks.json'), 'utf8');
+    const column = JSON.parse(raw).columns?.find((c: { id?: string }) => c.id === 'aaIndex');
+    if (!column?.indexVersion || !column?.indexSince) return undefined;
+    return { version: column.indexVersion, since: column.indexSince };
+  } catch {
+    return undefined;
+  }
+}
+
+export const AA_INDEX = feedIndex();
 
 const FEED = feedAa();
 const RAW = (factsJson as { models: Record<string, Omit<ModelFacts, 'href'>> }).models;
@@ -95,6 +112,19 @@ export function aaText(f: ModelFacts): string | undefined {
   if (!f.aa) return undefined;
   const bits = [f.aa.label, f.aa.effort ? `${f.aa.effort} effort` : undefined].filter(Boolean).join(', ');
   return `${f.aa.value}${bits ? ` (${bits})` : ''}`;
+}
+
+/**
+ * AA rebuilds its index from time to time, and scores from two versions do not compare.
+ * True when this score comes from the feed or was fetched after the current version came out.
+ */
+export function isComparableAa(f: ModelFacts): boolean {
+  if (!f.aa) return false;
+  if (f.aa.fromFeed) return true;
+  const m = /^(\d{1,2}) (\w{3}) (\d{4})$/.exec(f.aa.fetched ?? '');
+  if (!m || !AA_INDEX) return false;
+  const iso = `${m[3]}-${String(MONTHS.indexOf(m[2]) + 1).padStart(2, '0')}-${m[1].padStart(2, '0')}`;
+  return iso >= AA_INDEX.since;
 }
 
 /** Archived pages stay live but leave lab tables. Listed on /ai/models/archive/. */

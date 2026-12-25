@@ -85,11 +85,6 @@ export function agentToolSlugs(): string[] {
   return file.tools.map((tool) => tool.slug);
 }
 
-/** Door row order on /ai (newest launches first). */
-export function agentToolsForDoor(): AgentTool[] {
-  return allAgentTools();
-}
-
 export function tagLabel(tag: ClaimTag): string {
   return tag === 'reported' ? 'REPORTED' : 'CLAIM';
 }

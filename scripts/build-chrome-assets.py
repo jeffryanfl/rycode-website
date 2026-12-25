@@ -32,7 +32,6 @@ GLYPHS = {
     "hub-brain-overhead.png": 72,
     "hub-economics.png": 72,
     "hub-risk.png": 72,
-    "hub-systems.png": 72,
     "tools-caliper.png": 82,
 }
 
@@ -534,11 +533,11 @@ def main() -> None:
     print(f"articles {len(articles)}")
 
     sections = {
-        "home": ("Rycode", "Economics, risk, and systems."),
+        "home": ("Rycode", "Economics, risk, and A.I."),
         "economics": ("Economics", "Prices, cycles, and trade-offs."),
         "risk": ("Risk", "Tails and what actually breaks."),
-        "ai": ("A.I.", "Models, hardware, and deep dives."),
-        "about": ("About", "Notes by Jeffrey."),
+        "ai": ("A.I.", "Compare models. Learn how the parts work."),
+        "about": ("About", "Jeffrey Ryan. GRC by day, learning AI in public."),
         "contact": ("Contact", "Write to Rycode."),
     }
     for key, (name, dek) in sections.items():
