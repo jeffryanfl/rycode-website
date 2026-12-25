@@ -1,6 +1,8 @@
 /* ==================================================================
-   HUB — charcoal emptiness. Four marks in a row.
-   Inter only. No cyan, no grid, no glass, no coverflow.
+   HUB — charcoal. One serif sentence, then three doors, each with one live
+   number and a small drawing of it. Newsreader for the sentence and the
+   numbers, Inter for the rest. Orange only for a number past its line.
+   No cyan, no glass, no coverflow.
    ================================================================== */
 
 html:has(.landing-stage--charcoal),
@@ -356,96 +358,155 @@ html:has(.landing-stage--charcoal) body {
   outline-offset: 4px;
 }
 
-.hub-cluster {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+.hub-front {
   width: 100%;
-  max-width: 100%;
-  filter: none;
-  box-shadow: none;
-  background: none;
+  max-width: 70rem;
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: clamp(2.5rem, 7vh, 5rem) 1.5rem;
+}
+
+.hub-claim {
+  max-width: 21em;
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.9rem, 1.2rem + 2.5vw, 3.1rem);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  line-height: 1.16;
+  color: var(--ink-1);
+  text-wrap: balance;
 }
 
 .hub-doors {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 7.5rem));
-  justify-content: center;
-  justify-items: center;
-  align-items: start;
-  column-gap: clamp(0.85rem, 2.8vw, 3.25rem);
-  row-gap: clamp(2.1rem, 5vw, 3rem);
-  width: min(100%, 58rem);
-  max-width: 100%;
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0 0.75rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: clamp(2rem, 5vw, 4.5rem);
+  margin: clamp(3rem, 9vh, 5.5rem) 0 0;
+  padding: 0;
   list-style: none;
 }
 
 .hub-door {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  width: 100%;
-  gap: 0.72rem;
-  padding: 0.65rem 0.5rem;
-  border-radius: var(--radius-md, 10px);
+  display: grid;
   color: var(--ink-1);
-  opacity: 1;
   text-decoration: none;
   font-family: var(--font-sans);
-  font-size: 0.84rem;
-  font-weight: 450;
-  letter-spacing: 0.01em;
-  line-height: 1;
-  transition: color 180ms var(--ease, ease), transform 180ms var(--ease, ease), background-color 180ms var(--ease, ease);
 }
 
-.hub-glyph {
+.hub-door-name {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+img.hub-glyph {
   display: block;
   width: 40px;
   height: 40px;
   object-fit: contain;
-  object-position: center;
-  transform-origin: center;
   opacity: 0.92;
-  transition: transform 200ms var(--ease, ease), opacity 200ms var(--ease, ease), filter 200ms var(--ease, ease);
+  pointer-events: none;
+  user-select: none;
+  transition: opacity 180ms var(--ease, ease);
+  /* The stacked shadows thicken the thin lines of the signed marks so all three read at one weight. */
   filter:
     drop-shadow(0 0 0 #f8fafc)
     drop-shadow(0 0 0 #f8fafc)
-    drop-shadow(0 0 0 #f8fafc)
-    drop-shadow(0 0 3px rgba(248, 250, 252, 0.32));
+    drop-shadow(0 0 0 #f8fafc);
 }
 
-img.hub-glyph--raster {
-  width: 40px;
-  height: 40px;
-  pointer-events: none;
-  user-select: none;
+.hub-door-value {
+  margin-top: 1.4rem;
+  font-family: var(--font-serif);
+  font-size: clamp(2.2rem, 1.6rem + 1.6vw, 2.9rem);
+  font-weight: 400;
+  font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: -0.02em;
+  line-height: 1;
 }
 
-.hub-door:hover,
-.hub-door:focus-visible {
+.hub-door-value.is-crossed {
+  color: var(--accent-soft);
+}
+
+.hub-door-plot {
+  display: block;
+  width: 100%;
+  height: 48px;
+  margin: 1rem 0 0.9rem;
+  overflow: visible;
+  fill: none;
+}
+
+.hub-door-plot * {
+  vector-effect: non-scaling-stroke;
+}
+
+.plot-line {
+  stroke: var(--ink-2);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+
+.plot-limit {
+  stroke: var(--ink-3);
+  stroke-width: 1;
+  stroke-dasharray: 3 4;
+}
+
+.plot-rail {
+  stroke: var(--border);
+  stroke-width: 2;
+}
+
+.plot-fill {
+  stroke: var(--ink-2);
+  stroke-width: 2;
+}
+
+.plot-tick {
+  stroke: var(--border-strong);
+  stroke-width: 1.5;
+}
+
+.plot-tick.is-top {
+  stroke: #f8fafc;
+  stroke-width: 2;
+}
+
+.hub-door-caption {
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: var(--ink-1);
+}
+
+.hub-door-note {
+  margin-top: 0.3rem;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--ink-3);
+}
+
+.hub-door:hover .hub-door-name,
+.hub-door:focus-visible .hub-door-name {
   color: #ffffff;
-  background: rgba(248, 250, 252, 0.04);
-  transform: translateY(-2px);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.3em;
 }
 
 .hub-door:hover .hub-glyph,
 .hub-door:focus-visible .hub-glyph {
   opacity: 1;
-  transform: scale(1.06);
-  filter:
-    drop-shadow(0 0 0 #f8fafc)
-    drop-shadow(0 0 0 #f8fafc)
-    drop-shadow(0 0 0 #f8fafc)
-    drop-shadow(0 0 8px rgba(248, 250, 252, 0.55));
 }
 
 .hub-door:focus-visible {
-  outline: 2px solid var(--hub-ink, #f8fafc);
-  outline-offset: 8px;
+  outline: 2px solid #f8fafc;
+  outline-offset: 12px;
+  border-radius: 2px;
 }
 
 .hub-brain {
@@ -520,8 +581,6 @@ img.hub-glyph--raster {
 @media (prefers-reduced-motion: reduce) {
   .landing-stage--doors .hub-mark:hover,
   .landing-stage--doors .hub-mark:focus-visible,
-  .hub-door:hover .hub-glyph,
-  .hub-door:focus-visible .hub-glyph,
   .hub-brain:hover .hub-brain-mark,
   .hub-brain:focus-visible .hub-brain-mark {
     animation: none;
@@ -611,14 +670,14 @@ img.hub-glyph--raster {
     height: 2.35rem;
   }
 
-  .landing-stage--doors .hub-doors {
-    grid-template-columns: repeat(3, 1fr);
-    column-gap: 0.85rem;
-    max-width: 20rem;
+  .hub-front {
+    padding: 2.25rem 1.15rem 2.5rem;
   }
 
-  .landing-stage--doors .hub-door {
-    font-size: 0.75rem;
+  .hub-doors {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 2.75rem;
+    margin-top: 2.75rem;
   }
 
   .hub-branch-mark {

@@ -1,8 +1,14 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { LIVE_HUB_TAPES_ENABLED } from '../lib/live-hub-tapes';
+import { H, W, aiDoor, economicsDoor, riskDoor } from '../lib/home-doors';
 import '../styles/landing.css';
 import '../styles/hub.css';
+
+const economics = economicsDoor();
+const risk = riskDoor();
+const ai = aiDoor();
+const box = { viewBox: `0 0 ${W} ${H}`, preserveAspectRatio: 'none', 'aria-hidden': 'true', focusable: 'false' } as const;
 ---
 
 <Layout
@@ -11,8 +17,6 @@ import '../styles/hub.css';
   variant="landing"
 >
   <section class="landing-stage landing-stage--charcoal landing-stage--doors">
-    <h1 class="visually-hidden">Rycode</h1>
-
     {LIVE_HUB_TAPES_ENABLED && (
       <div
         class="hub-tape hub-tape--top"
@@ -37,28 +41,58 @@ import '../styles/hub.css';
       </div>
     )}
 
-    <nav class="hub-cluster" aria-label="Doors">
-      <ul class="hub-doors">
-        <li>
-          <a class="hub-door" href="/economics/">
-            <img class="hub-glyph hub-glyph--raster" src="/landing/hub-economics.webp" alt="" width="81" height="72" />
-            <span>Economics</span>
-          </a>
-        </li>
-        <li>
-          <a class="hub-door" href="/risk/">
-            <img class="hub-glyph hub-glyph--raster" src="/landing/hub-risk.webp" alt="" width="79" height="72" />
-            <span>Risk</span>
-          </a>
-        </li>
-        <li>
-          <a class="hub-door" href="/ai/">
-            <img class="hub-glyph hub-glyph--raster" src="/landing/hub-brain.webp" alt="" width="160" height="160" />
-            <span>A.I.</span>
-          </a>
-        </li>
-      </ul>
-    </nav>
+    <div class="hub-front">
+      <h1 class="hub-claim">I'm Jeffrey Ryan. I use this site to learn how AI works and to watch the economy and its risks.</h1>
+      <nav aria-label="Doors">
+        <ul class="hub-doors">
+          <li>
+            <a class="hub-door" href="/economics/">
+              <span class="hub-door-name">
+                <img class="hub-glyph hub-glyph--raster" src="/landing/hub-economics.webp" alt="" width="81" height="72" />
+                Economics
+              </span>
+              <span class:list={["hub-door-value", { "is-crossed": economics.crossed }]}>{economics.value}</span>
+              <svg class="hub-door-plot" {...box}>
+                <line class="plot-limit" x1="0" x2={W} y1={economics.lineY} y2={economics.lineY} />
+                <path class="plot-line" d={economics.path} />
+              </svg>
+              <span class="hub-door-caption">{economics.caption}</span>
+              <span class="hub-door-note">{economics.note}</span>
+            </a>
+          </li>
+          <li>
+            <a class="hub-door" href="/risk/">
+              <span class="hub-door-name">
+                <img class="hub-glyph hub-glyph--raster" src="/landing/hub-risk.webp" alt="" width="79" height="72" />
+                Risk
+              </span>
+              <span class:list={["hub-door-value", { "is-crossed": risk.crossed }]}>{risk.value}</span>
+              <svg class="hub-door-plot" {...box}>
+                <line class="plot-rail" x1="0" x2={W} y1={H / 2} y2={H / 2} />
+                <line class="plot-fill" x1="0" x2={risk.x} y1={H / 2} y2={H / 2} />
+                <line class="plot-limit" x1={W - 1} x2={W - 1} y1="6" y2={H - 6} />
+              </svg>
+              <span class="hub-door-caption">{risk.caption}</span>
+              <span class="hub-door-note">{risk.note}</span>
+            </a>
+          </li>
+          <li>
+            <a class="hub-door" href="/ai/">
+              <span class="hub-door-name">
+                <img class="hub-glyph hub-glyph--raster" src="/landing/hub-brain.webp" alt="" width="160" height="160" />
+                A.I.
+              </span>
+              <span class="hub-door-value">{ai.value}</span>
+              <svg class="hub-door-plot" {...box}>
+                {ai.ticks.map((t) => <line class:list={["plot-tick", { "is-top": t.top }]} x1={t.x} x2={t.x} y1={t.top ? 6 : 16} y2={H - 6} />)}
+              </svg>
+              <span class="hub-door-caption">{ai.caption}</span>
+              {ai.note && <span class="hub-door-note">{ai.note}</span>}
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
 
     {LIVE_HUB_TAPES_ENABLED && (
       <div

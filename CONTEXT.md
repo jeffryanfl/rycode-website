@@ -4,7 +4,7 @@ Glossary for this repo. Use these words in conversation and in code names.
 
 **Rycode.** A hub with three HOME marks in a row: Economics, Risk, and A.I. Live site: https://rycode.dev. A.I. is the brain mark. There is no Research door and no Insights door.
 
-**Home.** Charcoal `#080a10` emptiness at `/`. Three marks in a row: Economics, Risk, A.I. The A.I. mark is the brain drawing at `public/landing/hub-brain.webp`. Square Ry 26 in a corner. Quiet charcoal A.I. tape at the top of HOME only (`public/ai-tape.json`, fetch on the client, links to `/ai`). Quiet charcoal Macro tape at the bottom of HOME only (`public/tape.json`, fetch on the client, links to `/economics`). Not on other pages. Inter only. No cyan, no floor grid, no glass windows, no coverflow, no hero sentence.
+**Home.** Charcoal `#080a10` at `/`. One serif sentence, then three doors: Economics, Risk, A.I., in a row on desktop and stacked on phones. Each door shows one live number and a small drawing of it, built by `src/lib/home-doors.ts`: the 10-year yield against 5%, how far oil is from $100, and the top score in the compare table. The A.I. mark is the brain drawing at `public/landing/hub-brain.webp`. Square Ry 26 in a corner. Quiet charcoal A.I. tape at the top of HOME only (`public/ai-tape.json`, fetch on the client, links to `/ai`). Quiet charcoal Macro tape at the bottom of HOME only (`public/tape.json`, fetch on the client, links to `/economics`). Not on other pages. No cyan, no floor grid, no glass windows, no coverflow.
 
 **Brain.** The supplied brain drawing at `public/landing/hub-brain.webp`. It is the A.I. HOME door, in a 40px box, linking to `/ai`. Same white weight as the other two doors. The overhead wireframe webp stays on the A.I. masthead. Not a glass window, not a chip card, not a hero.
 
@@ -30,6 +30,6 @@ Glossary for this repo. Use these words in conversation and in code names.
 
 **Chrome.** Shared masthead, logo, and footer.
 
-**Landing look.** Charcoal shell in `landing.css` for home + 404. Home is charcoal emptiness (`hub.css`). Not Economics. Not Risk. Not `/ai`. No chip photo, no coverflow.
+**Landing look.** Charcoal shell in `landing.css` for home + 404. Home is one sentence and three doors (`hub.css`). Not Economics. Not Risk. Not `/ai`. No chip photo, no coverflow.
 
 **Worktree.** A linked working copy of this git repo that T3 Code creates for a thread. Same history as the main checkout. Different folder. Merge back through git.

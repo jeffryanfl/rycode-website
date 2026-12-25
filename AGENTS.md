@@ -2,7 +2,7 @@
 
 Hub with three HOME marks in a row: Economics, Risk, and A.I. A.I. is the brain mark. Live at https://rycode.dev. Built with Astro 7, deployed on Netlify.
 
-This file is the map for any AI that works on this repo. Read `CONTEXT.md` for the site's words. Home is charcoal emptiness with three marks in a row, a quiet A.I. tape at the top from `public/ai-tape.json` (HOME only; links to `/ai`), and a quiet Macro tape at the bottom from `public/tape.json` (HOME only; links to `/economics`). Do not copy openai.com, grok.com, or x.ai.
+This file is the map for any AI that works on this repo. Read `CONTEXT.md` for the site's words. Home is charcoal: one serif sentence, then three doors, each with one live number and a small drawing of it (`src/lib/home-doors.ts`; never type a number into `index.astro`), a quiet A.I. tape at the top from `public/ai-tape.json` (HOME only; links to `/ai`), and a quiet Macro tape at the bottom from `public/tape.json` (HOME only; links to `/economics`). Do not copy openai.com, grok.com, or x.ai.
 
 ## Commands
 
@@ -30,7 +30,7 @@ Live routes: home (`/`), Economics (`/economics/saas/` tracker included), Risk, 
 | `src/components/` | Shared pieces (`RiskWatch.astro`, `RiskWatchList.astro`, bench charts, rails). The living facts strip, decoder, and path diagram used by the pulled essays are in `docs/archive/components/`; their fact sheets are in `docs/archive/<door>/`. |
 | `src/styles/global.css` | Type, radii, shared chrome. Charcoal defaults. |
 | `src/styles/landing.css` | Charcoal landing shell for home + 404. No chip, no coverflow. |
-| `src/styles/hub.css` | Charcoal home: Economics, Risk, and A.I. marks, square Ry. Three doors in one row at every width. |
+| `src/styles/hub.css` | Charcoal home: one sentence, then the Economics, Risk, and A.I. doors, each with a live number. One row on desktop, stacked on phones. |
 | `src/styles/opinions.css` | Charcoal Opinions card grid + piece chrome. Chat-bubble raster. No cyan. |
 | `src/styles/paper.css` | Charcoal A.I. paper pages (`/ai/glossary/`, `/ai/what-xai-has-running/`, `/ai/swarms/what-an-agent-swarm-is/`). Off-white hairlines. No cyan. |
 | `src/styles/ai.css` | Charcoal A.I. landing, lab doors, model pages, and the agents digest. No cyan. |
@@ -134,9 +134,9 @@ Astro is already the stack for `src/`. Do not add another framework. Do not rewr
 
 ## Look and feel
 
-Home is charcoal emptiness (`#080a10`): Economics chart, Risk triangle, and the A.I. brain, square Ry. Quiet charcoal A.I. tape at the top of HOME only, from `public/ai-tape.json` (asOf + up to three `Tag · text` lines, whole strip to `/ai`). Quiet charcoal Macro tape at the bottom of HOME only, from `public/tape.json` (asOf + up to three `Tag · text` lines, whole strip to `/economics`). Do not put either tape on `/ai`, `/economics`, `/opinions`, 404, or other doors. Do not invent prices or extra lines. Inter only. No dollar, shield, COSO cube, cyan, glass, or hero sentence. `/ai` is charcoal. `/economics` is a charcoal index. `/risk` is a charcoal index. `/opinions` is a charcoal card grid. Risk analyses use the charcoal digest rail.
+Home is charcoal (`#080a10`): one serif sentence, then the Economics chart, Risk triangle, and A.I. brain, each with one live number from `src/lib/home-doors.ts`, square Ry. Orange on a HOME number means it is at or past its line, and the caption says so in words. Quiet charcoal A.I. tape at the top of HOME only, from `public/ai-tape.json` (asOf + up to three `Tag · text` lines, whole strip to `/ai`). Quiet charcoal Macro tape at the bottom of HOME only, from `public/tape.json` (asOf + up to three `Tag · text` lines, whole strip to `/economics`). Do not put either tape on `/ai`, `/economics`, `/opinions`, 404, or other doors. Do not invent prices or extra lines. Newsreader for the sentence and the numbers, Inter for the rest. No dollar, shield, COSO cube, cyan, or glass. `/ai` is charcoal. `/economics` is a charcoal index. `/risk` is a charcoal index. `/opinions` is a charcoal card grid. Risk analyses use the charcoal digest rail.
 
-- Type: Inter on the hub and on Economics/Risk. Newsreader for research claims. Geist Mono for research dates and data. Hardware plate uses Inter, Geist Mono, and italic Newsreader for the two claims.
+- Type: Inter on the hub (Newsreader for its sentence and numbers) and on Economics/Risk. Newsreader for research claims. Geist Mono for research dates and data. Hardware plate uses Inter, Geist Mono, and italic Newsreader for the two claims.
 - Hub values live in `hub.css`. Landing values in `landing.css` are the charcoal shell for home + 404. `/economics` uses `economics.css`: charcoal index and essays, no cyan. `/ai` landing, lab doors, model pages, and the agents essay use `ai.css`: charcoal, no cyan. A.I. paper pages use `paper.css` (charcoal, off-white hairlines, no cyan). Risk briefs use `risk.css` digest. `/opinions` uses `opinions.css`: charcoal card grid and pieces, no cyan. Cyan stays off the live journal.
 - Accessibility: semantic HTML, `aria-label` on controls, skip link, `:focus-visible`, `prefers-reduced-motion`.
 
