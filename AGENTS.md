@@ -58,7 +58,8 @@ Pages read these `public/*.json` feeds at build time. Never type a feed number i
 
 | Feed | Written by | When |
 |---|---|---|
-| `tape.json`, `ai-tape.json` | Tape routine | Morning push writes these two only. After-close push writes `tape.json`. |
+| `ai-tape.json` | Tape routine | Morning push |
+| `tape.json` | Tape routine | After-close push, then the 5:45 PM push with the final oil close |
 | `ai-feed-history.json` | `node scripts/update-ai-feed-history.mjs` (merges `feed[]` from `ai-tape.json`) | Morning push, after `ai-tape.json` is written |
 | `macro-history.json` | After-close routine | After-close push |
 | `economics-rail.json` | `node scripts/update-economics-rail.mjs` (yields, oil, debt, TGA) | After-close push |
