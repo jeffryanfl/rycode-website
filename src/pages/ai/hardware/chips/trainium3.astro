@@ -43,6 +43,10 @@ import '../../../../styles/ai.css';
       </table>
     </div>
     <p>An UltraServer is a group of servers wired as one machine. UltraServers then join into EC2 UltraClusters 3.0, which AWS says scale to hundreds of thousands of chips (<a href="https://aws.amazon.com/ec2/instance-types/trn3/">AWS, Trn3</a>).</p>
+    <h2 class="ai-model-section">Trainium3SR</h2>
+    <p>On 1 December 2026 Amazon announced Trainium3SR, a system that pairs Trainium3 with a new chip built around SRAM, small and very fast memory on the chip itself (<a href="https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip">Amazon, 1 December 2026</a>). Trainium3 reads the prompt, and the new chip writes the answer. Amazon says its Ergo model reaches up to 2,200 output tokens per second on the pair, against more than 400 on Trainium3 alone. A token is a small chunk of text. Trainium3SR is in limited preview, and Amazon hasn't published the new chip's memory size or compute.</p>
+    <h2 class="ai-model-section">What comes next: Trainium4</h2>
+    <p>Amazon says Trainium4 will be available in the second half of 2027. It is now aiming for 10 times the compute, 5 times the memory bandwidth, and 2 times the memory of Trainium3. Its first goal, set in December 2025, was at least 6 times the compute and 4 times the bandwidth (<a href="https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip">Amazon, 1 December 2026</a>).</p>
     <h2 class="ai-model-section">What AWS claims</h2>
     <ul>
       <li>Up to 4.4 times the performance, 3.9 times the memory bandwidth, and 4 times the performance per watt of Trn2 UltraServers. These are AWS's own figures.</li>
@@ -51,6 +55,7 @@ import '../../../../styles/ai.css';
 
     <h2 class="ai-model-section">Sources</h2>
     <ul class="ai-model-sources">
+      <li><a href="https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip">Amazon, Trainium3SR and Trainium4 update (1 Dec 2026)</a></li>
       <li><a href="https://awsdocs-neuron.readthedocs-hosted.com/en/latest/about-neuron/arch/neuron-hardware/trainium3.html">AWS Neuron, Trainium3 architecture</a></li>
       <li><a href="https://aws.amazon.com/ec2/instance-types/trn3/">AWS, Amazon EC2 Trn3 UltraServers</a></li>
       <li><a href="https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-ec2-trn3-ultraservers/">AWS What's New, Trn3 UltraServers (Dec 2025)</a></li>

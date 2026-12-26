@@ -4,21 +4,46 @@ import '../../../../styles/ai.css';
 ---
 
 <Layout
-  title="Ascend 910C - Hardware - Rycode"
-  description="The Ascend 910C is Huawei's current AI chip. Up to 384 of them form the Atlas 900 A3 SuperPoD, rated by Huawei at up to 307.2 PFLOPS of FP16, with 128 GB of memory per chip."
+  title="Ascend 950 - Hardware - Rycode"
+  description="Ascend 950 is Huawei's newest AI chip series. The 950DT, in the Atlas 950 SuperPoD, has 96 GB of memory at 4 TB/s. The 950PR, on the Atlas 350 card, has 112 GB at 1.4 TB/s."
   variant="ai"
 >
   <article class="ai-model">
     <p class="ai-model-kicker">Hardware · Chips</p>
-    <h1 class="ai-model-title">Ascend 910C</h1>
-    <p class="ai-model-dek">Ascend is Huawei's line of AI chips. Huawei launched the Ascend 910 in 2019, and in 2025 the Ascend 910C became its best-known chip as Huawei scaled up its Atlas 900 A3 SuperPoD, according to Huawei's rotating chairman Eric Xu (<a href="https://www.huawei.com/en/news/2025/9/hc-xu-keynote-speech">Huawei, Eric Xu keynote at Huawei Connect 2025</a>). Reuters calls the Ascend line Huawei's "main competitive offering to Nvidia's AI chips" and the 910C its current chip on the market (<a href="https://www.reuters.com/world/china/key-products-huaweis-ai-chips-computing-power-roadmap-2025-09-18/">Reuters, 18 September 2025</a>).</p>
+    <h1 class="ai-model-title">Ascend 950</h1>
+    <p class="ai-model-dek">Ascend is Huawei's line of AI chips. The newest series, the Ascend 950, comes in two versions built on the same silicon: the 950PR, aimed at reading prompts and making recommendations, and the 950DT, aimed at writing answers and training models (<a href="https://www.huawei.com/en/news/2025/9/hc-xu-keynote-speech">Huawei, Eric Xu keynote, 18 September 2025</a>). On 17 September 2026 Huawei said its Atlas 950 SuperPoD, built on the 950DT, "is seeing large-scale commercial use" (<a href="https://www.huawei.com/en/news/2026/9/hc-wang-keynote">Huawei, David Wang keynote</a>). The chip before it, the 910C, is lower on this page.</p>
     <hr class="ai-model-rule" />
 
-    <h2 class="ai-model-section">The chip</h2>
+    <h2 class="ai-model-section">The two 950 chips</h2>
+    <div class="ai-model-table-wrap">
+      <table class="ai-model-table ai-model-table--prose">
+        <thead><tr><th scope="col">Figure</th><th scope="col">950DT, in the Atlas 950 SuperPoD</th><th scope="col">950PR, on the Atlas 350 card</th></tr></thead>
+        <tbody>
+          <tr><td>Compute, MXFP4</td><td>1.78 PFLOPS, our division</td><td>1.56 PFLOPS</td></tr>
+          <tr><td>Compute, MXFP8 or HiF8</td><td>0.92 PFLOPS, our division</td><td>0.80 PFLOPS</td></tr>
+          <tr><td>Compute, FP16 or BF16</td><td>0.49 PFLOPS, our division</td><td>0.43 PFLOPS</td></tr>
+          <tr><td>Memory</td><td>96 GB</td><td>112 GB HBM</td></tr>
+          <tr><td>Memory bandwidth</td><td>4 TB/s</td><td>1.4 TB/s</td></tr>
+          <tr><td>Power</td><td>Not stated per chip</td><td>Up to 600 W for the card</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>These are Huawei's figures, from its <a href="https://www.hiascend.com/en/hardware/cluster?tag=950">Atlas 950 SuperPoD page</a> and its <a href="https://www.hiascend.com/hardware/accelerator-card">Atlas 350 page</a>, which is in Chinese. Huawei prints compute for a 64-chip cabinet: 114.1 PFLOPS of MXFP4, 58.8 of MXFP8, and 31.1 of FP16. The 950DT column divides those by 64. Huawei doesn't say whether the figures are dense or sparse. A PFLOPS is a thousand trillion math operations per second. FP4, FP8, and FP16 store each number in 4, 8, or 16 bits, MX in front means a shared-scale version of the format, and HiF8 is Huawei's own 8-bit format.</p>
+    <p>The 950DT that Huawei lists today has less memory than it first announced. In September 2025 Xu said the chip would have 144 GB. The product page lists 96 GB.</p>
+
+    <h2 class="ai-model-section">Atlas 950 SuperPoD</h2>
+    <p>A SuperPoD is a group of chips wired together to work like one computer. Huawei's page offers the Atlas 950 with 64 or 1,024 chips, rated at up to 0.9 EFLOPS of FP8. An EFLOPS is a thousand PFLOPS. In September 2025 Huawei had planned for up to 8,192 chips in one SuperPoD.</p>
+
+    <h2 class="ai-model-section">Where it stands</h2>
+    <p>On 30 November 2026 Huawei Cloud said its Ascend 950 computing service opened to customers worldwide (<a href="https://www.huaweicloud.com/partners/support/news/latestnews/20261130.html">Huawei Cloud, in Chinese</a>). The notice doesn't say which version of the chip the service uses.</p>
+    <p>Accounts of how far along the 950DT is don't match. In an interview reported on 1 December 2026, Xu said the first Ascend 950 supply was mainly the PR version, that shipments were still not large, and that 950DT systems were still in testing, with volume supply expected at the end of 2026 or early 2027 (<a href="https://pandaily.com/huawei-cloud-lingqu-ascend-950-overseas-commercial-service">Pandaily, 1 December 2026</a>). That is more cautious than Huawei's September statement.</p>
+
+    <h2 class="ai-model-section">The chip before: Ascend 910C</h2>
+    <p>The 910C became Huawei's best-known AI chip in 2025, as the company scaled up its Atlas 900 A3 SuperPoD. By September 2026 Huawei said more than 1,000 of those SuperPoDs were deployed (<a href="https://www.huawei.com/en/news/2026/9/hc-wang-keynote">Huawei, David Wang keynote</a>).</p>
     <p>Huawei researchers describe the chip in the Atlas 900 A3 SuperPoD as two identical compute dies in one package, sharing eight memory stacks and linked by a fast connection between the dies (<a href="https://arxiv.org/abs/2506.12708">Huawei, Serving Large Language Models on Huawei CloudMatrix384</a>). A die is one piece of silicon. Each die has 24 AI cube cores for matrix math and 48 AI vector cores for simpler math on lists of numbers. The chip runs FP16, BF16, and INT8, number formats that store each value in 16 or 8 bits. It has no dedicated FP8 support.</p>
 
     <h2 class="ai-model-section">Atlas 900 A3 SuperPoD</h2>
-    <p>Huawei launched the Atlas 900 A3 SuperPoD in March 2025. A SuperPoD is a group of chips wired together to work like one computer. Huawei's product page lists these figures (<a href="https://e.huawei.com/cn/products/computing/ascend/atlas-900-a3-superpod">Huawei, Atlas 900 A3 SuperPoD</a>):</p>
+    <p>Huawei launched the Atlas 900 A3 SuperPoD in March 2025. Huawei's product page lists these figures (<a href="https://e.huawei.com/cn/products/computing/ascend/atlas-900-a3-superpod">Huawei, Atlas 900 A3 SuperPoD</a>):</p>
     <div class="ai-model-table-wrap">
       <table class="ai-model-table ai-model-table--prose">
         <thead>
@@ -38,18 +63,22 @@ import '../../../../styles/ai.css';
         </tbody>
       </table>
     </div>
-    <p>A PFLOPS is a thousand trillion math operations per second. Our own division, not a Huawei figure: split evenly over 384 chips, 307.2 PFLOPS is 800 TFLOPS of FP16 per chip. Huawei's page names the chip as Ascend 910; Xu's keynote says the SuperPoD packs up to 384 Ascend 910C chips and puts it at up to 300 PFLOPS.</p>
-    <p>CloudMatrix384 is the cloud service Huawei Cloud built on these SuperPoDs. By September 2025 Huawei said it had deployed more than 300 Atlas 900 A3 SuperPoDs for more than 20 customers in fields like internet services, telecoms, and manufacturing.</p>
+    <p>Our own division, not a Huawei figure: split evenly over 384 chips, 307.2 PFLOPS is 800 TFLOPS of FP16 per chip. Huawei's page names the chip as Ascend 910; Xu's keynote says the SuperPoD packs up to 384 Ascend 910C chips and puts it at up to 300 PFLOPS.</p>
+    <p>CloudMatrix384 is the cloud service Huawei Cloud built on these SuperPoDs.</p>
 
     <h2 class="ai-model-section">What comes next</h2>
-    <p>At Huawei Connect on 18 September 2025, Xu named three new series: Ascend 950, 960, and 970. He said the Ascend 950 chips will have 2 TB/s of interconnect bandwidth, 2.5 times the 910C, and support for more number formats, including FP8 and a 4-bit format, MXFP4. The Atlas 950 SuperPoD is planned with up to 8,192 Ascend 950DT chips. Reuters reported the 950 was due in the first quarter of 2026.</p>
+    <p>Huawei said in September 2026 that the Ascend 960DT will be available in the first quarter of 2027 and the 960PR in the third quarter. The Ascend 970 is planned for 2028 and the 980 for 2029 (<a href="https://www.huawei.com/en/news/2026/9/hc-wang-keynote">Huawei, David Wang keynote</a>).</p>
 
     <h2 class="ai-model-section">Sources</h2>
     <ul class="ai-model-sources">
+      <li><a href="https://www.huawei.com/en/news/2026/9/hc-wang-keynote">Huawei, Advancing the Agentic World, David Wang keynote (17 Sep 2026)</a></li>
+      <li><a href="https://www.hiascend.com/en/hardware/cluster?tag=950">Huawei, Atlas 950 SuperPoD product page</a> (checked 26 Dec 2026)</li>
+      <li><a href="https://www.hiascend.com/hardware/accelerator-card">Huawei, Atlas 350 product page, in Chinese</a> (checked 26 Dec 2026)</li>
+      <li><a href="https://www.huaweicloud.com/partners/support/news/latestnews/20261130.html">Huawei Cloud, Ascend 950 service opens worldwide, in Chinese (30 Nov 2026)</a></li>
+      <li><a href="https://pandaily.com/huawei-cloud-lingqu-ascend-950-overseas-commercial-service">Pandaily, Huawei Cloud Ascend 950 overseas service and Xu interview (1 Dec 2026)</a></li>
       <li><a href="https://www.huawei.com/en/news/2025/9/hc-xu-keynote-speech">Huawei, Groundbreaking SuperPoD Interconnect, Eric Xu keynote (18 Sep 2025)</a></li>
       <li><a href="https://e.huawei.com/cn/products/computing/ascend/atlas-900-a3-superpod">Huawei, Atlas 900 A3 SuperPoD product page</a></li>
       <li><a href="https://arxiv.org/abs/2506.12708">Huawei, Serving Large Language Models on Huawei CloudMatrix384 (arXiv)</a></li>
-      <li><a href="https://www.reuters.com/world/china/key-products-huaweis-ai-chips-computing-power-roadmap-2025-09-18/">Reuters, Key products in Huawei's AI chips and computing power roadmap (18 Sep 2025)</a></li>
     </ul>
   </article>
 </Layout>

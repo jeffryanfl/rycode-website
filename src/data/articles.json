@@ -1150,8 +1150,8 @@
   },
   {
     "href": "/ai/hardware/chips/ascend/",
-    "title": "Ascend 910C",
-    "description": "The Ascend 910C is Huawei's current AI chip. Up to 384 of them form the Atlas 900 A3 SuperPoD, rated by Huawei at up to 307.2 PFLOPS of FP16, with 128 GB of memory per chip.",
+    "title": "Ascend 950",
+    "description": "Ascend 950 is Huawei's newest AI chip series. The 950DT, in the Atlas 950 SuperPoD, has 96 GB of memory at 4 TB/s. The 950PR, on the Atlas 350 card, has 112 GB at 1.4 TB/s.",
     "date": "2026-10-09",
     "section": "ai",
     "series": "ai-hardware",
@@ -1174,8 +1174,8 @@
   },
   {
     "href": "/ai/hardware/chips/cerebras-wse/",
-    "title": "Cerebras WSE-3",
-    "description": "The Cerebras WSE-3 is one chip the size of a silicon wafer: 4 trillion transistors, 900,000 AI cores, 44 GB of on-chip SRAM, and 125 PFLOPS of peak AI compute.",
+    "title": "Cerebras WSE-3 Turbo",
+    "description": "The Cerebras WSE-3 Turbo is one chip the size of a silicon wafer: 4 trillion transistors, 900,000 AI cores, 44 GB of on-chip SRAM, and 250 PFLOPS of AI compute, twice the WSE-3.",
     "date": "2026-10-09",
     "section": "ai",
     "series": "ai-hardware",
