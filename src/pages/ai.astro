@@ -65,7 +65,7 @@ const week = loadAiWeekTicker();
             <svg viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true"><path d="M0 500H1000"></path><path class="best" d={map.path}></path></svg>
             {map.dots.map((d, i) => (
               <a
-                class:list={['map-dot', { 'is-best': d.best, 'is-on': i === 0 }]}
+                class:list={['map-dot', { 'is-best': d.best, 'is-on': i === 0, 'is-right': d.x > 50 }]}
                 href={d.href}
                 data-side={d.side}
                 data-score={d.score}

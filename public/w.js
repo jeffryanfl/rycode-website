@@ -13,7 +13,7 @@
       var cs = v.getComputedStyle(e);
       if (/auto|scroll/.test(cs.overflowX) && e.scrollWidth > e.clientWidth + 1) sc.push(name(e) + ' ' + e.scrollWidth + '>' + e.clientWidth);
       var r = e.getBoundingClientRect(); if (!r.width || cs.position === 'fixed' || (r.right <= w + 1 && r.left >= -1)) return;
-      for (var p = e.parentElement; p && p.id !== 'site'; p = p.parentElement) if (v.getComputedStyle(p).overflowX !== 'visible') return;
+      for (var p = e.parentElement; p && p.id !== 'site'; p = p.parentElement) { var ox = v.getComputedStyle(p).overflowX; if (/auto|scroll/.test(ox) || p.classList.contains('ticker-view') || p.classList.contains('visually-hidden')) return; if (ox !== 'visible') { if (e.children.length || !e.textContent.trim() || cs.opacity === '0' || r.width < 3) return; out.push('CUT ' + name(e) + ' ' + e.textContent.trim().slice(0, 24) + ' ' + Math.round(r.right)); return; } }
       out.push(name(e) + ' ' + Math.round(r.left) + '..' + Math.round(r.right) + (cs.opacity === '0' ? ' hidden' : ''));
     });
     return { page: Math.max(d.documentElement.scrollWidth, d.body.scrollWidth), out: out, sc: sc };

@@ -160,3 +160,10 @@
   .map-pick { gap: 0.25rem 1.5rem; padding-block: 1rem; font-size: 1.06rem; }
   .map-pick strong { flex-basis: 100%; font-size: 1.5rem; }
 }
+
+/* Phones: a tapped model's label hangs under its dot and grows toward the middle, so it is never cut off. */
+@media (max-width: 720px) {
+  #site .map-dot:not(.is-best) span { inset: 26px auto auto -4px; padding: 0 4px; background: var(--lilac); }
+  #site .map-dot.is-right:not(.is-best) span { inset: 26px -4px auto auto; }
+  #site .map-dot:not(.is-best):hover span, #site .map-dot:not(.is-best):focus-visible span { opacity: 1; }
+}
