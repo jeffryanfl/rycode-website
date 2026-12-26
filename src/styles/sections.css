@@ -173,3 +173,5 @@
 .fold > summary { padding: 1.1rem 0; font-size: 1.32rem; font-weight: 620; line-height: 1.25; cursor: pointer; }
 .fold > summary:hover { text-decoration: underline; text-underline-offset: 5px; }
 .tile em { font-style: normal; }
+#site .fold { margin-block: 2.5rem 0; padding-block: 0; }
+#site .fold > .rw { margin-top: 0; padding-bottom: 1.5rem; }
