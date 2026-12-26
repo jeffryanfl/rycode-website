@@ -5,7 +5,9 @@ import Layout from '../layouts/Layout.astro';
 import EconomicsRail from '../components/EconomicsRail.astro';
 import RiskWatchList from '../components/RiskWatchList.astro';
 import { findArticle, formatDate } from '../lib/site';
+import { borrowingCosts, jobsAndPrices, tenYearHistory } from '../lib/bands';
 import '../styles/economics.css';
+import '../styles/sections.css';
 
 const rail = JSON.parse(
   fs.readFileSync(path.join(process.cwd(), 'public', 'economics-rail.json'), 'utf8'),
@@ -33,6 +35,12 @@ const cards = pieces.map((piece) => {
     dateLabel: article?.date ? formatDate(article.date) : '',
   };
 });
+
+const ten = tenYearHistory();
+const { jobs, prices } = jobsAndPrices();
+const costs = borrowingCosts();
+const last = ten.values.length - 1;
+const data = JSON.stringify({ kind: 'long', values: ten.values, pct: ten.pct, labels: ten.labels });
 ---
 
 <Layout
@@ -40,44 +48,74 @@ const cards = pieces.map((piece) => {
   description="Prices, cycles, and trade-offs."
   variant="economics"
 >
-  <div slot="economics-identity" class="economics-identity-block">
-    <h1 class="economics-identity">
-      <img class="economics-glyph" src="/landing/hub-economics.webp" alt="" width="81" height="72" />
-      Economics
-    </h1>
+  <div class="page-band">
+    <h1>{ten.headline}</h1>
+    <p>{ten.lead}</p>
   </div>
 
-  <div class="economics-watch">
+  <div class="bleed" data-timeline={data}>
+    <div class="plot plot-scrub long on-dark">
+      <svg viewBox="0 0 1000 360" preserveAspectRatio="none" role="img" aria-label={`10-year Treasury yield at the end of each quarter since ${ten.from}, now ${ten.values[last].toFixed(2)}%.`}>
+        <path class="area" d={ten.area}></path>
+        <path class="limit" d={`M0 ${ten.lineY}H1000`}></path>
+        <path d={ten.path}></path>
+      </svg>
+      <span class="plot-note" style={`top: ${((ten.lineY / 360) * 100).toFixed(1)}%`}>{ten.line}% line</span>
+      <span class="plot-line" style="left: 97%"></span>
+      <span class="plot-dot" style={`left: 97%; top: ${ten.pct[last]}%`}></span>
+    </div>
+    <div class="long-scrub on-dark">
+      <label for="quarter" data-put="when">{ten.labels[last]}, {ten.values[last].toFixed(2)}%</label>
+      <div><input class="scrub" id="quarter" type="range" min="0" max={last} step="1" value={last} aria-valuetext={`${ten.labels[last]}, ${ten.values[last].toFixed(2)}%`} /></div>
+    </div>
+  </div>
+
+  <div class="halves bleed">
+    <section>
+      <div><h2 class="h-mid">{jobs.title}</h2><p>{jobs.text}</p></div>
+      <div>
+        <div class="plot" role="img" aria-label={`Jobs added or cut each month from ${jobs.from} to ${jobs.to}.`}>
+          {jobs.bars.map((b) => <span class:list={['jobs-bar', { 'is-cut': b.cut, 'is-last': b.last }]} style={`left: ${b.left.toFixed(2)}%; width: ${b.width.toFixed(2)}%; top: ${b.top.toFixed(1)}%; height: ${b.height.toFixed(1)}%`}></span>)}
+          <span class="jobs-zero" style={`top: ${jobs.zero.toFixed(1)}%`}></span>
+        </div>
+        <div class="ends"><span>{jobs.from}</span><span>{jobs.to}</span></div>
+      </div>
+    </section>
+    <section>
+      <div><h2 class="h-mid">{prices.title}</h2><p>{prices.text}</p></div>
+      <div>
+        <div class="plot">
+          <svg viewBox="0 0 1000 240" preserveAspectRatio="none" role="img" aria-label={`PCE inflation from ${prices.from} to ${prices.to}, now ${prices.now}%, and ${prices.coreNow}% without food and energy.`}>
+            <path class="limit" d={`M0 ${prices.targetY}H1000`}></path>
+            <path class="core" d={prices.core}></path>
+            <path d={prices.pce}></path>
+          </svg>
+          <span class="plot-note" style={`top: ${((prices.targetY / 240) * 100).toFixed(1)}%`}>Fed target, 2%</span>
+        </div>
+        <div class="ends"><span><i class="key" aria-hidden="true"></i>All prices, {prices.now}%</span><span><i class="key" style="--key: #2e8b73" aria-hidden="true"></i>Without food and energy, {prices.coreNow}%</span></div>
+      </div>
+    </section>
+  </div>
+
+  <section class="block" aria-labelledby="costs">
+    <h2 class="h-big" id="costs">What money costs</h2>
+    <table class="costs">
+      <thead class="visually-hidden"><tr><th scope="col">Rate</th><th scope="col">Latest</th><th scope="col">Date</th></tr></thead>
+      <tbody>{costs.map((c) => <tr><th scope="row">{c.name}</th><td>{c.value}</td><td>{c.date}</td></tr>)}</tbody>
+    </table>
+  </section>
+
+  <section class="block" aria-labelledby="econ-briefs">
+    <h2 class="h-big" id="econ-briefs">Economics briefs</h2>
+    <ul class="tiles">
+      {cards.map((piece) => <li><a class="tile" href={piece.href}><b>{piece.title}</b><span>{piece.dek}</span></a></li>)}
+      <li><a class="tile" style="--tile-bg: #fff" href="/economics/saas/"><b>SaaS tracker</b><span>Twenty-three public subscription software companies by sector, updated every Friday close, with the numbers from their SEC filings.</span></a></li>
+    </ul>
+  </section>
+
+  <div class="block economics-watch">
     <RiskWatchList list="economics" headingClass="economics-section" />
   </div>
-
-  <div class="economics-landing">
-    <div class="economics-landing-main">
-      <ul class="economics-index">
-        {cards.map((piece) => (
-          <li class="economics-piece-card">
-            {piece.dateLabel && (
-              <p class="economics-piece-meta">
-                <time datetime={piece.date}>{piece.dateLabel}</time>
-              </p>
-            )}
-            <h2 class="economics-piece-title">
-              <a href={piece.href}>{piece.title}</a>
-            </h2>
-            <p class="economics-piece-dek">{piece.dek}</p>
-          </li>
-        ))}
-      </ul>
-      <h2 class="economics-section">SaaS</h2>
-      <ul class="economics-index economics-index--saas">
-        <li class="economics-piece-card">
-          <h3 class="economics-piece-title">
-            <a href="/economics/saas/">SaaS tracker</a>
-          </h3>
-          <p class="economics-piece-dek">Twenty-three public subscription software companies by sector, updated every Friday close, with the numbers from their SEC filings.</p>
-        </li>
-      </ul>
-    </div>
-    <EconomicsRail rail={rail} />
-  </div>
+  <div class="economics-rail-row"><EconomicsRail rail={rail} /></div>
+  <script is:inline src="/timeline.js" defer></script>
 </Layout>

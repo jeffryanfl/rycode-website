@@ -1,4 +1,5 @@
 ---
+/** Three bands, one for each subject, stepped along one timeline. */
 interface Props {
   class?: string;
 }
@@ -6,11 +7,11 @@ interface Props {
 const { class: className } = Astro.props;
 ---
 
-<a href="/" class:list={['masthead-home', className]}>
-  <svg viewBox="0 0 56 56" fill="none" aria-hidden="true" width="56" height="56">
-    <rect x="1" y="1" width="54" height="54" stroke="currentColor" stroke-width="1"></rect>
-    <text x="9" y="19" fill="currentColor" font-family="Inter, sans-serif" font-size="11" font-weight="500">26</text>
-    <text x="28" y="44" text-anchor="middle" fill="currentColor" font-family="Inter, sans-serif" font-size="20" font-weight="650">Ry</text>
+<a href="/" class:list={['brand', className]}>
+  <svg viewBox="0 0 34 30" width="34" height="30" aria-hidden="true">
+    <rect class="brand-1" width="24" height="9"></rect>
+    <rect class="brand-2" x="5" y="10.5" width="24" height="9"></rect>
+    <rect class="brand-3" x="10" y="21" width="24" height="9"></rect>
   </svg>
-  <span class="masthead-wordmark">Rycode</span>
+  <span>Rycode</span>
 </a>

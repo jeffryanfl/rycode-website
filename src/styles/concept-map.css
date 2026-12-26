@@ -6,7 +6,7 @@
 
 .concept-map h1 {
   margin: 0 0 0.4rem;
-  font-family: Newsreader, Georgia, serif;
+  font-family: var(--font-sans);
   font-weight: 500;
   font-size: clamp(2rem, 4vw, 2.6rem);
   letter-spacing: -0.02em;
@@ -16,7 +16,7 @@
 .concept-map-intro {
   margin: 0 0 0.75rem;
   max-width: 40rem;
-  font-family: Newsreader, Georgia, serif;
+  font-family: var(--font-sans);
   font-size: 1.05rem;
   line-height: 1.45;
   color: var(--text-muted);
@@ -135,17 +135,16 @@
 .concept-search-list button[aria-selected="true"],
 .concept-search-list button:hover,
 .concept-search-list button:focus-visible {
-  background: rgba(248, 250, 252, 0.08);
+  background: rgba(11, 38, 33, 0.08);
   outline: none;
 }
 
 .concept-search-kind {
   display: block;
   color: var(--text-faint);
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 0.75rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  letter-spacing: 0;
 }
 
 .concept-map-svg {
@@ -257,7 +256,7 @@ html.js .concept-map-tools {
 }
 
 .concept-map-svg.is-active .concept-edge.is-hot {
-  stroke: rgba(248, 250, 252, 0.88);
+  stroke: rgba(11, 38, 33, 0.88);
   stroke-width: 1.7;
 }
 
@@ -282,11 +281,10 @@ html.js .concept-panel {
 .concept-panel-kicker,
 .concept-panel h3 {
   margin: 0;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 0.75rem;
   font-weight: 400;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  letter-spacing: 0;
   color: var(--text-faint);
 }
 
@@ -302,7 +300,7 @@ html.js .concept-panel {
 .concept-panel-blurb,
 .concept-panel-empty {
   margin: 0;
-  font-family: Newsreader, Georgia, serif;
+  font-family: var(--font-sans);
   font-size: 1.02rem;
   line-height: 1.45;
   color: var(--text-muted);
@@ -350,7 +348,7 @@ html.js .concept-panel {
 
 .concept-panel-thesis {
   margin: 0.2rem 0 0;
-  font-family: Newsreader, Georgia, serif;
+  font-family: var(--font-sans);
   font-size: 0.98rem;
   line-height: 1.4;
   color: var(--text-muted);
@@ -359,7 +357,7 @@ html.js .concept-panel {
 .concept-panel time {
   display: block;
   margin-top: 0.15rem;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 0.75rem;
   color: var(--text-faint);
 }
@@ -378,8 +376,7 @@ html.js .concept-panel {
   font-family: var(--font-sans);
   font-size: 0.75rem;
   font-weight: 500;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0;
   color: var(--text-muted);
 }
 
@@ -397,7 +394,7 @@ html.js .concept-panel {
 
 .concept-map-fallback article > p {
   margin: 0 0 0.45rem;
-  font-family: Newsreader, Georgia, serif;
+  font-family: var(--font-sans);
   font-size: 1.02rem;
   line-height: 1.45;
   color: var(--text-muted);
@@ -421,14 +418,14 @@ html.js .concept-panel {
 .concept-map-fallback li span {
   display: block;
   margin-top: 0.15rem;
-  font-family: Newsreader, Georgia, serif;
+  font-family: var(--font-sans);
   color: var(--text-muted);
 }
 
 .concept-map-fallback time {
   display: block;
   margin-top: 0.1rem;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 0.75rem;
   color: var(--text-faint);
 }

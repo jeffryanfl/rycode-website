@@ -254,8 +254,8 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
 
   .rw-key {
     margin: -0.45rem 0 0.85rem;
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
     color: var(--risk-faint, var(--ink-3));
   }
 
@@ -269,11 +269,10 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
 
   .rw-head {
     padding: 0 0 0.45rem;
-    border-bottom: 1px solid var(--risk-hair, rgba(248, 250, 252, 0.16));
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    border-bottom: 1px solid var(--risk-hair, rgba(11, 38, 33, 0.16));
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    letter-spacing: 0;
     color: var(--risk-faint, var(--ink-3));
   }
 
@@ -285,7 +284,7 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
 
   .rw-row {
     padding: 0.95rem 0;
-    border-bottom: 1px solid var(--risk-hair, rgba(248, 250, 252, 0.16));
+    border-bottom: 1px solid var(--risk-hair, rgba(11, 38, 33, 0.16));
   }
 
   .rw-risk p,
@@ -302,7 +301,7 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
 
   .rw-name {
     font-family: var(--font-sans);
-    font-size: 0.95rem;
+    font-size: 0.98rem;
     font-weight: 600;
     line-height: 1.25;
     color: var(--risk-ink, var(--ink-1));
@@ -312,8 +311,7 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
     font-family: var(--font-sans);
     font-size: 12px;
     font-weight: 600;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
+    letter-spacing: 0;
     color: var(--chart-threshold);
     text-decoration: none;
   }
@@ -336,7 +334,7 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
   .rw-chain-head .rw-why {
     margin-top: 0.35rem;
     font-family: var(--font-sans);
-    font-size: 0.82rem;
+    font-size: 0.9rem;
     line-height: 1.45;
     color: var(--risk-muted, var(--ink-3));
   }
@@ -349,7 +347,7 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
 
   .rw-tracker {
     font-family: var(--font-sans);
-    font-size: 0.76rem;
+    font-size: 0.9rem;
     line-height: 1.3;
     color: var(--risk-muted, var(--ink-3));
     text-decoration: none;
@@ -363,15 +361,15 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
   }
 
   .rw-value {
-    font-family: var(--font-mono);
+    font-family: var(--font-sans);
     font-size: 1.1rem;
     font-weight: 500;
     color: var(--risk-ink, var(--ink-1));
   }
 
   .rw-date {
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
     color: var(--risk-faint, var(--ink-3));
   }
 
@@ -381,7 +379,7 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
 
   .rw-distance {
     font-family: var(--font-sans);
-    font-size: 0.76rem;
+    font-size: 0.9rem;
     font-weight: 500;
     line-height: 1.3;
     color: var(--chart-threshold);
@@ -396,7 +394,7 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
     display: block;
     height: 4px;
     border-radius: 2px;
-    background: linear-gradient(90deg, rgba(248, 250, 252, 0.12), color-mix(in srgb, var(--chart-threshold) 55%, transparent));
+    background: linear-gradient(90deg, rgba(11, 38, 33, 0.12), color-mix(in srgb, var(--chart-threshold) 55%, transparent));
   }
 
   .rw-gauge-mark {
@@ -412,8 +410,8 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
     display: flex;
     justify-content: space-between;
     margin-top: 0.25rem;
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
     color: var(--risk-faint, var(--ink-3));
   }
 
@@ -424,8 +422,8 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
   .rw-range {
     width: 100%;
     border-collapse: collapse;
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
     color: var(--risk-ink, var(--ink-1));
   }
 
@@ -438,21 +436,20 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
   }
 
   .rw-range thead th {
-    font-size: 0.75rem;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0;
     color: var(--risk-faint, var(--ink-3));
   }
 
   .rw-range tbody th {
-    font-size: 0.75rem;
+    font-size: 0.9rem;
     color: var(--risk-muted, var(--ink-3));
     width: 2.4rem;
   }
 
   .rw-range time {
     display: block;
-    font-size: 0.75rem;
+    font-size: 0.9rem;
     color: var(--risk-faint, var(--ink-3));
   }
 
@@ -467,7 +464,7 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
 
   .rw-chain {
     padding: 0;
-    border-bottom: 1px solid var(--risk-hair, rgba(248, 250, 252, 0.16));
+    border-bottom: 1px solid var(--risk-hair, rgba(11, 38, 33, 0.16));
   }
 
   /* Native disclosure: no script. The chevron turns when open. */
@@ -528,8 +525,8 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
 
   .rw-chain-headlines {
     line-height: 1.6;
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
     color: var(--risk-ink, var(--ink-1));
   }
 
@@ -549,8 +546,7 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
     font-family: var(--font-sans);
     font-size: 12px;
     font-weight: 600;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
+    letter-spacing: 0;
     color: var(--chart-threshold);
   }
 
@@ -559,10 +555,9 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
   }
 
   .rw-more-summary {
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    letter-spacing: 0;
     color: var(--risk-muted, var(--ink-3));
   }
 
@@ -585,8 +580,8 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
 
   .rw-chain-head .rw-chain-key {
     margin-top: 0.3rem;
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
     color: var(--risk-faint, var(--ink-3));
   }
 
@@ -605,9 +600,9 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
     gap: 0.25rem;
     min-width: 0;
     padding: 0.8rem 0.9rem 0.85rem;
-    border: 1px solid var(--risk-hair, rgba(248, 250, 252, 0.16));
+    border: 1px solid var(--risk-hair, rgba(11, 38, 33, 0.16));
     border-radius: var(--radius-card, 14px);
-    background: rgba(248, 250, 252, 0.02);
+    background: rgba(11, 38, 33, 0.02);
   }
 
   .rw-step p {
@@ -621,14 +616,13 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
     font-family: var(--font-sans);
     font-size: 12px;
     font-weight: 600;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
+    letter-spacing: 0;
     color: var(--chart-threshold);
   }
 
   .rw-step-arrow {
     letter-spacing: 0;
-    font-size: 0.95rem;
+    font-size: 0.98rem;
     color: var(--risk-faint, var(--ink-3));
   }
 
@@ -638,20 +632,20 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
 
   .rw-step-title {
     font-family: var(--font-sans);
-    font-size: 0.9rem;
+    font-size: 0.98rem;
     font-weight: 600;
     color: var(--risk-ink, var(--ink-1));
   }
 
   .rw-step .rw-step-sub {
     margin-top: 0.1rem;
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
     color: var(--risk-faint, var(--ink-3));
   }
 
   .rw-gauge-peak {
-    background: linear-gradient(90deg, rgba(248, 250, 252, 0.12), color-mix(in srgb, var(--chart-threshold) 60%, transparent));
+    background: linear-gradient(90deg, rgba(11, 38, 33, 0.12), color-mix(in srgb, var(--chart-threshold) 60%, transparent));
   }
 
   .rw-gauge-tick {
@@ -682,21 +676,20 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
     display: flex;
     flex-wrap: wrap;
     gap: 0.15rem 0.7rem;
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
     color: var(--risk-ink, var(--ink-1));
   }
 
   .rw-step-range > span:first-child {
     width: 100%;
-    font-size: 0.75rem;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0;
     color: var(--risk-faint, var(--ink-3));
   }
 
   .rw-step-range time {
-    font-size: 0.75rem;
+    font-size: 0.9rem;
     color: var(--risk-faint, var(--ink-3));
   }
 
@@ -707,13 +700,13 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
     gap: 0.1rem 0.5rem;
     margin-top: 0.3rem;
     padding-top: 0.4rem;
-    border-top: 1px solid rgba(248, 250, 252, 0.1);
+    border-top: 1px solid rgba(11, 38, 33, 0.1);
   }
 
   .rw-step-extra a {
     width: 100%;
     font-family: var(--font-sans);
-    font-size: 0.75rem;
+    font-size: 0.9rem;
     color: var(--risk-muted, var(--ink-3));
     text-decoration: none;
   }
@@ -722,7 +715,7 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
   .rw-step-extra-label {
     width: 100%;
     font-family: var(--font-sans);
-    font-size: 0.75rem;
+    font-size: 0.9rem;
     color: var(--risk-muted, var(--ink-3));
   }
 
@@ -735,15 +728,14 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
     font-family: var(--font-sans);
     font-size: 12px;
     font-weight: 600;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
+    letter-spacing: 0;
     color: var(--chart-threshold);
   }
 
   .rw-step-list {
     margin-top: 0.3rem;
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
     color: var(--risk-ink, var(--ink-1));
   }
 
@@ -783,15 +775,15 @@ const short = (label: string) => label.replace(/ \d{4}$/, '');
   }
 
   .rw-step-extra-value {
-    font-family: var(--font-mono);
-    font-size: 0.95rem;
+    font-family: var(--font-sans);
+    font-size: 0.98rem;
     color: var(--risk-ink, var(--ink-1));
   }
 
   .rw-step .rw-step-why {
     margin-top: 0.35rem;
     font-family: var(--font-sans);
-    font-size: 0.78rem;
+    font-size: 0.9rem;
     line-height: 1.4;
     color: var(--risk-muted, var(--ink-3));
   }

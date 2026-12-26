@@ -80,16 +80,16 @@ const sorted = [...rows].sort((a, b) => (b.cells[0]?.num ?? -1) - (a.cells[0]?.n
     max-width: 100%;
     padding-bottom: 0.25rem;
     scrollbar-width: thin;
-    scrollbar-color: rgba(248, 250, 252, 0.24) transparent;
+    scrollbar-color: rgba(11, 38, 33, 0.24) transparent;
   }
 
   .abb-wrap:focus-visible {
-    outline: 2px solid rgba(248, 250, 252, 0.85);
+    outline: 2px solid rgba(11, 38, 33, 0.85);
     outline-offset: 2px;
   }
-  .abb { border-collapse: separate; border-spacing: 0; font-size: 0.78rem; line-height: 1.2; min-width: 52rem; width: 100%; font-variant-numeric: tabular-nums; }
-  .abb th, .abb td { border-top: 1px solid rgba(248, 250, 252, 0.12); padding: 0.42rem 0.42rem; text-align: right; vertical-align: middle; white-space: nowrap; }
-  .abb thead th { vertical-align: bottom; font-weight: 600; font-size: 0.75rem; white-space: normal; min-width: 5rem; border-top: 0; }
+  .abb { border-collapse: separate; border-spacing: 0; font-size: 0.9rem; line-height: 1.2; min-width: 52rem; width: 100%; font-variant-numeric: tabular-nums; }
+  .abb th, .abb td { border-top: 1px solid rgba(11, 38, 33, 0.12); padding: 0.42rem 0.42rem; text-align: right; vertical-align: middle; white-space: nowrap; }
+  .abb thead th { vertical-align: bottom; font-weight: 600; font-size: 0.9rem; white-space: normal; min-width: 5rem; border-top: 0; }
   .abb thead button { all: unset; cursor: pointer; }
   .abb thead button:focus-visible { outline: 2px solid var(--chart-focus); }
   .abb thead th[aria-sort='descending'] button::after { content: ' ▾'; }
@@ -105,18 +105,18 @@ const sorted = [...rows].sort((a, b) => (b.cells[0]?.num ?? -1) - (a.cells[0]?.n
     margin-left: 0.05rem;
     opacity: 0.55;
     text-decoration: none;
-    font-size: 0.75rem;
+    font-size: 0.9rem;
     vertical-align: middle;
   }
-  .abb .abb-model { position: sticky; left: 0; z-index: 1; background: var(--surface, #0d1018); text-align: left; font-weight: 600; min-width: 8.2rem; }
-  .abb tbody th.abb-model { box-shadow: 1px 0 0 rgba(248, 250, 252, 0.15); }
+  .abb .abb-model { position: sticky; left: 0; z-index: 1; background: var(--surface, #ffffff); text-align: left; font-weight: 600; min-width: 8.2rem; }
+  .abb tbody th.abb-model { box-shadow: 1px 0 0 rgba(11, 38, 33, 0.15); }
   .abb td:first-of-type { position: relative; min-width: 8.4rem; }
   .abb-bar { position: absolute; left: 0.5rem; bottom: 0.2rem; height: 3px; max-width: calc(100% - 1rem); background: var(--chart-scale); border-radius: 2px; }
   .abb-v { font-weight: 600; color: var(--text, var(--chart-ink)); }
   .abb-v a { color: inherit; text-decoration: none; }
   .abb-v a:hover { text-decoration: underline; }
-  .abb-tag { display: block; margin-bottom: 0.35rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--ink-3); letter-spacing: 0.03em; }
-  .abb sup { font-size: 0.75rem; margin-left: 0.1rem; }
+  .abb-tag { display: block; margin-bottom: 0.35rem; font-family: var(--font-sans); font-size: 0.9rem; color: var(--ink-3); letter-spacing: 0; }
+  .abb sup { font-size: 0.9rem; margin-left: 0.1rem; }
   .abb sup a {
     display: inline-flex;
     align-items: center;
@@ -129,27 +129,27 @@ const sorted = [...rows].sort((a, b) => (b.cells[0]?.num ?? -1) - (a.cells[0]?.n
     text-decoration: none;
   }
   .abb-e { color: var(--text-faint, var(--ink-3)); }
-  .abb-notes { margin: 0.8rem 0 0; padding-left: 1.2rem; font-size: 0.75rem; line-height: 1.45; opacity: 0.85; }
-  .abb-defs { margin: 0.6rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 0.25rem 1rem; font-size: 0.75rem; opacity: 0.7; }
+  .abb-notes { margin: 0.8rem 0 0; padding-left: 1.2rem; font-size: 0.9rem; line-height: 1.45; opacity: 0.85; }
+  .abb-defs { margin: 0.6rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 0.25rem 1rem; font-size: 0.9rem; opacity: 0.7; }
   .abb-defs div { display: flex; gap: 0.35rem; }
   .abb-defs dt { font-weight: 600; white-space: nowrap; }
   .abb-defs dd { margin: 0; }
   @media (max-width: 640px) {
-    .abb { min-width: 0; font-size: 0.75rem; }
+    .abb { min-width: 0; font-size: 0.9rem; }
     .abb th, .abb td { padding: 0.35rem 0.3rem; }
-    .abb thead th { min-width: 4.2rem; font-size: 0.75rem; }
+    .abb thead th { min-width: 4.2rem; font-size: 0.9rem; }
     .abb .abb-model {
       position: sticky;
       left: 0;
       z-index: 2;
       background: var(--bg, var(--chart-bg));
-      box-shadow: 1px 0 0 rgba(248, 250, 252, 0.12);
+      box-shadow: 1px 0 0 rgba(11, 38, 33, 0.12);
       min-width: 0;
       max-width: 6.6rem;
       white-space: normal;
     }
     .abb td:first-of-type { min-width: 4.4rem; }
     .abb-bar { height: 2px; left: 0.3rem; max-width: calc(100% - 0.6rem); }
-    .abb-tag { font-size: 0.75rem; }
+    .abb-tag { font-size: 0.9rem; }
   }
 </style>

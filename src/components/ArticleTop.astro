@@ -20,10 +20,6 @@ const { article, minutes } = nav;
     </ol>
   </nav>
   <p class="article-meta">
-    <span class="article-byline">{AUTHOR}</span>
-    <span aria-hidden="true"> · </span>
-    <time datetime={article.date}>{formatDate(article.date)}</time>
-    <span aria-hidden="true"> · </span>
-    <span>{minutes} min read</span>
+    By <span class="article-byline">{AUTHOR}</span>, <time datetime={article.date}>{formatDate(article.date)}</time>. {minutes} min read.
   </p>
 </div>

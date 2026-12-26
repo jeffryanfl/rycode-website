@@ -16,7 +16,7 @@
   gap: 1.75rem 1.25rem;
   margin: 0;
   padding-top: 1.5rem;
-  border-top: 1px solid var(--border, rgba(248, 250, 252, 0.14));
+  border-top: 1px solid var(--border, rgba(11, 38, 33, 0.14));
 }
 
 .econ-rail-card {
@@ -31,11 +31,10 @@
 
 .econ-rail-card h2 {
   margin: 0 0 0.75rem;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
   font-weight: 500;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0;
   color: var(--text-muted, var(--ink-3));
 }
 
@@ -65,9 +64,9 @@
 .econ-rail-plot h3 {
   margin: 0 0 0.28rem;
   font-family: var(--font-sans);
-  font-size: 0.75rem;
+  font-size: 0.9rem;
   font-weight: 500;
-  letter-spacing: 0.02em;
+  letter-spacing: 0;
   color: var(--ink-3);
 }
 
@@ -77,14 +76,14 @@
   gap: 0.35rem 0.75rem;
   margin: 0 0 0.45rem;
   font-family: var(--font-sans);
-  font-size: 0.78rem;
+  font-size: 0.9rem;
   line-height: 1.35;
   color: var(--ink-2);
 }
 
 .econ-rail-latest-asof {
   font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.75rem;
+  font-size: 0.9rem;
   color: var(--chart-muted);
 }
 
@@ -96,7 +95,7 @@
 .econ-rail-empty,
 .econ-rail-source {
   margin: 0.35rem 0 0;
-  font-size: 0.78rem;
+  font-size: 0.9rem;
   line-height: 1.35;
   color: var(--chart-muted);
 }
@@ -125,9 +124,9 @@
   padding: 0.2rem 0.55rem;
   border: 1px solid transparent;
   border-radius: 6px;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  letter-spacing: 0.02em;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  letter-spacing: 0;
   color: var(--chart-muted);
   cursor: pointer;
   transition: color 150ms var(--ease, ease), background-color 150ms var(--ease, ease), border-color 150ms var(--ease, ease);
@@ -135,17 +134,17 @@
 
 .econ-rail-tab:hover {
   color: var(--ink-1);
-  background: rgba(248, 250, 252, 0.04);
+  background: rgba(11, 38, 33, 0.04);
 }
 
 .econ-rail-tab-input:checked + .econ-rail-tab {
-  color: #f8fafc;
-  background: var(--surface-raised, #131722);
-  border-color: var(--border, rgba(248, 250, 252, 0.16));
+  color: #0b2621;
+  background: var(--surface-raised, #e4ebe8);
+  border-color: var(--border, rgba(11, 38, 33, 0.16));
 }
 
 .econ-rail-tab-input:focus-visible + .econ-rail-tab {
-  outline: 1px solid rgba(248, 250, 252, 0.85);
+  outline: 1px solid rgba(11, 38, 33, 0.85);
   outline-offset: 2px;
 }
 
@@ -179,19 +178,19 @@
 }
 
 .econ-rail-axis {
-  stroke: rgba(248, 250, 252, 0.22);
+  stroke: rgba(11, 38, 33, 0.22);
   stroke-width: 1;
 }
 
 .econ-rail-grid {
-  stroke: rgba(248, 250, 252, 0.08);
+  stroke: rgba(11, 38, 33, 0.08);
   stroke-width: 1;
 }
 
 .econ-rail-tick {
   font-family: var(--font-sans);
   font-size: 8px;
-  fill: rgba(248, 250, 252, 0.48);
+  fill: rgba(11, 38, 33, 0.48);
 }
 
 .econ-rail-legend {
@@ -201,7 +200,7 @@
   margin: 0.4rem 0 0;
   padding: 0;
   list-style: none;
-  font-size: 0.75rem;
+  font-size: 0.9rem;
   color: var(--ink-3);
 }
 

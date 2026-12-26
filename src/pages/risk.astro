@@ -2,12 +2,14 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import Layout from '../layouts/Layout.astro';
-import AiImpact from '../components/AiImpact.astro';
 import RiskWatchList from '../components/RiskWatchList.astro';
 import cardRecords from '../data/risk-cards.json';
 import { articles, formatDate, readingMinutes } from '../lib/site';
+import { dateLabel } from '../lib/risk-watch';
 import { assertRiskCards } from '../lib/risk-card-drift.mjs';
+import { chain, gauges, pastTitle } from '../lib/bands';
 import '../styles/risk.css';
+import '../styles/sections.css';
 
 assertRiskCards();
 
@@ -40,6 +42,12 @@ const cards = cardRecords
     };
   })
   .sort((a, b) => b.date.localeCompare(a.date) || a.href.localeCompare(b.href));
+
+const c = chain();
+const lines = gauges();
+const drop = (n) => `${n < 0.05 ? '' : '\u2212'}${n.toFixed(1)}%`;
+const grew = c.build.yearAgo;
+const asOf = dateLabel(c.asOf);
 ---
 
 <Layout
@@ -47,35 +55,79 @@ const cards = cardRecords
   description="Tails and what actually breaks."
   variant="risk"
 >
-  <div slot="risk-identity" class="risk-identity-block">
-    <h1 class="risk-identity">
-      <img class="risk-glyph" src="/landing/hub-risk.webp" alt="" width="79" height="72" />
-      Risk
-    </h1>
+  <div class="page-band">
+    <h1>{c.headline}</h1>
+    <p>This page follows one chain: AI campuses slow down, chip stocks react, then the whole market drops. Below it are the other numbers I watch, each against the line that would change its story.</p>
   </div>
 
-  <AiImpact />
+  <div class="chain bleed">
+    <section class="chain-build">
+      <div>
+        <h2>Step 1, building</h2>
+        <p class="figure">{c.build.billions}</p>
+        <p>Private spending on US data centers in {c.build.month}{c.build.status ? ` (${c.build.status})` : ''}{c.build.isRecord ? `, the most in any month since ${c.build.since}` : ''}{grew !== null ? `. That is ${Math.abs(grew).toFixed(0)}% ${grew >= 0 ? 'more' : 'less'} than a year earlier` : ''}.</p>
+      </div>
+      <div class="plot" role="img" aria-label={`Monthly data-center building since ${c.monthsFrom}, up to ${c.build.billions} in ${c.build.month}.`}>
+        {c.months.map((h) => <i style={`height: ${h.toFixed(1)}%`}></i>)}
+      </div>
+    </section>
+    <section class="chain-chips on-dark">
+      <div>
+        <h2>Step 2, chip stocks</h2>
+        <p class="figure">{drop(c.chips.below)}</p>
+        <p>The SMH chip fund against its {c.chips.peakLabel} peak. The deepest drop was {c.chips.worst.below.toFixed(1)}% on {c.chips.worst.dateLabel}.</p>
+      </div>
+      <div class="plot">
+        <svg viewBox="0 0 1000 220" preserveAspectRatio="none" role="img" aria-label={`Chip stocks below their peak over 52 weeks, now ${c.chips.below.toFixed(1)}% below.`}>
+          <path class="limit" d={`M0 ${c.bearY}H1000`}></path>
+          <path class="main" d={c.chipPath}></path>
+        </svg>
+        <span class="plot-note" style={`top: calc(${(c.bearY / 220) * 100}% + 0.5rem)`}>{c.bear}% below, a bear market</span>
+      </div>
+    </section>
+    <section class="chain-market">
+      <div>
+        <h2>Step 3, the market</h2>
+        <p class="figure">{drop(c.market.below)}</p>
+        <p>The S&amp;P 500 against its {c.market.peakLabel} peak. A {c.correction}% drop is a correction.{c.top10 !== null ? ` Its ten largest companies are ${c.top10.toFixed(1)}% of the index fund SPY.` : ''}</p>
+      </div>
+      <div class="plot">
+        <svg viewBox="0 0 1000 220" preserveAspectRatio="none" role="img" aria-label={`The S&P 500 below its peak over 52 weeks, on the same scale as chip stocks, now ${c.market.below.toFixed(1)}% below.`}>
+          <path class="limit" d={`M0 ${c.bearY}H1000`}></path>
+          <path d={c.marketPath}></path>
+        </svg>
+        <span class="plot-note" style={`top: calc(${(c.bearY / 220) * 100}% + 0.5rem)`}>Same scale as chip stocks</span>
+      </div>
+    </section>
+  </div>
 
-  <RiskWatchList />
-
-  <h2 class="risk-section">Emerging risks</h2>
-  <ul class="risk-cards">
-    {cards.map((card) => (
-      <li class="risk-summary-card">
-        <p class="risk-summary-meta">
-          <time datetime={card.date}>{card.dateLabel}</time>
-          <span aria-hidden="true"> · </span>
-          <span>{card.minutes} min read</span>
-        </p>
-        <h3 class="risk-summary-title">
-          <a href={card.href}>{card.title}</a>
-        </h3>
-        <p class="risk-summary-body">{card.summary}</p>
-        <div class="risk-summary-watch">
-          <p class="risk-summary-watch-label">Risk to watch</p>
-          <p class="risk-summary-watch-line">{card.watch}</p>
+  <section class="block" aria-labelledby="lines">
+    <h2 class="h-big" id="lines">{pastTitle(lines)}</h2>
+    <p>Each track covers the last 52 weeks, with the worse end on the right. The dot is the latest close, up to {asOf}. The orange zone starts at the line.</p>
+    <div class="lines">
+      {lines.map((l) => (
+        <div class="line">
+          <div><h3>{l.name}</h3><p>{l.line}</p></div>
+          <div class="track" role="img" aria-label={`${l.name} is at ${l.value}, ${l.gap}.`}>
+            <span class="track-bar"></span>
+            <span class="track-past" style={`left: ${l.at}%`}></span>
+            <span class="track-line" style={`left: ${l.at}%`}></span>
+            <span class="track-now" style={`left: ${l.now}%`}></span>
+          </div>
+          <div><strong>{l.value}</strong><p>{l.gap}</p></div>
         </div>
-      </li>
-    ))}
-  </ul>
+      ))}
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="risk-briefs">
+    <h2 class="h-big" id="risk-briefs">Risk briefs</h2>
+    <ul class="tiles" style="--tile: 290px">
+      {cards.map((card, i) => (
+        <li><a class:list={['tile', i === 0 ? 'tile-lead' : 'tile-risk']} href={card.href}><b>{card.title}</b><span>{card.summary}</span><small>{card.minutes} min read, {card.dateLabel}</small></a></li>
+      ))}
+    </ul>
+  </section>
+
+  <div class="block"><RiskWatchList /></div>
 </Layout>

@@ -13,25 +13,9 @@ function sectionCurrent(href: string): Current | undefined {
 
 ---
 
-<nav class="site-nav" aria-label="Sections">
-  <ul class="site-nav-list">
-    <li>
-      <a href="/" aria-current={path === '/' ? 'page' : undefined}>Home</a>
-    </li>
-    <li>
-      <a href="/economics/" aria-current={sectionCurrent('/economics/')}>Economics</a>
-    </li>
-    <li>
-      <a href="/risk/" aria-current={sectionCurrent('/risk/')}>Risk</a>
-    </li>
-    <li>
-      <a href="/ai/" aria-current={sectionCurrent('/ai/')}>A.I.</a>
-    </li>
-    <li>
-      <a href="/about/" aria-current={sectionCurrent('/about/')}>About</a>
-    </li>
-    <li>
-      <a href="/contact/" aria-current={sectionCurrent('/contact/')}>Contact</a>
-    </li>
-  </ul>
+<nav class="top-nav" aria-label="Sections">
+  <a href="/economics/" aria-current={sectionCurrent('/economics/')}>Economics</a>
+  <a href="/ai/" aria-current={sectionCurrent('/ai/')}>A.I.</a>
+  <a href="/risk/" aria-current={sectionCurrent('/risk/')}>Risk</a>
+  <a href="/about/" aria-current={sectionCurrent('/about/')}>About</a>
 </nav>
