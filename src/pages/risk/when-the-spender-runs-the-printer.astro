@@ -6,12 +6,13 @@
  * feed push. The long essay that lived here is in docs/archive/pages/risk/.
  */
 import Layout from '../../layouts/Layout.astro';
+import BriefNow from '../../components/BriefNow.astro';
 import RiskWatch from '../../components/RiskWatch.astro';
 import { debtRefiBriefNow } from '../../lib/briefs';
 import '../../styles/risk.css';
 
 const title = 'Debt refinancing';
-const subhead = 'Treasury has to sell more debt at auction. When buyers bid less, yields rise and the cost reaches mortgages. The numbers below come from the /risk/ watch-list feed.';
+const subhead = 'Treasury has to sell more debt at auction. When buyers bid less, yields rise and the cost reaches mortgages.';
 
 const brief = debtRefiBriefNow();
 
@@ -43,18 +44,20 @@ const sources = [
       <p class="risk-digest-subhead">{subhead}</p>
     </header>
 
+    <BriefNow href="/risk/when-the-spender-runs-the-printer/" />
+
     <div class="risk-digest-main">
       <section class="risk-digest-section" id="backstory">
         <h2>Backstory</h2>
         <p>On 17 Sep 2026, Treasury's Debt to the Penny data put debt held by the public, the part owed to investors outside the government, near $32.39 trillion. Total public debt was near $40.09 trillion. The Congressional Budget Office (CBO) projects debt held by the public rising from about 101% of GDP, the economy's yearly output, in 2026 to about 120% in 2036, with rising interest costs a main reason deficits grow.</p>
         <p>Inflation can make old fixed-rate debt lighter, because it is repaid in dollars that buy less. That is not a clean reset. About $2.15 trillion of Treasury Inflation-Protected Securities (TIPS) and about $0.68 trillion of floating-rate notes were outstanding on 31 Aug 2026, and their payments rise with inflation or rates. If investors think rates are being held down to ease the government's bill, they can demand more yield to hold long bonds, so the debt that rolls over gets more expensive.</p>
-        <p>Savers pay the other side. When prices rise faster than what cash and savings earn, households lose buying power. The row on /risk/ follows the refinancing path: how much Treasury borrows, how strongly buyers bid at auction, and what that does to mortgage rates.</p>
+        <p>Savers pay the other side. When prices rise faster than what cash and savings earn, households lose buying power. The numbers on this page follow the refinancing path: how much Treasury borrows, how strongly buyers bid at auction, and what that does to mortgage rates.</p>
       </section>
 
       <section class="risk-digest-section" id="where-we-stand">
         <h2>Where we stand</h2>
         <p class="risk-brief-asof">{brief.asOf}</p>
-        <p>The row tracks one chain. Treasury borrows, buyers bid for the new debt at auction, and the yields they demand pass through to borrowing costs like mortgages.</p>
+        <p>The numbers follow one chain. Treasury borrows, buyers bid for the new debt at auction, and the yields they demand pass through to borrowing costs like mortgages.</p>
         <p><strong>Step 1, Borrow.</strong> {brief.borrow}</p>
         <p><strong>Step 2, Auctions.</strong> {brief.auctions}</p>
         <p><strong>Step 3, Costs.</strong> {brief.costs}</p>
@@ -80,16 +83,3 @@ const sources = [
   </article>
 </Layout>
 
-<style>
-  .risk-brief .risk-digest-main {
-    max-width: 44rem;
-  }
-
-  .risk-brief .risk-brief-asof {
-    margin-top: -0.35rem;
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    letter-spacing: 0.02em;
-    color: var(--digest-faint, var(--ink-3));
-  }
-</style>

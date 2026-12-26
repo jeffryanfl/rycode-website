@@ -120,8 +120,8 @@ export function debtRefiBrief(input: DebtRefiInput): DebtRefiText {
   if (ac.flagged) {
     auctions +=
       ac.diff === 0
-        ? ` The ratio is just under its ${ac.label} of ${ratio(ac.average)}, so the row marks it weaker than recent.`
-        : ` The ratio is ${ratio(Math.abs(ac.diff))} below its ${ac.label} of ${ratio(ac.average)}, so the row marks it weaker than recent.`;
+        ? ` The ratio is just under its ${ac.label} of ${ratio(ac.average)}, so buyers are weaker than recent.`
+        : ` The ratio is ${ratio(Math.abs(ac.diff))} below its ${ac.label} of ${ratio(ac.average)}, so buyers are weaker than recent.`;
   } else {
     auctions +=
       ac.diff === 0
@@ -181,7 +181,7 @@ export function debtRefiBrief(input: DebtRefiInput): DebtRefiText {
 
   /* ---------- What we're watching: levels from the feed ---------- */
   const watch: string[] = [];
-  watch.push(`A 10-year auction bid-to-cover below ${ratio(ac.average)}, the current ${ac.label}, which the row would mark weaker than recent.`);
+  watch.push(`A 10-year auction bid-to-cover below ${ratio(ac.average)}, the current ${ac.label}, which would be weaker than recent.`);
   if (cHi.date === c.date) {
     watch.push(`The 30-year mortgage rate climbing past ${pct(c.value)}, already its highest in 52 weeks, or falling back below ${pct(cc.average)}, its ${cc.label}.`);
   } else {

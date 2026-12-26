@@ -1,15 +1,15 @@
 /* ==================================================================
    OPINIONS — charcoal card grid + piece chrome
-   Ground #080a10. Chat-bubble raster. Square Ry. No cyan.
+   Ground #f3f6f5. Chat-bubble raster. Square Ry. No cyan.
    Empty until src/data/opinions.json has rows.
    ================================================================== */
 
 .editorial-shell--opinions {
-  --opinions-paper: #080a10;
+  --opinions-paper: #f3f6f5;
   --opinions-ink: var(--ink-1);
   --opinions-muted: var(--ink-3);
   --opinions-faint: var(--ink-3);
-  --opinions-hair: rgba(248, 250, 252, 0.16);
+  --opinions-hair: rgba(11, 38, 33, 0.16);
   --opinions-pad: clamp(1.4rem, 5.2vw, 3.75rem);
   background: var(--opinions-paper);
   color: var(--opinions-ink);
@@ -18,13 +18,13 @@
 
 html:has(.editorial-shell--opinions),
 html:has(.editorial-shell--opinions) body {
-  background: var(--opinions-paper, #080a10);
+  background: var(--opinions-paper, #f3f6f5);
   color: var(--opinions-ink, var(--ink-1));
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 html:has(.editorial-shell--opinions) .skip-link {
-  background: #080a10;
+  background: #f3f6f5;
   color: var(--ink-1);
 }
 
@@ -37,76 +37,8 @@ html:has(.editorial-shell--opinions) .skip-link {
 }
 
 .editorial-shell--opinions a:focus-visible {
-  outline: 2px solid rgba(248, 250, 252, 0.85);
+  outline: 2px solid rgba(11, 38, 33, 0.85);
   outline-offset: 4px;
-}
-
-.editorial-shell--opinions .masthead--opinions {
-  max-width: none;
-  width: 100%;
-  margin: 0;
-  padding: 1.45rem var(--opinions-pad) 1.15rem;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 0.75rem 1rem;
-  border-bottom: none;
-  background: transparent;
-}
-
-.editorial-shell--opinions:has(.opinions-identity-block) .masthead--opinions {
-  border-bottom: 1px solid var(--opinions-hair);
-  padding-bottom: 1.05rem;
-}
-
-.editorial-shell--opinions .masthead-brand {
-  justify-content: flex-start;
-  align-items: flex-start;
-  padding: 0;
-}
-
-.opinions-identity-block {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-}
-
-.opinions-identity {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  margin: 0;
-  font-family: var(--font-sans);
-  letter-spacing: -0.03em;
-  line-height: 1;
-  text-decoration: none;
-}
-
-.opinions-glyph {
-  display: block;
-  width: 1.05em;
-  height: 1.05em;
-  flex-shrink: 0;
-  object-fit: contain;
-}
-
-a.opinions-identity {
-  font-size: 0.92rem;
-  font-weight: 400;
-  letter-spacing: 0;
-  color: var(--opinions-faint);
-}
-
-a.opinions-identity:hover,
-a.opinions-identity:focus-visible {
-  color: var(--ink-2);
-}
-
-h1.opinions-identity {
-  font-size: clamp(1.7rem, 2.6vw, 2.05rem);
-  font-weight: 700;
-  color: var(--opinions-ink);
 }
 
 .editorial-shell--opinions .editorial-main-content {
@@ -120,19 +52,14 @@ h1.opinions-identity {
 
 /* Essay pages reuse the paper chassis. The index keeps the padded card grid. */
 .editorial-shell--opinions:has(.paper) {
-  --paper: #080a10;
+  --paper: #f3f6f5;
   --ink: var(--ink-1);
   --ink-muted: var(--ink-2);
   --ink-faint: var(--ink-3);
   --ink-sat: var(--ink-3);
   --cyan: var(--ink-2);
-  --hair: rgba(248, 250, 252, 0.16);
-  --hair-strong: rgba(248, 250, 252, 0.28);
-}
-
-.editorial-shell--opinions:has(.paper) .masthead--opinions {
-  border-bottom: 1px solid var(--hair);
-  padding: 0.85rem 1.75rem 0.7rem;
+  --hair: rgba(11, 38, 33, 0.16);
+  --hair-strong: rgba(11, 38, 33, 0.28);
 }
 
 .editorial-shell--opinions:has(.paper) .editorial-main-content {
@@ -149,7 +76,7 @@ h1.opinions-identity {
 }
 
 .editorial-shell--opinions .paper-body h2 {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: 1.35rem;
   font-weight: 500;
   letter-spacing: -0.02em;
@@ -158,27 +85,11 @@ h1.opinions-identity {
   margin: 2.2rem 0 0.9rem;
 }
 
-.editorial-shell--opinions .editorial-footer {
-  background: transparent;
-  border-top: none;
-  margin-top: auto;
-  padding: 0.45rem var(--opinions-pad);
-}
-
-.editorial-shell--opinions .editorial-footer-inner {
-  max-width: none;
-  justify-content: flex-start;
-  color: var(--opinions-faint);
-  font-size: 0.78rem;
-  border-top: none;
-  padding-top: 0;
-}
-
 .opinions-empty {
   margin: 0;
   max-width: 28rem;
   font-family: var(--font-sans);
-  font-size: 0.98rem;
+  font-size: 1.06rem;
   font-weight: 400;
   line-height: 1.45;
   color: var(--opinions-muted);
@@ -199,9 +110,8 @@ h1.opinions-identity {
   gap: 0.45rem;
   height: 100%;
   padding: 1rem 1rem 1.1rem;
-  border: 1px solid rgba(248, 250, 252, 0.28);
-  border-radius: var(--radius-card, 14px);
-  background: rgba(248, 250, 252, 0.04);
+  border: 1px solid rgba(11, 38, 33, 0.28);
+  background: rgba(11, 38, 33, 0.04);
   text-decoration: none;
   color: inherit;
 }
@@ -227,7 +137,7 @@ h1.opinions-identity {
 .opinions-card-dek {
   margin: 0;
   font-family: var(--font-sans);
-  font-size: 0.88rem;
+  font-size: 0.98rem;
   line-height: 1.4;
   color: var(--opinions-muted);
 }
@@ -235,15 +145,15 @@ h1.opinions-identity {
 .opinions-card-date {
   margin-top: auto;
   padding-top: 0.35rem;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
   letter-spacing: 0.01em;
   color: var(--opinions-faint);
 }
 
 a.opinions-card:hover .opinions-card-title,
 a.opinions-card:focus-visible .opinions-card-title {
-  color: #ffffff;
+  color: #0b2621;
 }
 
 .opinions-piece {
@@ -255,7 +165,7 @@ a.opinions-card:focus-visible .opinions-card-title {
 
 .opinions-claim {
   margin: 0 0 0.85rem;
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: clamp(1.85rem, 4vw, 2.75rem);
   font-weight: 500;
   line-height: 1.16;
@@ -266,9 +176,9 @@ a.opinions-card:focus-visible .opinions-card-title {
 .opinions-dek {
   margin: 0 0 0.85rem;
   max-width: 36rem;
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: 1.12rem;
-  font-style: italic;
+  font-style: normal;
   font-weight: 400;
   line-height: 1.45;
   color: var(--opinions-muted);
@@ -276,8 +186,8 @@ a.opinions-card:focus-visible .opinions-card-title {
 
 .opinions-date {
   margin: 0 0 1.35rem;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
   letter-spacing: 0.01em;
   color: var(--opinions-faint);
 }
@@ -298,7 +208,7 @@ a.opinions-card:focus-visible .opinions-card-title {
 .opinions-also h2 {
   margin: 0 0 0.7rem;
   font-family: var(--font-sans);
-  font-size: 0.82rem;
+  font-size: 0.9rem;
   font-weight: 500;
   letter-spacing: 0;
   line-height: 1.3;
@@ -315,7 +225,7 @@ a.opinions-card:focus-visible .opinions-card-title {
   display: block;
   padding: 0.55rem 0;
   border-top: 1px solid var(--opinions-hair);
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: 1.05rem;
   line-height: 1.35;
   text-decoration: none;
@@ -328,7 +238,7 @@ a.opinions-card:focus-visible .opinions-card-title {
 
 .opinions-also a:hover,
 .opinions-also a:focus-visible {
-  color: rgba(248, 250, 252, 0.98);
+  color: rgba(11, 38, 33, 0.98);
 }
 
 @media (max-width: 1080px) {

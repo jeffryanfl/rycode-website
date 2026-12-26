@@ -25,22 +25,19 @@ npm run preview    # serves dist/
 ```
 src/pages/     home (`/`): Economics, Risk, A.I. Section landings: Economics, Risk, A.I. (`/ai`), Opinions (`/opinions/`). About, Contact, Map, Privacy, 404. Old `/research` URLs redirect.
 src/           layouts, components, styles
-public/        fonts, logo, chrome, og-hub.png. HTML apps go here when added.
-scripts/       local helpers, including og-card.html
+public/        fonts, logo, social cards, and the JSON data feeds.
+scripts/       feed updaters, the push script, and the social-card builder
 ```
 
 `/sitemap.xml` lists the Astro routes for search engines. `/sitemap/` is the same list for people. Both read `src/lib/routes.ts`.
 
 ## Social card
 
-`scripts/og-card.html` is the source for `public/og-hub.png` (1200×630). Charcoal square Ry over “Rycode”. To regenerate on macOS:
+The cards and icons come from one script (Python with Pillow):
 
 ```bash
-"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
-  --headless --disable-gpu --hide-scrollbars --window-size=1200,660 \
-  --screenshot=og-card-raw.png "file://$(pwd)/scripts/og-card.html"
-sips -c 630 1200 og-card-raw.png --out public/og-hub.png
-rm og-card-raw.png
+python3 scripts/build-chrome-assets.py --cards       # all cards and icons
+python3 scripts/build-chrome-assets.py --og <slug>   # one article's card
 ```
 
 ## Deployment

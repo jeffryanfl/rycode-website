@@ -20,7 +20,11 @@ export type Article = {
   minutes?: number;
 };
 
-export const articles = articlesJson as Article[];
+/** The breadcrumb already names the section, so the title drops its " - Hardware" or " - A.I." ending. */
+export const articles = (articlesJson as Article[]).map((article) => ({
+  ...article,
+  title: article.title.replace(/ - (Hardware|A\.I\.)$/, ''),
+}));
 
 const byHref = new Map(articles.map((article) => [article.href, article]));
 

@@ -1,15 +1,15 @@
 /* ==================================================================
    ECONOMICS — charcoal index + essay chrome
-   Ground #080a10. Bar-chart raster. Square Ry. No cyan.
+   Ground #f3f6f5. Bar-chart raster. Square Ry. No cyan.
    Essays use the charcoal paper family, not the Research journal list.
    ================================================================== */
 
 .editorial-shell--economics {
-  --econ-paper: #080a10;
+  --econ-paper: #f3f6f5;
   --econ-ink: var(--ink-1);
   --econ-muted: var(--ink-3);
   --econ-faint: var(--ink-3);
-  --econ-hair: rgba(248, 250, 252, 0.16);
+  --econ-hair: rgba(11, 38, 33, 0.16);
   --econ-pad: clamp(1.4rem, 5.2vw, 3.75rem);
   background: var(--econ-paper);
   color: var(--econ-ink);
@@ -18,13 +18,13 @@
 
 html:has(.editorial-shell--economics),
 html:has(.editorial-shell--economics) body {
-  background: var(--econ-paper, #080a10);
+  background: var(--econ-paper, #f3f6f5);
   color: var(--econ-ink, var(--ink-1));
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 html:has(.editorial-shell--economics) .skip-link {
-  background: #080a10;
+  background: #f3f6f5;
   color: var(--ink-1);
 }
 
@@ -37,100 +37,8 @@ html:has(.editorial-shell--economics) .skip-link {
 }
 
 .editorial-shell--economics a:focus-visible {
-  outline: 2px solid rgba(248, 250, 252, 0.85);
+  outline: 2px solid rgba(11, 38, 33, 0.85);
   outline-offset: 4px;
-}
-
-.editorial-shell--economics .masthead--economics {
-  max-width: none;
-  width: 100%;
-  margin: 0;
-  padding: 1.45rem var(--econ-pad) 1.15rem;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 0.75rem 1rem;
-  border-bottom: none;
-  background: transparent;
-}
-
-.editorial-shell--economics:has(.economics-identity-block) .masthead--economics {
-  border-bottom: 1px solid var(--econ-hair);
-  padding-bottom: 1.05rem;
-}
-
-.editorial-shell--economics .masthead-brand {
-  justify-content: flex-start;
-  align-items: flex-start;
-  padding: 0;
-}
-
-.economics-identity-block {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-}
-
-.economics-identity {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  margin: 0;
-  font-family: var(--font-sans);
-  letter-spacing: -0.03em;
-  line-height: 1;
-  text-decoration: none;
-}
-
-.economics-glyph {
-  display: block;
-  width: 1.05em;
-  height: 1.05em;
-  flex-shrink: 0;
-  object-fit: contain;
-}
-
-a.economics-identity {
-  font-size: 0.92rem;
-  font-weight: 500;
-  letter-spacing: 0;
-  color: var(--ink-2);
-  transition: color 160ms var(--ease, ease);
-}
-
-a.economics-identity:hover,
-a.economics-identity:focus-visible {
-  color: #ffffff;
-}
-
-h1.economics-identity {
-  font-size: clamp(1.7rem, 2.6vw, 2.05rem);
-  font-weight: 700;
-  color: var(--econ-ink);
-}
-
-.economics-mark {
-  flex-shrink: 0;
-  width: 3.5rem;
-  height: 3.5rem;
-  color: var(--ink-1);
-  text-decoration: none;
-}
-
-.economics-mark svg {
-  display: block;
-  width: 100%;
-  height: 100%;
-}
-
-.economics-mark text {
-  font-family: var(--font-sans);
-}
-
-.economics-mark:hover,
-.economics-mark:focus-visible {
-  color: rgba(248, 250, 252, 0.98);
 }
 
 .editorial-shell--economics .editorial-main-content {
@@ -144,181 +52,13 @@ h1.economics-identity {
   background: transparent;
 }
 
-.editorial-shell--economics:has(.economics-article) .editorial-main-content,
-.editorial-shell--economics:has(.economics-landing) .editorial-main-content {
-  padding-bottom: 3.5rem;
-}
-
-.editorial-shell--economics .editorial-footer {
-  background: transparent;
-  border-top: none;
-  margin-top: auto;
-  padding: 0.45rem var(--econ-pad);
-}
-
-.editorial-shell--economics .editorial-footer-inner {
-  max-width: none;
-  justify-content: flex-start;
-  color: var(--econ-faint);
-  font-size: 0.78rem;
-  border-top: none;
-  padding-top: 0;
-}
-
-.economics-index {
-  list-style: none;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.1rem;
-  margin: 0;
-  padding: 0;
-  max-width: none;
-}
-
-.economics-index--saas {
-  grid-template-columns: minmax(0, 1fr);
-}
-
-@media (max-width: 760px) {
-  .economics-index {
-    grid-template-columns: 1fr;
-  }
-}
-
-.economics-landing .economics-section {
-  margin: 2.25rem 0 0.9rem;
-  padding-top: 1.05rem;
-  border-top: 1px solid var(--econ-hair);
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  line-height: 1.3;
-  color: var(--econ-muted);
-}
-
-.economics-piece-card {
-  display: flex;
-  flex-direction: column;
-  padding: 1.3rem 1.35rem 1.25rem;
-  border: 1px solid var(--border, rgba(248, 250, 252, 0.14));
-  border-radius: var(--radius-card, 14px);
-  background: var(--surface, #0d1018);
-  box-shadow: var(--shadow-card, inset 0 1px 0 rgba(248, 250, 252, 0.06));
-  transition:
-    background-color 180ms var(--ease, ease),
-    border-color 180ms var(--ease, ease),
-    transform 180ms var(--ease, ease),
-    box-shadow 180ms var(--ease, ease);
-}
-
-.economics-piece-card:hover {
-  background: var(--surface-raised, #131722);
-  border-color: var(--border-strong, rgba(248, 250, 252, 0.28));
-  box-shadow: var(--shadow-md, 0 8px 24px rgba(0, 0, 0, 0.42));
-  transform: translateY(-1px);
-}
-
-.economics-piece-meta {
-  margin: 0;
-  font-family: var(--font-sans);
-  font-size: 0.75rem;
-  font-weight: 400;
-  letter-spacing: 0.01em;
-  line-height: 1.4;
-  color: var(--econ-faint);
-}
-
-.economics-piece-title {
-  margin: 0;
-  font-family: var(--font-sans);
-  font-size: 1.25rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  line-height: 1.3;
-}
-
-.economics-piece-meta + .economics-piece-title {
-  margin-top: 0.45rem;
-}
-
-.economics-piece-title a {
-  color: var(--econ-ink);
-  text-decoration: none;
-}
-
-.economics-piece-title a:hover,
-.economics-piece-title a:focus-visible {
-  color: #ffffff;
-}
-
-.economics-piece-dek {
-  margin: 0.75rem 0 0;
-  font-family: var(--font-sans);
-  font-size: 0.9375rem;
-  font-weight: 400;
-  line-height: 1.65;
-  color: var(--econ-muted);
-}
-
-.economics-article {
-  display: flex;
-  flex-direction: column;
-  max-width: 46rem;
-  margin-left: clamp(0.25rem, 6.5vw, 5rem);
-}
-
-.economics-claim {
-  margin: 0 0 0.85rem;
-  font-family: var(--font-serif);
-  font-size: clamp(1.85rem, 4vw, 2.75rem);
-  font-weight: 500;
-  line-height: 1.16;
-  letter-spacing: -0.022em;
-  color: var(--econ-ink);
-}
-
-.economics-dek {
-  margin: 0 0 1.15rem;
-  max-width: 36rem;
-  font-family: var(--font-serif);
-  font-size: 1.12rem;
-  font-style: italic;
-  font-weight: 400;
-  line-height: 1.45;
-  color: var(--econ-muted);
-}
-
-.economics-rule {
-  width: 100%;
-  max-width: 38rem;
-  margin: 0 0 1.2rem;
-  border: none;
-  border-top: 1px solid var(--econ-hair);
-}
-
 .economics-section {
   margin: 2.75rem 0 0.95rem;
   font-family: var(--font-sans);
-  font-size: 0.98rem;
+  font-size: 1.06rem;
   font-weight: 500;
   letter-spacing: -0.01em;
   line-height: 1.3;
-  color: var(--econ-ink);
-}
-
-.economics-rule + .economics-section {
-  margin-top: 0;
-}
-
-.economics-article > p:not(.economics-dek) {
-  margin: 0 0 1.35rem;
-  max-width: 40rem;
-  font-family: var(--font-serif);
-  font-size: 1.12rem;
-  font-weight: 400;
-  line-height: 1.7;
   color: var(--econ-ink);
 }
 
@@ -326,24 +66,9 @@ h1.economics-identity {
   .editorial-shell--economics {
     --econ-pad: 1.25rem;
   }
-
-  .editorial-shell--economics .masthead--economics {
-    padding-top: 1.2rem;
-    padding-bottom: 0.95rem;
-  }
-
-  .economics-mark {
-    width: 2.75rem;
-    height: 2.75rem;
-  }
 }
 
 /* Jobs-print digest rail — charcoal, no cyan */
-.editorial-shell--economics:has(.econ-digest) .masthead--economics {
-  align-items: center;
-  padding: 0.85rem var(--econ-pad) 0.7rem;
-  border-bottom: 1px solid var(--econ-hair);
-}
 
 .editorial-shell--economics:has(.econ-digest) .editorial-main-content {
   padding: 0;
@@ -357,8 +82,8 @@ h1.economics-identity {
 
 .econ-digest a:hover,
 .econ-digest a:focus-visible {
-  color: rgba(248, 250, 252, 0.98);
-  text-decoration-color: rgba(248, 250, 252, 0.55);
+  color: rgba(11, 38, 33, 0.98);
+  text-decoration-color: rgba(11, 38, 33, 0.55);
 }
 
 .econ-digest {
@@ -394,7 +119,7 @@ h1.economics-identity {
 .econ-digest-title {
   margin: 0 0 0.55rem;
   max-width: none;
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: clamp(1.85rem, 4vw, 2.75rem);
   font-weight: 500;
   line-height: 1.12;
@@ -405,39 +130,22 @@ h1.economics-identity {
 .econ-digest-subhead {
   margin: 0 0 0.55rem;
   max-width: none;
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: 1.12rem;
-  font-style: italic;
+  font-style: normal;
   font-weight: 400;
   line-height: 1.4;
   color: var(--digest-ink);
 }
 
-.econ-digest-dek {
-  margin: 0;
-  max-width: 38rem;
-  font-family: var(--font-serif);
-  font-size: 1.02rem;
-  font-style: italic;
-  font-weight: 400;
-  line-height: 1.45;
-  color: var(--digest-muted);
-}
-
-.econ-digest-lede,
-.econ-digest-section,
-.econ-digest-closer,
-.econ-digest-related {
+.econ-digest-section {
   grid-column: 1;
   max-width: 40rem;
 }
 
-.econ-digest-lede,
-.econ-digest-section > p,
-.econ-digest-closer,
-.econ-digest-related {
+.econ-digest-section > p {
   margin: 0 0 1.35rem;
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: 1.12rem;
   font-weight: 400;
   line-height: 1.7;
@@ -447,7 +155,7 @@ h1.economics-identity {
 .econ-digest-section h2 {
   margin: 2.15rem 0 0.75rem;
   font-family: var(--font-sans);
-  font-size: 1.02rem;
+  font-size: 1.06rem;
   font-weight: 600;
   letter-spacing: -0.01em;
   line-height: 1.3;
@@ -458,36 +166,6 @@ h1.economics-identity {
   margin-top: 0.35rem;
 }
 
-.econ-digest-closer {
-  margin-top: 1.5rem;
-  font-style: italic;
-  color: var(--digest-muted);
-}
-
-.econ-closer-kicker {
-  margin: 0 0 0.35rem;
-  font-family: var(--font-sans);
-  font-size: 0.82rem;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 1.3;
-  color: var(--digest-faint);
-}
-
-.econ-closer-link {
-  margin: 0;
-  font-family: var(--font-serif);
-  font-size: 1.12rem;
-  font-weight: 400;
-  line-height: 1.5;
-}
-
-.econ-digest-related {
-  margin-top: 0.15rem;
-  font-size: 0.98rem;
-  color: var(--digest-muted);
-}
-
 .econ-digest-sources ol {
   margin: 0 0 1.35rem;
   padding-left: 1.25rem;
@@ -496,7 +174,7 @@ h1.economics-identity {
 .econ-digest-sources li {
   margin: 0 0 0.7rem;
   font-family: var(--font-sans);
-  font-size: 0.88rem;
+  font-size: 1.06rem;
   line-height: 1.5;
   color: var(--digest-muted);
 }
@@ -509,105 +187,11 @@ h1.economics-identity {
   overflow-wrap: anywhere;
 }
 
-.econ-digest-rail {
-  grid-column: 2;
-  grid-row: 2 / span 10;
-  position: sticky;
-  top: 1rem;
-  align-self: start;
-  display: flex;
-  flex-direction: column;
-  max-height: calc(100vh - 2rem);
-}
-
-.econ-digest-viewport {
-  overflow: hidden;
-  flex: 0 0 auto;
-  height: calc(13.5rem + 0.85rem + 13.5rem);
-}
-
-.econ-digest-kicker {
-  margin: 0 0 0.7rem;
-  font-family: var(--font-sans);
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--digest-faint);
-}
-
 .econ-digest-stack {
   display: flex;
   flex-direction: column;
   gap: 0.85rem;
 
-}
-
-.econ-card {
-  min-height: 13.5rem;
-  padding: 0.8rem 0.95rem 0.9rem;
-  border: 1px solid var(--digest-hair);
-  border-radius: var(--radius-card, 14px);
-  background: transparent;
-}
-
-.econ-card-kicker {
-  margin: 0 0 0.55rem;
-  font-family: var(--font-sans);
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--digest-faint);
-}
-
-.econ-card-figure {
-  margin: 0 0 0.3rem;
-  font-family: var(--font-sans);
-  font-size: clamp(1.7rem, 2.3vw, 2.2rem);
-  font-weight: 500;
-  letter-spacing: -0.03em;
-  line-height: 1.08;
-  color: var(--digest-ink);
-}
-
-.econ-card-label {
-  margin: 0 0 0.45rem;
-  font-family: var(--font-sans);
-  font-size: 0.9rem;
-  line-height: 1.35;
-  color: var(--digest-ink);
-}
-
-.econ-card-note {
-  margin: 0;
-  font-family: var(--font-sans);
-  font-size: 0.78rem;
-  line-height: 1.35;
-  color: var(--digest-muted);
-}
-
-.econ-digest-legend {
-  margin: 0.95rem 0 0;
-  padding-top: 0.8rem;
-  border-top: 1px solid var(--digest-hair);
-}
-
-.econ-digest-legend p {
-  margin: 0 0 0.6rem;
-  font-family: var(--font-sans);
-  font-size: 0.78rem;
-  line-height: 1.45;
-  color: var(--digest-muted);
-}
-
-.econ-digest-legend p:last-child {
-  margin-bottom: 0;
-}
-
-.econ-card--inline,
-.econ-digest-legend--inline {
-  display: none;
 }
 
 @media (max-width: 859px) {
@@ -617,179 +201,12 @@ h1.economics-identity {
     padding: 0.85rem 1.25rem 2.75rem;
   }
 
-  .econ-digest-rail {
-    display: none;
-  }
-
-  .econ-card--inline,
-  .econ-plate--inline,
-  .econ-digest-legend--inline {
-    display: block;
-  }
-
-  .econ-card--inline,
-  .econ-plate--inline {
-    margin: 0.35rem 0 1.15rem;
-    min-height: 0;
-  }
-
-  .econ-digest-legend--inline {
-    margin-top: 0.35rem;
-  }
-
   .econ-digest-section h2 {
     margin-top: 1.6rem;
   }
 }
 
 /* Two-panel exhibits for the treasury and SaaS essays. */
-.econ-digest--plates .econ-digest-rail {
-  grid-row: 2 / span 16;
-}
-
-.econ-digest--plates .econ-digest-viewport {
-  height: calc(19rem + 1.1rem + 19rem);
-}
-
-.econ-digest--plates .econ-digest-stack {
-  gap: 1.1rem;
-}
-
-.econ-digest > .living-log {
-  grid-column: 1;
-  max-width: 40rem;
-}
-
-.econ-plate {
-  margin: 0;
-  min-height: 19rem;
-  border-radius: var(--radius-card, 14px);
-  overflow: hidden;
-}
-
-.econ-plate-kicker {
-  margin: 0;
-  padding: 0.7rem 0.85rem 0.55rem;
-  border: 1px solid var(--digest-hair);
-  border-bottom: none;
-  border-top-left-radius: var(--radius-card, 14px);
-  border-top-right-radius: var(--radius-card, 14px);
-  font-family: var(--font-sans);
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--digest-faint);
-}
-
-.econ-plate-pair {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.55rem;
-  padding: 0 0.7rem 0.7rem;
-  border-left: 1px solid var(--digest-hair);
-  border-right: 1px solid var(--digest-hair);
-}
-
-.econ-plate-quiet {
-  margin: 0;
-  padding: 0 0.85rem 0.75rem;
-  border-left: 1px solid var(--digest-hair);
-  border-right: 1px solid var(--digest-hair);
-  border-bottom: 1px solid var(--digest-hair);
-  border-bottom-left-radius: var(--radius-card, 14px);
-  border-bottom-right-radius: var(--radius-card, 14px);
-  font-family: var(--font-sans);
-  font-size: 0.75rem;
-  line-height: 1.4;
-  color: var(--digest-muted);
-}
-
-.econ-plate:not(:has(.econ-plate-quiet)) .econ-plate-pair {
-  border-bottom: 1px solid var(--digest-hair);
-  border-bottom-left-radius: var(--radius-card, 14px);
-  border-bottom-right-radius: var(--radius-card, 14px);
-  padding-bottom: 0.85rem;
-}
-
-.econ-plate-pane {
-  min-height: 8.5rem;
-  padding: 0.7rem 0.75rem 0.8rem;
-  border: 1px solid var(--digest-hair);
-  border-radius: var(--radius-card, 14px);
-}
-
-.econ-plate-pane--fill {
-  background: rgba(248, 250, 252, 0.05);
-}
-
-.econ-plate-pane-kicker {
-  margin: 0 0 0.55rem;
-  font-family: var(--font-sans);
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--digest-faint);
-}
-
-.econ-plate-figure {
-  margin: 0 0 0.4rem;
-  font-family: var(--font-sans);
-  font-size: clamp(1.7rem, 2.2vw, 2.15rem);
-  font-weight: 500;
-  letter-spacing: -0.03em;
-  line-height: 1.08;
-  color: var(--digest-ink);
-}
-
-.econ-plate-figure--phrase {
-  font-size: clamp(1.05rem, 1.4vw, 1.22rem);
-  letter-spacing: -0.02em;
-  line-height: 1.2;
-}
-
-.econ-plate-pane-note {
-  margin: 0;
-  font-family: var(--font-sans);
-  font-size: 0.78rem;
-  line-height: 1.35;
-  color: var(--digest-muted);
-}
-
-.econ-plate figcaption {
-  margin: 0.65rem 0 0;
-  padding: 0;
-}
-
-.econ-plate figcaption p {
-  margin: 0 0 0.35rem;
-  font-family: var(--font-sans);
-  font-size: 0.78rem;
-  line-height: 1.45;
-  color: var(--digest-muted);
-}
-
-.econ-plate figcaption p:last-child {
-  margin-bottom: 0;
-}
-
-.econ-plate--inline {
-  display: none;
-}
-
-.econ-digest-section > p.econ-sources {
-  font-family: var(--font-sans);
-  font-size: 0.88rem;
-  line-height: 1.55;
-  color: var(--digest-muted);
-}
-
-@media (max-width: 859px) {
-  .econ-plate--inline {
-    display: block;
-  }
-}
 
 @media (prefers-reduced-motion: reduce) {
   .editorial-shell--economics a {
@@ -809,7 +226,7 @@ h1.economics-identity {
 .economics-section {
   margin: 0 0 0.85rem;
   font-family: var(--font-sans);
-  font-size: 0.82rem;
+  font-size: 1rem;
   font-weight: 500;
   letter-spacing: 0;
   line-height: 1.3;
@@ -828,7 +245,7 @@ h1.economics-identity {
   position: relative;
   margin: 0 0 0.7rem;
   padding-left: 1.15rem;
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: 1.12rem;
   font-weight: 400;
   line-height: 1.5;
@@ -851,8 +268,8 @@ h1.economics-identity {
 
 .econ-brief .econ-brief-asof {
   margin-top: -0.35rem;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  letter-spacing: 0.02em;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  letter-spacing: 0;
   color: var(--econ-muted);
 }

@@ -6,11 +6,11 @@
  */
 import Layout from '../layouts/Layout.astro';
 import AiBenchCharts from '../components/AiBenchCharts.astro';
-import AiWeekTicker from '../components/AiWeekTicker.astro';
 import ModelCompare from '../components/ModelCompare.astro';
-import { LIVE_HUB_TAPES_ENABLED } from '../lib/live-hub-tapes';
+import { loadAiWeekTicker } from '../lib/ai-week-ticker';
+import { priceMap } from '../lib/bands';
 import '../styles/ai.css';
-import '../styles/hub.css';
+import '../styles/sections.css';
 
 /** In order, from the words to the power plant. */
 const steps = [
@@ -41,6 +41,13 @@ const labs = [
   { href: '/ai/models/more-labs/', name: 'More labs' },
   { href: '/ai/models/archive/', name: 'Older models' },
 ];
+
+/** One layer deeper each step, so each band is darker than the last. */
+const depth = ['#c9c2fa', '#bbb2f6', '#ada3f1', '#9f94ec', '#9387e8', '#6656cc', '#5748ba', '#4a3ba7', '#3e3095', '#322681', '#271c6c', '#1d1457'];
+
+const map = priceMap();
+const first = map?.dots[0];
+const week = loadAiWeekTicker();
 ---
 
 <Layout
@@ -48,41 +55,75 @@ const labs = [
   description="A quick reference for AI: compare current models by score and price, and learn how the parts work, from tokens to power."
   variant="ai"
 >
-  <div slot="ai-identity" class="ai-identity-block">
-    <h1 class="ai-identity">
-      <img class="ai-glyph" src="/landing/hub-brain-overhead.webp" alt="" width="63" height="72" />
-      A.I.
-    </h1>
+  <div class="page-band">
+    <h1>How good is each model, and what does it cost?</h1>
+    {map && (
+      <>
+        <p>Flagship models by test score and price. The line steps through the highest score you can get at each price.</p>
+        <div class="map-scroll" tabindex="0" role="region" aria-label="Chart of score against price. The table below has the same numbers.">
+          <div class="map" data-price-map>
+            <svg viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true"><path d="M0 500H1000"></path><path class="best" d={map.path}></path></svg>
+            {map.dots.map((d, i) => (
+              <a
+                class:list={['map-dot', { 'is-best': d.best, 'is-on': i === 0, 'is-right': d.x > 50 }]}
+                href={d.href}
+                data-side={d.side}
+                data-score={d.score}
+                data-price={`${d.priceIn} in, ${d.priceOut} out`}
+                data-released={d.released}
+                style={`left: ${d.x.toFixed(2)}%; top: calc(var(--k, 1) * ${d.y.toFixed(1)}px)`}
+              ><i aria-hidden="true"></i><span>{d.name}</span></a>
+            ))}
+            {map.ticks.map((t) => <span class="map-tick" style={`left: ${t.x.toFixed(2)}%`}>{t.label}</span>)}
+          </div>
+        </div>
+        <p class="map-axis">Higher is a better score. Prices are for one million tokens coming out, on a scale where each step multiplies.<span class="map-phone"> Every dot is in the table below.</span></p>
+      </>
+    )}
   </div>
+  {first && (
+    <div class="map-pick bleed on-dark" data-price-pick>
+      <strong>{first.name}</strong>
+      <span>Score <span data-pick="score">{first.score}</span></span>
+      <span data-pick="price">{first.priceIn} in, {first.priceOut} out</span>
+      <span>Released <span data-pick="released">{first.released}</span></span>
+    </div>
+  )}
 
-  {LIVE_HUB_TAPES_ENABLED && <AiWeekTicker />}
-
-  <ModelCompare />
+  <div class="block"><ModelCompare /></div>
 
   <details class="ai-fold">
     <summary>Flagship scores, test by test</summary>
     <AiBenchCharts />
   </details>
 
-  <section class="ai-band" aria-labelledby="ai-labs">
-    <h2 class="ai-band-title" id="ai-labs">Browse by company</h2>
-    <nav class="ai-papers-homes" aria-label="Companies">
+  <section class="block" aria-labelledby="ai-learn">
+    <div class="split">
+      <h2 class="h-big" id="ai-learn">How AI works, from the words to the power plant</h2>
+      <p>Read down. Each step goes one layer deeper, from the text you see to the electricity underneath.</p>
+    </div>
+    <ol class="depth bleed">
+      {steps.map((step, i) => (
+        <li><a href={step.href} style={`--step: ${depth[i]}`}><span class="depth-n">{i + 1}</span><b>{step.title}</b><span class="depth-dek">{step.dek}</span></a></li>
+      ))}
+    </ol>
+    <p>Also here: <a href="/ai/hardware/">all hardware pages</a> and <a href="/ai/ai-regulation/">where AI rules stand</a>.</p>
+  </section>
+
+  <section class="block" aria-labelledby="ai-labs">
+    <h2 class="h-big" id="ai-labs">Browse by company</h2>
+    <nav class="names" aria-label="Companies">
       {labs.map((lab) => <a href={lab.href}>{lab.name}</a>)}
     </nav>
   </section>
 
-  <section class="ai-band" aria-labelledby="ai-learn">
-    <h2 class="ai-band-title" id="ai-learn">How AI works, from the words to the power plant</h2>
-    <ol class="ai-steps">
-      {steps.map((step) => (
-        <li>
-          <a href={step.href}>
-            <span class="ai-steps-title">{step.title}</span>
-            <span class="ai-steps-dek">{step.dek}</span>
-          </a>
-        </li>
-      ))}
-    </ol>
-    <p class="ai-lab-note">Also here: <a href="/ai/hardware/">all hardware pages</a> and <a href="/ai/ai-regulation/">where AI rules stand</a>.</p>
-  </section>
+  {!week.hidden && (
+    <section class="block" aria-labelledby="ai-week">
+      <h2 class="h-big" id="ai-week">Latest AI news</h2>
+      <ul class="news">
+        {week.items.slice(0, 6).map((item) => <li><a href={item.href!}>{item.headline}</a></li>)}
+      </ul>
+    </section>
+  )}
+  <script is:inline src="/price-map.js" defer></script>
 </Layout>

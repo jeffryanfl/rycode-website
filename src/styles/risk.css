@@ -1,14 +1,14 @@
 /* ==================================================================
    RISK — charcoal index + digest chrome
-   Ground #080a10. Signed triangle raster. Square Ry. No cyan.
+   Ground #f3f6f5. Signed triangle raster. Square Ry. No cyan.
    ================================================================== */
 
 .editorial-shell--risk {
-  --risk-paper: #080a10;
+  --risk-paper: #f3f6f5;
   --risk-ink: var(--ink-1);
   --risk-muted: var(--ink-3);
   --risk-faint: var(--ink-3);
-  --risk-hair: rgba(248, 250, 252, 0.16);
+  --risk-hair: rgba(11, 38, 33, 0.16);
   --risk-pad: clamp(1.4rem, 5.2vw, 3.75rem);
   background: var(--risk-paper);
   color: var(--risk-ink);
@@ -17,13 +17,13 @@
 
 html:has(.editorial-shell--risk),
 html:has(.editorial-shell--risk) body {
-  background: var(--risk-paper, #080a10);
+  background: var(--risk-paper, #f3f6f5);
   color: var(--risk-ink, var(--ink-1));
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 html:has(.editorial-shell--risk) .skip-link {
-  background: #080a10;
+  background: #f3f6f5;
   color: var(--ink-1);
 }
 
@@ -36,100 +36,8 @@ html:has(.editorial-shell--risk) .skip-link {
 }
 
 .editorial-shell--risk a:focus-visible {
-  outline: 2px solid rgba(248, 250, 252, 0.85);
+  outline: 2px solid rgba(11, 38, 33, 0.85);
   outline-offset: 4px;
-}
-
-.editorial-shell--risk .masthead--risk {
-  max-width: none;
-  width: 100%;
-  margin: 0;
-  padding: 1.45rem var(--risk-pad) 1.15rem;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 0.75rem 1rem;
-  border-bottom: none;
-  background: transparent;
-}
-
-.editorial-shell--risk:has(.risk-identity-block) .masthead--risk {
-  border-bottom: 1px solid var(--risk-hair);
-  padding-bottom: 1.05rem;
-}
-
-.editorial-shell--risk .masthead-brand {
-  justify-content: flex-start;
-  align-items: flex-start;
-  padding: 0;
-}
-
-.risk-identity-block {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-}
-
-.risk-identity {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  margin: 0;
-  font-family: var(--font-sans);
-  letter-spacing: -0.03em;
-  line-height: 1;
-  text-decoration: none;
-}
-
-.risk-glyph {
-  display: block;
-  width: 1.05em;
-  height: 1.05em;
-  flex-shrink: 0;
-  object-fit: contain;
-}
-
-a.risk-identity {
-  font-size: 0.92rem;
-  font-weight: 500;
-  letter-spacing: 0;
-  color: var(--ink-2);
-  transition: color 160ms var(--ease, ease);
-}
-
-a.risk-identity:hover,
-a.risk-identity:focus-visible {
-  color: #ffffff;
-}
-
-h1.risk-identity {
-  font-size: clamp(1.7rem, 2.6vw, 2.05rem);
-  font-weight: 700;
-  color: var(--risk-ink);
-}
-
-.risk-mark {
-  flex-shrink: 0;
-  width: 3.5rem;
-  height: 3.5rem;
-  color: var(--ink-1);
-  text-decoration: none;
-}
-
-.risk-mark svg {
-  display: block;
-  width: 100%;
-  height: 100%;
-}
-
-.risk-mark text {
-  font-family: var(--font-sans);
-}
-
-.risk-mark:hover,
-.risk-mark:focus-visible {
-  color: rgba(248, 250, 252, 0.98);
 }
 
 .editorial-shell--risk .editorial-main-content {
@@ -143,41 +51,18 @@ h1.risk-identity {
   background: transparent;
 }
 
-.editorial-shell--risk:has(.risk-digest) .masthead--risk {
-  align-items: center;
-  padding: 0.85rem var(--risk-pad) 0.7rem;
-  border-bottom: 1px solid var(--risk-hair);
-}
-
 .editorial-shell--risk:has(.risk-digest) .editorial-main-content {
   padding: 0;
-}
-
-.editorial-shell--risk .editorial-footer {
-  background: transparent;
-  border-top: none;
-  margin-top: auto;
-  padding: 0.45rem var(--risk-pad);
-}
-
-.editorial-shell--risk .editorial-footer-inner {
-  max-width: none;
-  justify-content: flex-start;
-  color: var(--risk-faint);
-  font-size: 0.78rem;
-  border-top: none;
-  padding-top: 0;
 }
 
 .risk-section {
   margin: 2.35rem 0 1rem;
   padding-top: 1.1rem;
   border-top: 1px solid var(--risk-hair);
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-family: var(--font-sans);
+  font-size: 1rem;
   font-weight: 500;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0;
   line-height: 1.3;
   color: var(--risk-muted);
 }
@@ -198,285 +83,8 @@ h1.risk-identity {
   }
 }
 
-.risk-summary-card {
-  display: flex;
-  flex-direction: column;
-  padding: 1.35rem 1.4rem 1.25rem;
-  border: 1px solid var(--border, rgba(248, 250, 252, 0.14));
-  border-radius: var(--radius-card, 14px);
-  background: var(--surface, #0d1018);
-  box-shadow: var(--shadow-card, inset 0 1px 0 rgba(248, 250, 252, 0.06));
-  transition:
-    background-color 180ms var(--ease, ease),
-    border-color 180ms var(--ease, ease),
-    transform 180ms var(--ease, ease),
-    box-shadow 180ms var(--ease, ease);
-}
-
-.risk-summary-card:hover {
-  background: var(--surface-raised, #131722);
-  border-color: var(--border-strong, rgba(248, 250, 252, 0.28));
-  box-shadow: var(--shadow-md, 0 8px 24px rgba(0, 0, 0, 0.42));
-  transform: translateY(-1px);
-}
-
-.risk-summary-meta {
-  margin: 0;
-  font-family: var(--font-sans);
-  font-size: 0.75rem;
-  font-weight: 400;
-  letter-spacing: 0.01em;
-  line-height: 1.4;
-  color: var(--risk-faint);
-}
-
-.risk-summary-title {
-  margin: 0.45rem 0 0;
-  font-family: var(--font-sans);
-  font-size: 1.25rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  line-height: 1.3;
-}
-
-.risk-summary-title a {
-  color: var(--risk-ink);
-  text-decoration: none;
-}
-
-.risk-summary-title a:hover,
-.risk-summary-title a:focus-visible {
-  color: #ffffff;
-}
-
-.risk-summary-body {
-  margin: 0.75rem 0 1.1rem;
-  font-family: var(--font-sans);
-  font-size: 0.9375rem;
-  font-weight: 400;
-  line-height: 1.65;
-  color: var(--risk-muted);
-}
-
-.risk-summary-watch {
-  margin-top: auto;
-  padding-top: 0.95rem;
-  border-top: 1px solid var(--border-subtle, rgba(248, 250, 252, 0.09));
-}
-
-.risk-summary-watch-label {
-  margin: 0;
-  font-family: var(--font-sans);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  line-height: 1.3;
-  text-transform: uppercase;
-  color: #e39a45;
-}
-
-.risk-summary-watch-line {
-  margin: 0.4rem 0 0;
-  font-family: var(--font-sans);
-  font-size: 0.9375rem;
-  font-weight: 400;
-  line-height: 1.55;
-  color: var(--risk-ink);
-}
-
-.risk-digest-section:has(.risk-path-plate) {
-  max-width: none;
-}
-
-.risk-digest-section:has(.risk-path-plate) > h2,
-.risk-digest-section:has(.risk-path-plate) > p,
-.risk-digest-section:has(.risk-path-plate) > .risk-card {
-  max-width: 40rem;
-}
-
-.risk-path-plate {
-  margin: 0.35rem 0 1.6rem;
-  padding: 1rem 1.05rem 1.1rem;
-  border: 1px solid var(--digest-hair);
-  border-radius: var(--radius-card, 14px);
-}
-
-.risk-path-kicker {
-  margin: 0 0 0.45rem;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 400;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--digest-faint);
-}
-
-.risk-path-title {
-  margin: 0 0 0.35rem;
-  font-family: var(--font-sans);
-  font-size: 1.15rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  line-height: 1.25;
-  color: var(--digest-ink);
-}
-
-.risk-path-dek {
-  margin: 0 0 1rem;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  line-height: 1.4;
-  color: var(--digest-muted);
-}
-
-.risk-path-diagram-scroll {
-  overflow-x: auto;
-  margin: 0 0 0.9rem;
-}
-
-.risk-path-diagram {
-  display: block;
-  width: 100%;
-  min-width: 44rem;
-  height: auto;
-  color: var(--digest-muted);
-}
-
-.risk-path-diagram--line {
-  min-width: 34rem;
-}
-
-.risk-path-nodes rect {
-  fill: transparent;
-  stroke: var(--digest-hair);
-  stroke-width: 1;
-}
-
-.risk-path-node-name {
-  font-family: var(--font-mono);
-  font-size: 12px;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  fill: var(--digest-ink);
-}
-
-.risk-path-node-detail {
-  font-family: var(--font-sans);
-  font-size: 11px;
-  fill: var(--digest-muted);
-}
-
-.risk-path-steps {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr));
-  gap: 0.65rem;
-  margin: 0 0 0.75rem;
-  padding: 0;
-  list-style: none;
-}
-
-.risk-path-steps li {
-  min-height: 11rem;
-  padding: 0.75rem 0.8rem 0.85rem;
-  border: 1px solid var(--digest-hair);
-  border-radius: var(--radius-card, 14px);
-}
-
-.risk-path-slot {
-  margin: 0 0 0.45rem;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--digest-faint);
-}
-
-.risk-path-step {
-  margin: 0 0 0.5rem;
-  font-family: var(--font-sans);
-  font-size: 0.88rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-  line-height: 1.25;
-  color: var(--digest-ink);
-}
-
-.risk-path-note {
-  margin: 0;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  line-height: 1.4;
-  color: var(--digest-muted);
-}
-
-.risk-path-emphasis {
-  margin: 0 0 0.75rem;
-  padding: 0.85rem 0.95rem;
-  border: 1px solid var(--digest-hair);
-  border-radius: var(--radius-card, 14px);
-}
-
-.risk-path-emphasis-kicker {
-  margin: 0 0 0.45rem;
-  font-family: var(--font-sans);
-  font-size: 0.82rem;
-  font-weight: 600;
-  text-wrap: balance;
-  color: var(--digest-ink);
-}
-
-.risk-path-emphasis p {
-  margin: 0 0 0.45rem;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  line-height: 1.45;
-  color: var(--digest-muted);
-}
-
-.risk-path-emphasis-claim {
-  font-family: var(--font-serif) !important;
-  font-style: italic;
-  color: var(--digest-ink) !important;
-}
-
-.risk-path-plate figcaption {
-  margin: 0;
-  font-family: var(--font-sans);
-  font-size: 0.78rem;
-  line-height: 1.45;
-  color: var(--digest-muted);
-}
-
-.risk-card--path .risk-card-kicker {
-  display: flex;
-  justify-content: space-between;
-  gap: 0.5rem;
-  font-family: var(--font-mono);
-  letter-spacing: 0.06em;
-}
-
-.risk-card--path .risk-card-kicker span {
-  font-weight: 400;
-  letter-spacing: 0.02em;
-  text-transform: none;
-}
-
-.risk-card--path .risk-card-label {
-  font-weight: 600;
-}
-
-.risk-card--path .risk-card-figure {
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  font-weight: 400;
-  letter-spacing: 0;
-  line-height: 1.35;
-  color: var(--digest-muted);
-}
-
 html:has(.risk-digest) .skip-link {
-  background: #080a10;
+  background: #f3f6f5;
   color: var(--ink-1);
 }
 
@@ -488,8 +96,8 @@ html:has(.risk-digest) .skip-link {
 
 .risk-digest a:hover,
 .risk-digest a:focus-visible {
-  color: rgba(248, 250, 252, 0.98);
-  text-decoration-color: rgba(248, 250, 252, 0.55);
+  color: rgba(11, 38, 33, 0.98);
+  text-decoration-color: rgba(11, 38, 33, 0.55);
 }
 
 .risk-digest {
@@ -497,7 +105,7 @@ html:has(.risk-digest) .skip-link {
   --digest-ink: var(--ink-1);
   --digest-muted: var(--ink-3);
   --digest-faint: var(--ink-3);
-  --digest-hair: rgba(248, 250, 252, 0.16);
+  --digest-hair: rgba(11, 38, 33, 0.16);
   display: flex;
   flex-direction: column;
   max-width: none;
@@ -518,18 +126,6 @@ html:has(.risk-digest) .skip-link {
 }
 
 /* Decoder sits above the two columns so a house term is glossed before the rail uses it. */
-.risk-digest-preface {
-  margin: 0 0 1.45rem;
-  padding: 0 0 1.15rem;
-  border-bottom: 1px solid var(--digest-hair);
-}
-
-.risk-digest-columns {
-  display: grid;
-  grid-template-columns: minmax(0, 1.7fr) minmax(17rem, 0.9fr);
-  column-gap: clamp(2rem, 6vw, 4.75rem);
-  align-items: start;
-}
 
 .risk-digest-main {
   grid-column: 1;
@@ -548,7 +144,7 @@ html:has(.risk-digest) .skip-link {
 .risk-digest-title {
   margin: 0 0 0.55rem;
   max-width: none;
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: clamp(1.85rem, 4vw, 2.75rem);
   font-weight: 500;
   line-height: 1.12;
@@ -559,67 +155,26 @@ html:has(.risk-digest) .skip-link {
 .risk-digest-subhead {
   margin: 0 0 0.55rem;
   max-width: none;
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: 1.12rem;
-  font-style: italic;
+  font-style: normal;
   font-weight: 400;
   line-height: 1.4;
   color: var(--digest-ink);
 }
 
-.risk-digest-dek {
-  margin: 0;
-  max-width: 36rem;
-  font-family: var(--font-serif);
-  font-size: 1.02rem;
-  font-style: italic;
-  font-weight: 400;
-  line-height: 1.45;
-  color: var(--digest-muted);
-}
-
-.risk-digest-lede,
-.risk-digest-section,
-.risk-digest-closer,
-.risk-digest-related {
+.risk-digest-section {
   grid-column: 1;
   max-width: 40rem;
 }
 
-.risk-digest-lede,
-.risk-digest-section > p,
-.risk-digest-closer,
-.risk-digest-related {
+.risk-digest-section > p {
   margin: 0 0 1.35rem;
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: 1.12rem;
   font-weight: 400;
   line-height: 1.7;
   color: var(--digest-ink);
-}
-
-.risk-digest-closer {
-  margin-top: 1.5rem;
-  font-style: italic;
-  color: var(--digest-muted);
-}
-
-.risk-closer-kicker {
-  margin: 0 0 0.35rem;
-  font-family: var(--font-sans);
-  font-size: 0.82rem;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 1.3;
-  color: var(--digest-faint);
-}
-
-.risk-closer-link {
-  margin: 0;
-  font-family: var(--font-serif);
-  font-size: 1.12rem;
-  font-weight: 400;
-  line-height: 1.5;
 }
 
 .risk-digest-sources ol {
@@ -630,7 +185,7 @@ html:has(.risk-digest) .skip-link {
 .risk-digest-sources li {
   margin: 0 0 0.7rem;
   font-family: var(--font-sans);
-  font-size: 0.88rem;
+  font-size: 1.06rem;
   font-style: normal;
   line-height: 1.5;
   color: var(--digest-muted);
@@ -647,7 +202,7 @@ html:has(.risk-digest) .skip-link {
 .risk-digest-section h2 {
   margin: 2.15rem 0 0.75rem;
   font-family: var(--font-sans);
-  font-size: 1.02rem;
+  font-size: 1.06rem;
   font-weight: 600;
   letter-spacing: -0.01em;
   line-height: 1.3;
@@ -658,156 +213,10 @@ html:has(.risk-digest) .skip-link {
   margin-top: 0.35rem;
 }
 
-.risk-digest-related {
-  margin-top: 0.4rem;
-  font-size: 0.98rem;
-  color: var(--digest-muted);
-}
-
-.risk-digest-rail {
-  grid-column: 2;
-  grid-row: 1;
-  position: sticky;
-  top: 1rem;
-  align-self: start;
-  display: flex;
-  flex-direction: column;
-  max-height: calc(100vh - 2rem);
-}
-
-.risk-digest-viewport {
-  overflow: hidden;
-  flex: 0 0 auto;
-  height: calc(13.5rem + 0.85rem + 13.5rem);
-}
-
-.risk-digest--stack3 .risk-digest-viewport {
-  height: calc(10.55rem * 3 + 0.65rem * 2);
-}
-
-.risk-digest--stack3 .risk-digest-stack {
-  gap: 0.65rem;
-}
-
-.risk-digest--stack3 .risk-card {
-  min-height: 10.55rem;
-  padding: 0.8rem 0.9rem 0.85rem;
-}
-
-.risk-digest-kicker {
-  margin: 0 0 0.7rem;
-  font-family: var(--font-sans);
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--digest-faint);
-}
-
 .risk-digest-stack {
   display: flex;
   flex-direction: column;
   gap: 0.85rem;
-}
-
-.risk-card {
-  min-height: 13.5rem;
-  padding: 0.9rem 1rem 1rem;
-  border: 1px solid var(--digest-hair);
-  border-radius: var(--radius-card, 14px);
-  background: transparent;
-}
-
-.risk-card-kicker {
-  margin: 0 0 0.55rem;
-  font-family: var(--font-sans);
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--digest-faint);
-}
-
-.risk-card-figure {
-  margin: 0 0 0.3rem;
-  font-family: var(--font-sans);
-  font-size: clamp(1.7rem, 2.3vw, 2.2rem);
-  font-weight: 500;
-  letter-spacing: -0.03em;
-  line-height: 1.08;
-  color: var(--digest-ink);
-}
-
-.risk-card-label {
-  margin: 0 0 0.45rem;
-  font-family: var(--font-sans);
-  font-size: 0.9rem;
-  line-height: 1.35;
-  color: var(--digest-ink);
-}
-
-.risk-card-note {
-  margin: 0;
-  font-family: var(--font-sans);
-  font-size: 0.78rem;
-  line-height: 1.35;
-  color: var(--digest-muted);
-}
-
-.risk-decoder-kicker {
-  margin: 0 0 0.55rem;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 400;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--digest-faint);
-}
-
-.risk-decoder-lede,
-.risk-decoder-quiet {
-  margin: 0 0 0.75rem;
-  max-width: 46rem;
-  font-family: var(--font-sans);
-  font-size: 0.9rem;
-  line-height: 1.45;
-  color: var(--digest-muted);
-}
-
-.risk-decoder-quiet {
-  margin-bottom: 0.45rem;
-  color: var(--digest-ink);
-}
-
-.risk-decoder-list {
-  margin: 0.15rem 0 0.85rem;
-  max-width: 52rem;
-}
-
-.risk-decoder-list div {
-  display: grid;
-  grid-template-columns: 8.5rem minmax(0, 1fr);
-  column-gap: 0.85rem;
-  align-items: baseline;
-  margin: 0 0 0.45rem;
-}
-
-.risk-decoder-list dt {
-  margin: 0;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--digest-ink);
-}
-
-.risk-decoder-list dd {
-  margin: 0;
-  font-family: var(--font-sans);
-  font-size: 0.88rem;
-  line-height: 1.4;
-  color: var(--digest-muted);
 }
 
 .risk-watch {
@@ -821,7 +230,7 @@ html:has(.risk-digest) .skip-link {
   position: relative;
   margin: 0 0 0.7rem;
   padding-left: 1.15rem;
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: 1.12rem;
   font-weight: 400;
   line-height: 1.5;
@@ -838,68 +247,11 @@ html:has(.risk-digest) .skip-link {
   background: currentColor;
 }
 
-.risk-digest-main > .risk-path-emphasis {
-  max-width: 40rem;
-  margin-top: 0.4rem;
-}
-
-.risk-digest-legend {
-  margin: 1.05rem 0 0;
-  padding-top: 0.85rem;
-  border-top: 1px solid var(--digest-hair);
-}
-
-.risk-digest-legend p {
-  margin: 0 0 0.65rem;
-  font-family: var(--font-sans);
-  font-size: 0.78rem;
-  line-height: 1.45;
-  color: var(--digest-muted);
-}
-
-.risk-digest-legend p:last-child {
-  margin-bottom: 0;
-}
-
-.risk-card--inline,
-.risk-digest-legend--inline {
-  display: none;
-}
-
-@media (max-width: 720px) {
-  .risk-decoder-list div {
-    grid-template-columns: 1fr;
-    row-gap: 0.15rem;
-  }
-}
-
 @media (max-width: 859px) {
   .risk-digest {
     display: flex;
     flex-direction: column;
     padding: 0.85rem 1.25rem 2.75rem;
-  }
-
-  .risk-digest-columns {
-    display: block;
-  }
-
-  .risk-digest-rail {
-    display: none;
-  }
-
-  .risk-card--inline,
-  .risk-digest-legend--inline {
-    display: block;
-  }
-
-  .risk-card--inline {
-    margin: 0.35rem 0 1.6rem;
-    min-height: 0;
-  }
-
-  .risk-digest-legend--inline {
-    margin-top: 0.5rem;
   }
 
   .risk-digest-section h2 {
@@ -916,16 +268,6 @@ html:has(.risk-digest) .skip-link {
 @media (max-width: 720px) {
   .editorial-shell--risk {
     --risk-pad: 1.25rem;
-  }
-
-  .editorial-shell--risk .masthead--risk {
-    padding-top: 1.2rem;
-    padding-bottom: 0.95rem;
-  }
-
-  .risk-mark {
-    width: 2.75rem;
-    height: 2.75rem;
   }
 }
 

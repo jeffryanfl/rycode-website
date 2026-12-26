@@ -6,12 +6,13 @@
  * every feed push. The long essay that lived here is in docs/archive/pages/risk/.
  */
 import Layout from '../../layouts/Layout.astro';
+import BriefNow from '../../components/BriefNow.astro';
 import RiskWatch from '../../components/RiskWatch.astro';
 import { thirtyYearBriefNow } from '../../lib/briefs';
 import '../../styles/risk.css';
 
 const title = 'The 30-year yield holds near 6%';
-const subhead = 'If the 30-year Treasury yield reaches 6% and stays there, new long-term government debt and mortgages cost more. The numbers below come from the /risk/ watch-list feed.';
+const subhead = 'If the 30-year Treasury yield reaches 6% and stays there, new long-term government debt and mortgages cost more.';
 
 const brief = thirtyYearBriefNow();
 
@@ -39,6 +40,8 @@ const sources = [
       <h1 class="risk-digest-title">{title}</h1>
       <p class="risk-digest-subhead">{subhead}</p>
     </header>
+
+    <BriefNow href="/risk/six-percent-that-stays/" />
 
     <div class="risk-digest-main">
       <section class="risk-digest-section" id="backstory">
@@ -75,16 +78,3 @@ const sources = [
   </article>
 </Layout>
 
-<style>
-  .risk-brief .risk-digest-main {
-    max-width: 44rem;
-  }
-
-  .risk-brief .risk-brief-asof {
-    margin-top: -0.35rem;
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    letter-spacing: 0.02em;
-    color: var(--digest-faint, var(--ink-3));
-  }
-</style>

@@ -1,139 +1,185 @@
 ---
+/**
+ * HOME. Three bands share one year: economics, A.I., risk. Every number comes
+ * from the feeds through src/lib/bands.ts. The news and closing lines come from
+ * ai-tape.json and tape.json. Never type a number into this page.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
 import Layout from '../layouts/Layout.astro';
-import { LIVE_HUB_TAPES_ENABLED } from '../lib/live-hub-tapes';
-import { H, W, aiDoor, economicsDoor, oilReading, riskDoor } from '../lib/home-doors';
-import '../styles/landing.css';
-import '../styles/hub.css';
+import Ticker from '../components/Ticker.astro';
+import { PLOT_H, PLOT_W, timeline } from '../lib/bands';
+import { closingRows } from '../lib/closing';
+import { safeHref } from '../lib/safe-href';
+import '../styles/home.css';
 
-const economics = economicsDoor();
-const risk = riskDoor();
-const oil = oilReading();
-const ai = aiDoor();
-const box = { viewBox: `0 0 ${W} ${H}`, preserveAspectRatio: 'none', 'aria-hidden': 'true', focusable: 'false' } as const;
+const t = timeline();
+const now = t.weeks.length - 1;
+const month = t.month[now];
+const build = month < 0 ? t.buildBefore ?? t.build[0] : t.build[month];
+const chips = -t.chips[now];
+const spx = -t.spx[now];
+const box = `0 0 ${PLOT_W} ${PLOT_H}`;
+const left = '97%';
+
+type Line = { tag?: string; text?: string; line?: string; url?: string };
+const read = (file: string) => {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(process.cwd(), 'public', file), 'utf8'));
+  } catch {
+    return {};
+  }
+};
+
+const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+const longDay = (stamp?: string) => {
+  const day = stamp?.slice(0, 10);
+  if (!day || !/^\d{4}-\d{2}-\d{2}$/.test(day)) return '';
+  const d = new Date(`${day}T00:00:00Z`);
+  return `${DAYS[d.getUTCDay()]} ${d.getUTCDate()} ${d.toLocaleString('en-US', { month: 'long', timeZone: 'UTC' })}`;
+};
+const host = (href: string) => (href.startsWith('http') ? new URL(href).hostname.replace(/^www\./, '') : 'On this site');
+
+const aiTape = read('ai-tape.json');
+const news = ((aiTape.lines ?? aiTape.ticker ?? []) as Line[])
+  .map((l) => ({ text: l.text ?? l.line ?? '', href: safeHref(l.url) ?? '/ai/' }))
+  .filter((l) => l.text)
+  .slice(0, 3);
+const macro = read('tape.json');
+const closing = closingRows((macro.lines ?? []) as Line[], macro.date);
+
+const strip = [
+  ...news.map((n) => ({ subject: 'ai' as const, text: n.text, href: n.href })),
+  ...closing.map((l) => ({ subject: l.subject, text: l.label, value: `${l.value}, ${l.change}` })),
+];
+
+const data = JSON.stringify({
+  weeks: t.weeks, ten: t.ten, chips: t.chips, spx: t.spx, month: t.month, build: t.build, buildBefore: t.buildBefore,
+  line: t.line, bear: t.bear, correction: t.correction, tenPct: t.tenPct, chipPct: t.chipPct,
+});
+
+const briefs = [
+  { href: '/risk/when-force-majeure-hits-the-ai-build-out/', title: 'AI build-out contagion', dek: 'A slip in AI campus building can travel to chip stocks and then to the whole market.', kind: 'lead' },
+  { href: '/risk/six-percent-that-stays/', title: 'The 30-year yield holds near 6%', dek: 'If it reaches 6% and stays there, new long-term government debt and mortgages cost more.', kind: 'risk' },
+  { href: '/risk/when-the-spender-runs-the-printer/', title: 'Debt refinancing', dek: 'Treasury has to sell more debt at auction. When buyers bid less, the cost reaches mortgages.', kind: 'risk' },
+  { href: '/risk/oil-and-the-100-line/', title: 'Oil and the $100 line', dek: "WTI crude against the line it settled above on the day of the Fed's first rate hike.", kind: 'risk' },
+  { href: '/economics/still-1998-not-1999/', title: 'Paying up for the boom', dek: 'This boom already has revenue and profit. The open question is the price paid for those earnings.', kind: 'economics' },
+  { href: '/economics/jobs-print-was-strong-mix-is-the-story/', title: 'Payrolls and the jobs mix', dek: 'Hiring people who do the work with AI, not only people who manage that work.', kind: 'economics' },
+];
 ---
 
-<Layout
-  title="Rycode - Economics, risk, and A.I."
-  description="Economics, risk, and A.I."
-  variant="landing"
->
-  <section class="landing-stage landing-stage--charcoal landing-stage--doors">
-    {LIVE_HUB_TAPES_ENABLED && (
-      <div
-        class="hub-tape hub-tape--top"
-        id="hubAiTape"
-        role="region"
-        hidden
-        aria-label="A.I. tape"
-        data-tape-pause-label="Pause A.I. tape"
-        data-tape-play-label="Play A.I. tape"
-      >
-        <a class="hub-tape-asof" data-hub-ai-tape-asof href="/ai/"></a>
-        <button type="button" class="hub-tape-toggle" data-hub-tape-pause aria-pressed="false" aria-label="Pause A.I. tape" hidden>
-          <svg class="hub-tape-toggle-icon" data-hub-tape-toggle-icon width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false">
-            <rect class="hub-tape-toggle-pause" x="2" y="1" width="2.5" height="10" fill="currentColor" />
-            <rect class="hub-tape-toggle-pause" x="7.5" y="1" width="2.5" height="10" fill="currentColor" />
-            <path class="hub-tape-toggle-play" d="M2.5 1.2 10.5 6 2.5 10.8z" fill="currentColor" hidden />
-          </svg>
-        </button>
-        <span class="hub-tape-viewport" data-hub-ai-tape-viewport>
-          <span class="hub-tape-track" data-hub-ai-tape-track></span>
-        </span>
-      </div>
-    )}
+<Layout title="Rycode - Economics, risk, and A.I." description="Economics, AI, and risk on one timeline, with numbers from public sources." variant="landing">
+  <div class="home">
+  <div class="home-head">
+    <h1>Money, machines, and what could break.</h1>
+    <p class="wide">Economics, AI, and risk on one timeline. Drag the year and all three change together.</p>
+  </div>
 
-    <div class="hub-front">
-      <h1 class="visually-hidden">Rycode</h1>
-      <nav aria-label="Doors">
-        <ul class="hub-doors">
-          <li>
-            <a class="hub-door" href="/economics/">
-              <span class="hub-door-name">
-                <img class="hub-glyph hub-glyph--raster" src="/landing/hub-economics.webp" alt="" width="81" height="72" />
-                Economics
-              </span>
-              <span class:list={["hub-door-value", { "is-crossed": economics.crossed }]}>{economics.value}</span>
-              <svg class="hub-door-plot" {...box}>
-                <line class="plot-limit" x1="0" x2={W} y1={economics.lineY} y2={economics.lineY} />
-                <path class="plot-line" d={economics.path} />
-              </svg>
-              <span class="hub-door-caption">{economics.caption}</span>
-              <span class="hub-door-note">{economics.note}</span>
-            </a>
-          </li>
-          <li>
-            <a class="hub-door" href="/risk/">
-              <span class="hub-door-name">
-                <img class="hub-glyph hub-glyph--raster" src="/landing/hub-risk.webp" alt="" width="79" height="72" />
-                Risk
-              </span>
-              <span class:list={["hub-door-value", { "is-crossed": risk.crossed }]}>{risk.value}</span>
-              <svg class="hub-door-plot" {...box}>
-                <line class="plot-limit" x1="0" x2={W} y1={risk.lineY} y2={risk.lineY} />
-                <path class="plot-second" d={risk.market} />
-                <path class:list={["plot-line", { "is-crossed": risk.crossed }]} d={risk.chips} />
-              </svg>
-              <span class="hub-door-caption">{risk.caption}</span>
-              <span class="hub-door-note hub-door-note--keyed">{risk.note}</span>
-              <span class="hub-door-second">
-                <span class:list={["hub-door-value", { "is-crossed": oil.crossed }]}>{oil.value}</span>
-                <svg class="hub-door-plot hub-door-plot--bar" viewBox={`0 0 ${W} 16`} preserveAspectRatio="none" aria-hidden="true" focusable="false">
-                  <line class="plot-rail" x1="0" x2={W} y1="8" y2="8" />
-                  <line class="plot-fill" x1="0" x2={oil.x} y1="8" y2="8" />
-                  <line class="plot-limit" x1={W - 1} x2={W - 1} y1="0" y2="16" />
-                </svg>
-                <span class="hub-door-caption">{oil.caption}</span>
-                <span class="hub-door-note">{oil.note}</span>
-              </span>
-            </a>
-          </li>
-          <li>
-            <a class="hub-door" href="/ai/">
-              <span class="hub-door-name">
-                <img class="hub-glyph hub-glyph--raster" src="/landing/hub-brain.webp" alt="" width="160" height="160" />
-                A.I.
-              </span>
-              <span class="hub-door-value">{ai.value}</span>
-              <svg class="hub-door-plot" {...box}>
-                {ai.ticks.map((t) => <line class:list={["plot-tick", { "is-top": t.top }]} x1={t.x} x2={t.x} y1={t.top ? 8 : 24} y2={H - 8} />)}
-              </svg>
-              <span class="hub-door-caption">{ai.caption}</span>
-              {ai.note && <span class="hub-door-note">{ai.note}</span>}
-            </a>
-          </li>
-        </ul>
-      </nav>
+  <Ticker items={strip} />
+
+  <section class="bleed bands" aria-label="One year of economics, AI, and risk" data-timeline={data}>
+    <div class="band band-economics on-dark">
+      <div class="band-text">
+        <h2><a href="/economics/">Economics</a></h2>
+        <p class="figure" data-put="ten">{t.ten[now].toFixed(2)}%</p>
+        <p>10-year Treasury yield</p>
+      </div>
+      <div class="plot plot-scrub">
+        <svg viewBox={box} preserveAspectRatio="none" role="img" aria-label={`10-year Treasury yield by week, from ${t.ten[0].toFixed(2)}% on ${t.weeks[0]} to ${t.ten[now].toFixed(2)}% on ${t.weeks[now]}.`}>
+          <path class="limit" d={`M0 ${t.tenLineY}H${PLOT_W}`}></path>
+          <path d={t.tenPath}></path>
+        </svg>
+        <span class="plot-note" style={`top: calc(${(t.tenLineY / PLOT_H) * 100}% - 1.6rem)`}>{t.line}% line</span>
+        <span class="plot-line" style={`transform: translateX(${left})`}></span>
+        <span class="plot-dot" style={`left: ${left}; top: ${t.tenPct[now]}%`}></span>
+      </div>
     </div>
 
-    {LIVE_HUB_TAPES_ENABLED && (
-      <div
-        class="hub-tape"
-        id="hubTape"
-        hidden
-        role="region"
-        aria-label="Economics tape"
-        data-tape-pause-label="Pause Economics tape"
-        data-tape-play-label="Play Economics tape"
-      >
-        <a class="hub-tape-asof" data-hub-tape-asof href="/economics/"></a>
-        <button type="button" class="hub-tape-toggle" data-hub-tape-pause aria-pressed="false" aria-label="Pause Economics tape" hidden>
-          <svg class="hub-tape-toggle-icon" data-hub-tape-toggle-icon width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false">
-            <rect class="hub-tape-toggle-pause" x="2" y="1" width="2.5" height="10" fill="currentColor" />
-            <rect class="hub-tape-toggle-pause" x="7.5" y="1" width="2.5" height="10" fill="currentColor" />
-            <path class="hub-tape-toggle-play" d="M2.5 1.2 10.5 6 2.5 10.8z" fill="currentColor" hidden />
-          </svg>
-        </button>
-        <span class="hub-tape-viewport" data-hub-tape-viewport>
-          <span class="hub-tape-track" data-hub-tape-track></span>
-        </span>
+    <div class="band band-ai">
+      <div class="band-text">
+        <h2><a href="/ai/">A.I.</a></h2>
+        <p class="figure" data-put="build">${(build.value / 1000).toFixed(1)}B</p>
+        <p>to build <span class="wide">private US </span>data centers <span class="band-month">in <span data-put="build-month">{build.label}</span></span></p>
       </div>
-    )}
+      <div class="plot plot-scrub">
+        <div role="img" aria-label={`Monthly private US data-center construction: ${t.build.map((b) => `${b.label} $${(b.value / 1000).toFixed(1)} billion`).join(', ')}.`}>
+          {t.bars.map((b, i) => <span class:list={['band-bar', { 'is-on': i === month }]} style={`left: ${b.left.toFixed(2)}%; width: ${b.width.toFixed(2)}%; height: ${b.height.toFixed(1)}%`}></span>)}
+        </div>
+        {97 - t.gapLeft > 9 && <span class="plot-note wide" style={`left: calc(${t.gapLeft.toFixed(1)}% + 0.75rem); right: 4%; bottom: 1rem`}>Not published yet</span>}
+        <span class="plot-line" style={`transform: translateX(${left})`}></span>
+      </div>
+    </div>
+
+    <div class="band band-risk">
+      <div class="band-text">
+        <h2><a href="/risk/">Risk</a></h2>
+        <p class="figure" data-put="chips">{chips < 0.05 ? '' : '\u2212'}{chips.toFixed(1)}%</p>
+        <p>Chip stocks, from their peak</p>
+        <p><i class="band-key" aria-hidden="true"></i>S&amp;P 500, <span data-put="spx">{spx < 0.05 ? '' : '\u2212'}{spx.toFixed(1)}%</span></p>
+      </div>
+      <div class="plot plot-scrub">
+        <svg viewBox={box} preserveAspectRatio="none" role="img" aria-label={`Distance below the 52-week peak by week. On ${t.weeks[now]} chip stocks were ${chips.toFixed(1)}% below and the S&P 500 was ${spx.toFixed(1)}% below.`}>
+          <path class="limit" d={`M0 ${t.bearY}H${PLOT_W}`}></path>
+          <path class="spx" d={t.spxPath}></path>
+          <path d={t.chipPath}></path>
+        </svg>
+        <span class="plot-note" style={`top: calc(${(t.bearY / PLOT_H) * 100}% + 0.5rem)`}><span class="wide">{t.bear}% below the peak, a</span> bear market</span>
+        <span class="plot-line" style={`transform: translateX(${left})`}></span>
+        <span class="plot-dot" style={`left: ${left}; top: ${t.chipPct[now]}%`}></span>
+      </div>
+    </div>
+
+    <div class="band-scrub on-dark">
+      <label for="week">Week to <span data-put="week">{t.weeks[now]}</span></label>
+      <div class="band-range"><input class="scrub" id="week" type="range" min="0" max={now} step="1" value={now} aria-valuetext={t.weeks[now]} /></div>
+    </div>
   </section>
-  {LIVE_HUB_TAPES_ENABLED && (
-    <>
-      <script is:inline src="/hub-tape-controls.js" defer></script>
-      <script is:inline src="/home-ai-tape.js" defer></script>
-      <script is:inline src="/home-tape.js" defer></script>
-    </>
-  )}
+
+  </div>
+  <section class="block" aria-labelledby="briefs">
+    <div class="split">
+      <h2 class="h-big" id="briefs">Short briefs</h2>
+      <p>One question each: how it started, where the numbers are, and what to watch.</p>
+    </div>
+    <ul class="tiles">
+      {briefs.map((b) => <li><a class={`tile tile-${b.kind}`} href={b.href}><b>{b.title}</b><span>{b.dek}</span></a></li>)}
+    </ul>
+  </section>
+
+  <div class="bleed block">
+    <div class="home-pair">
+      {news.length > 0 && (
+        <section class="home-news" aria-labelledby="news">
+          <h2 class="h-mid" id="news">AI news{longDay(aiTape.asOf) && `, ${longDay(aiTape.asOf)}`}</h2>
+          <ul>{news.map((n) => <li><a href={n.href}>{n.text}</a><small>{host(n.href)}</small></li>)}</ul>
+        </section>
+      )}
+      {closing.length > 0 && (
+        <section class="home-tape" aria-labelledby="closing">
+          <h2 class="h-mid" id="closing">Markets at the close{longDay(macro.date) && `, ${longDay(macro.date)}`}</h2>
+          <table>
+            <thead class="visually-hidden"><tr><th scope="col">Market</th><th scope="col">Close</th><th scope="col">Change on the day</th></tr></thead>
+            <tbody>{closing.map((l) => <tr><th scope="row">{l.label}</th><td>{l.value}</td><td>{l.change}</td></tr>)}</tbody>
+          </table>
+        </section>
+      )}
+    </div>
+    <section class="home-learn on-dark" aria-labelledby="learn">
+      <div>
+        <h2 class="h-mid" id="learn">How AI works, from the words to the power plant</h2>
+        <p>Twelve short reads that start with what a token is and go down to where the electricity comes from.</p>
+      </div>
+      <a class="button" href="/ai/#ai-learn">Start with the words</a>
+    </section>
+  </div>
+
+  <section class="block home-about" aria-labelledby="about">
+    <h2 class="h-big" id="about">I'm Jeff.</h2>
+    <div>
+      <p>I work in governance, risk, and compliance (GRC), and I built Rycode to learn about AI and keep what I learn in one place.</p>
+      <p>I direct the site and use AI tools to write the code, draft pages, and update the numbers. This is a personal project, and the views are mine.</p>
+      <p><a href="/about/">More about me</a><a href="/contact/">Get in touch</a></p>
+    </div>
+  </section>
+  <script is:inline src="/timeline.js" defer></script>
 </Layout>

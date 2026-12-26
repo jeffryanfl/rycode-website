@@ -40,12 +40,12 @@ const groups = [{ label: caption ?? 'Lineup', items: main }].filter((g) => g.ite
                 {row.dek && <span class="ai-model-facts-sub">{row.dek}</span>}
                 {row.meta?.filter((m) => !m.endsWith('→')).map((m) => <span class="ai-model-facts-sub">{m}</span>)}
               </th>
-              <td>
+              <td data-label="Status">
                 {f ? (f.status === 'replaced' && f.replacedBy ? <>Replaced by <a href={f.replacedBy.href}>{f.replacedBy.name}</a>{f.statusNote && `, ${f.statusNote}`}</> : statusText(f)) : 'See page'}
               </td>
-              {anyAa && <td>{f && aaText(f) ? <>{aaText(f)}{!isComparableAa(f) && <span class="ai-model-facts-sub">older index</span>}</> : 'Not on file'}</td>}
-              <td>{f?.price ?? 'See page'}</td>
-              <td>{f?.released ?? 'Not on file'}</td>
+              {anyAa && <td data-label="Score">{f && aaText(f) ? <>{aaText(f)}{!isComparableAa(f) && <span class="ai-model-facts-sub">older index</span>}</> : 'Not on file'}</td>}
+              <td data-label="Price">{f?.price ?? 'See page'}</td>
+              <td data-label="Released">{f?.released ?? 'Not on file'}</td>
             </tr>
           ))}
         </tbody>

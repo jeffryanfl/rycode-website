@@ -1,7 +1,5 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import '../styles/landing.css';
-import '../styles/hub.css';
 ---
 
 <Layout
@@ -9,10 +7,8 @@ import '../styles/hub.css';
   description="This address is not on Rycode."
   variant="landing"
 >
-  <section class="landing-stage landing-stage--charcoal">
-    <h1 class="hub-404-title">Page not found</h1>
-    <p class="hub-404-copy">
-      Return to <a href="/">home</a>.
-    </p>
-  </section>
+  <article class="plain-page">
+    <h1>Page not found</h1>
+    <p>This address isn't on Rycode. Go <a href="/">home</a>, or look through the <a href="/sitemap/">site map</a>.</p>
+  </article>
 </Layout>

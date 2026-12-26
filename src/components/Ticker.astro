@@ -1,0 +1,45 @@
+---
+/**
+ * The moving strip on HOME. Each item carries its subject's color, so the strip
+ * reads as one ribbon of economics, A.I., and risk. The second copy only fills
+ * the loop. public/timeline.js runs the pause button.
+ */
+interface Item {
+  subject: 'economics' | 'ai' | 'risk';
+  text: string;
+  value?: string;
+  href?: string;
+}
+interface Props {
+  items: Item[];
+}
+const { items } = Astro.props;
+
+/* One item from each subject in turn, so neighbors differ in color. */
+const piles = (['economics', 'ai', 'risk'] as const).map((s) => items.filter((i) => i.subject === s));
+const mixed: Item[] = [];
+for (let i = 0; i < Math.max(...piles.map((p) => p.length)); i++) for (const p of piles) if (p[i]) mixed.push(p[i]);
+
+/* About 70 pixels a second, whatever the feeds hold. */
+const width = mixed.reduce((n, i) => n + (i.text.length + (i.value?.length ?? 0)) * 8.4 + 48, 0);
+const seconds = Math.round(width / 70);
+---
+
+{mixed.length > 0 && (
+  <div class="ticker bleed" data-ticker role="region" aria-label="Latest headlines and closing prices">
+    <div class="ticker-view">
+      <div class="ticker-run" style={`--run: ${seconds}s`}>
+        {[false, true].map((copy) => (
+          <ul aria-hidden={copy ? 'true' : undefined}>
+            {mixed.map((i) => (
+              <li class={`ticker-${i.subject}`}>
+                {i.href ? <a href={i.href} tabindex={copy ? -1 : undefined}>{i.text}</a> : <span>{i.text} <b>{i.value}</b></span>}
+              </li>
+            ))}
+          </ul>
+        ))}
+      </div>
+    </div>
+    <button type="button" class="play is-playing" aria-label="Pause the ticker" hidden><i aria-hidden="true"></i></button>
+  </div>
+)}
