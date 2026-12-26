@@ -207,7 +207,7 @@
           "step": "2 Auctions",
           "title": "Buyers bid at auction",
           "tracker": "10-year note auctions, bid-to-cover",
-          "trackerHref": "https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/auctions",
+          "trackerHref": "https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/treasury-securities-auctions-data-updated",
           "reading": {
             "feed": "public/debt-refi.json",
             "series": "auctions10y",

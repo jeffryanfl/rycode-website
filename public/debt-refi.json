@@ -131,7 +131,7 @@
       "title": "10-year note auctions, new issues and reopenings",
       "unit": "ratio",
       "frequency": "per auction",
-      "source": "https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/auctions",
+      "source": "https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/treasury-securities-auctions-data-updated",
       "sourceLabel": "FiscalData Treasury securities auctions data; nominal 10-year notes, TIPS excluded; final results only",
       "points": [
         {
@@ -309,6 +309,22 @@
           "status": "reopening",
           "cusip": "91282CRF0",
           "term": "9-Year 10-Month"
+        },
+        {
+          "date": "2026-11-10",
+          "bidToCover": 2.46,
+          "highYield": 5.02,
+          "status": "new issue",
+          "cusip": "91282CRX1",
+          "term": "10-Year"
+        },
+        {
+          "date": "2026-12-08",
+          "bidToCover": 2.64,
+          "highYield": 4.977,
+          "status": "reopening",
+          "cusip": "91282CRX1",
+          "term": "9-Year 11-Month"
         }
       ]
     },

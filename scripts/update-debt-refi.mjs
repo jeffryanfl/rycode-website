@@ -10,9 +10,11 @@
  *               release gives the prior quarter's actual and estimates for the
  *               current and next quarter. An actual replaces an estimate; a newer
  *               estimate replaces an older one. The 12 latest releases are read.
- *   auctions10y FiscalData auctions_query. Nominal 10-year notes, new issues and
- *               reopenings (original term 10-Year, not TIPS), 2 years. Only
- *               auctions with a published bid-to-cover and high yield.
+ *   auctions10y FiscalData treasury_securities_auctions_v2. Nominal 10-year notes,
+ *               new issues and reopenings (original term 10-Year, not TIPS), 2
+ *               years. Only auctions with a published bid-to-cover and high yield.
+ *               The older auctions_query table stopped in October 2026 and still
+ *               answers with old rows, so a newest auction over 45 days old fails.
  *   mortgage30  FRED MORTGAGE30US, Freddie Mac 30-year fixed rate, weekly, 2 years.
  *
  * A source that fails keeps its previous series and the script exits 1.
@@ -32,12 +34,14 @@ const REFUNDING = `${TREASURY}/policy-issues/financing-the-government/quarterly-
 const SOURCES = {
   borrowingLatest: `${REFUNDING}/most-recent-quarterly-refunding-documents`,
   borrowingArchive: `${REFUNDING}/quarterly-refunding-archives/quarterly-refunding-financing-estimates-by-calendar-year`,
-  auctions10y: 'https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query',
-  auctionsPage: 'https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/auctions',
+  auctions10y: 'https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/treasury_securities_auctions_v2',
+  auctionsPage: 'https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/treasury-securities-auctions-data-updated',
   mortgage30: 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US',
 };
 
 const RELEASES = 12;
+/* 10-year notes are auctioned every month, about 28 to 35 days apart. */
+const AUCTION_MAX_AGE_DAYS = 45;
 const QUARTER_START = { January: '01', April: '04', July: '07', October: '10' };
 const SHORT = { January: 'Jan', March: 'Mar', April: 'Apr', June: 'Jun', July: 'Jul', September: 'Sep', October: 'Oct', December: 'Dec' };
 
@@ -133,16 +137,16 @@ async function borrowing() {
 
 async function auctions10y() {
   const params = new URLSearchParams({
-    filter: `original_security_term:eq:10-Year,security_type:eq:Note,inflation_index_security:eq:No,auction_date:gte:${twoYearsAgo()}`,
-    fields: 'auction_date,issue_date,cusip,security_term,reopening,bid_to_cover_ratio,high_yield',
-    sort: 'auction_date',
+    filter: `original_security_term:eq:10-Year,security_type:eq:Note,inflation_protected:eq:No,comp_auction_close_date:gte:${twoYearsAgo()}`,
+    fields: 'comp_auction_close_date,issue_date,cusip,security_term,reopening,bid_to_cover_ratio,high_yield',
+    sort: 'comp_auction_close_date',
     'page[size]': '200',
   });
   const body = await get(`${SOURCES.auctions10y}?${params}`, { kind: 'json' });
   const rows = Array.isArray(body?.data) ? body.data : [];
   const points = rows
     .map((r) => ({
-      date: r.auction_date,
+      date: r.comp_auction_close_date,
       bidToCover: Number(r.bid_to_cover_ratio),
       highYield: Number(r.high_yield),
       status: r.reopening === 'Yes' ? 'reopening' : 'new issue',
@@ -152,6 +156,9 @@ async function auctions10y() {
     .filter((p) => /^\d{4}-\d{2}-\d{2}$/.test(p.date) && Number.isFinite(p.bidToCover) && p.bidToCover > 0 && Number.isFinite(p.highYield) && p.highYield > 0)
     .sort((a, b) => a.date.localeCompare(b.date));
   if (points.length < 12) throw new Error(`auctions: only ${points.length} auctions with results`);
+  const newest = points[points.length - 1].date;
+  const age = Math.floor((Date.now() - Date.parse(`${newest}T00:00:00Z`)) / 86_400_000);
+  if (age > AUCTION_MAX_AGE_DAYS) throw new Error(`auctions: newest result is ${newest}, ${age} days old; the source may have moved`);
   return {
     id: 'auctions10y',
     title: '10-year note auctions, new issues and reopenings',
