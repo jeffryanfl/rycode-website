@@ -167,3 +167,9 @@
   #site .map-dot.is-right:not(.is-best) span { inset: 26px -4px auto auto; }
   #site .map-dot:not(.is-best):hover span, #site .map-dot:not(.is-best):focus-visible span { opacity: 1; }
 }
+
+/* The full watch list, folded, under the drawings on /risk/. */
+.fold { border-top: 1px solid var(--border-strong); border-bottom: 1px solid var(--border-strong); }
+.fold > summary { padding: 1.1rem 0; font-size: 1.32rem; font-weight: 620; line-height: 1.25; cursor: pointer; }
+.fold > summary:hover { text-decoration: underline; text-underline-offset: 5px; }
+.tile em { font-style: normal; }

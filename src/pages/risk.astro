@@ -6,6 +6,7 @@ import cardRecords from '../data/risk-cards.json';
 import { articles, formatDate, readingMinutes } from '../lib/site';
 import { dateLabel, riskWatchChains, riskWatchRows, watchListAsOf, watchListCaptionPublishers } from '../lib/risk-watch';
 import { assertRiskCards } from '../lib/risk-card-drift.mjs';
+import RiskWatchList from '../components/RiskWatchList.astro';
 import { chain, gauges, pastTitle } from '../lib/bands';
 import '../styles/risk.css';
 import '../styles/sections.css';
@@ -89,14 +90,14 @@ const sourcesAsOf = watchListAsOf('risk');
           <path class="limit" d={`M0 ${c.bearY}H1000`}></path>
           <path class="main" d={c.chipPath}></path>
         </svg>
-        <span class="plot-note" style={`top: calc(${(c.bearY / 220) * 100}% + 0.5rem)`}>{c.bear}% below, a bear market</span>
+        <span class="plot-note" style={`top: calc(${(c.bearY / 220) * 100}% + 0.5rem)`}>{c.bear}% below<span class="wide">, a bear market</span></span>
       </div>
     </section>
     <section class="chain-market">
       <div>
         <h2>Step 3, the market</h2>
         <p class="figure">{drop(c.market.below)}</p>
-        <p>The S&amp;P 500 against its {c.market.peakLabel} peak. A {c.correction}% drop is a correction.{c.top10 !== null ? ` Its ten largest companies are ${c.top10.toFixed(1)}% of the index fund SPY.` : ''}</p>
+        <p>The S&amp;P 500 against its {c.market.peakLabel} peak. The deepest drop was {c.market.worst.below.toFixed(1)}% on {c.market.worst.dateLabel}. A {c.correction}% drop is a correction.{c.top10 !== null ? ` Its ten largest companies are ${c.top10.toFixed(1)}% of the index fund SPY.` : ''}</p>
       </div>
       <div class="plot">
         <svg viewBox="0 0 1000 220" preserveAspectRatio="none" role="img" aria-label={`The S&P 500 below its peak over 52 weeks, on the same scale as chip stocks, now ${c.market.below.toFixed(1)}% below.`}>
@@ -146,11 +147,16 @@ const sourcesAsOf = watchListAsOf('risk');
     </section>
   )}
 
+  <details class="fold block">
+    <summary>Every reading, with highs, lows, and dates</summary>
+    <RiskWatchList />
+  </details>
+
   <section class="block" aria-labelledby="risk-briefs">
     <h2 class="h-big" id="risk-briefs">Risk briefs</h2>
     <ul class="tiles" style="--tile: 290px">
       {cards.map((card, i) => (
-        <li><a class:list={['tile', i === 0 ? 'tile-lead' : 'tile-risk']} href={card.href}><b>{card.title}</b><span>{card.summary}</span><small>{card.minutes} min read, {card.dateLabel}</small></a></li>
+        <li><a class:list={['tile', i === 0 ? 'tile-lead' : 'tile-risk']} href={card.href}><b>{card.title}</b><span>{card.summary}</span><em>Watch for: {card.watch}</em><small>{card.minutes} min read, {card.dateLabel}</small></a></li>
       ))}
     </ul>
   </section>
