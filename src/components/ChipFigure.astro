@@ -50,7 +50,7 @@ const showFigure = !(variant === 'site' && imageKind === 'pending');
       )}
     </figcaption>
   ) : (
-    <figcaption class="ai-model-credit">{caption ? `${caption} ` : ''}{credit}</figcaption>
+    <figcaption class="ai-model-credit">{caption ? `${caption} ` : ''}{creditUrl ? <a href={creditUrl} rel="noopener noreferrer" target="_blank">{credit}</a> : credit}</figcaption>
   )}
 </figure>
 ) : null}
