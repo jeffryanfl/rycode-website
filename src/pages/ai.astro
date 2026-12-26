@@ -71,7 +71,7 @@ const week = loadAiWeekTicker();
                 data-score={d.score}
                 data-price={`${d.priceIn} in, ${d.priceOut} out`}
                 data-released={d.released}
-                style={`left: ${d.x.toFixed(2)}%; top: ${d.y.toFixed(1)}px`}
+                style={`left: ${d.x.toFixed(2)}%; top: calc(var(--k, 1) * ${d.y.toFixed(1)}px)`}
               ><i aria-hidden="true"></i><span>{d.name}</span></a>
             ))}
             {map.ticks.map((t) => <span class="map-tick" style={`left: ${t.x.toFixed(2)}%`}>{t.label}</span>)}

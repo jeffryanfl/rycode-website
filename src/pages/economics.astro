@@ -61,12 +61,13 @@ const data = JSON.stringify({ kind: 'long', values: ten.values, pct: ten.pct, la
         <path d={ten.path}></path>
       </svg>
       <span class="plot-note" style={`top: ${((ten.lineY / 360) * 100).toFixed(1)}%`}>{ten.line}% line</span>
-      <span class="plot-line" style="left: 97%"></span>
+      <span class="plot-line" style="transform: translateX(97%)"></span>
       <span class="plot-dot" style={`left: 97%; top: ${ten.pct[last]}%`}></span>
     </div>
     <div class="long-scrub on-dark">
       <label for="quarter" data-put="when">{ten.labels[last]}, {ten.values[last].toFixed(2)}%</label>
       <div><input class="scrub" id="quarter" type="range" min="0" max={last} step="1" value={last} aria-valuetext={`${ten.labels[last]}, ${ten.values[last].toFixed(2)}%`} /></div>
+      <button type="button" class="play" data-play="Play the years" hidden><i aria-hidden="true"></i><span>Play the years</span></button>
     </div>
   </div>
 

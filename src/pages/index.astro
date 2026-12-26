@@ -7,6 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import Layout from '../layouts/Layout.astro';
+import Ticker from '../components/Ticker.astro';
 import { PLOT_H, PLOT_W, timeline } from '../lib/bands';
 import { closingRows } from '../lib/closing';
 import { safeHref } from '../lib/safe-href';
@@ -46,6 +47,11 @@ const news = ((aiTape.lines ?? aiTape.ticker ?? []) as Line[])
 const macro = read('tape.json');
 const closing = closingRows((macro.lines ?? []) as Line[], macro.date);
 
+const strip = [
+  ...news.map((n) => ({ subject: 'ai' as const, text: n.text, href: n.href })),
+  ...closing.map((l) => ({ subject: l.subject, text: l.label, value: `${l.value}, ${l.change}` })),
+];
+
 const data = JSON.stringify({
   weeks: t.weeks, ten: t.ten, chips: t.chips, spx: t.spx, month: t.month, build: t.build, buildBefore: t.buildBefore,
   line: t.line, bear: t.bear, correction: t.correction, tenPct: t.tenPct, chipPct: t.chipPct,
@@ -67,12 +73,14 @@ const briefs = [
     <p>Economics, AI, and risk on one timeline. Move through the last year and watch all three change together.</p>
   </div>
 
-  <section class="bleed" aria-label="One year of economics, AI, and risk" data-timeline={data}>
+  <Ticker items={strip} />
+
+  <section class="bleed bands" aria-label="One year of economics, AI, and risk" data-timeline={data}>
     <div class="band band-economics on-dark">
       <div class="band-text">
         <h2><a href="/economics/">Economics</a></h2>
         <p class="figure" data-put="ten">{t.ten[now].toFixed(2)}%</p>
-        <p>10-year Treasury yield, <span data-put="ten-state">{t.ten[now] > t.line ? 'above' : t.ten[now] < t.line ? 'below' : 'at'}</span> the {t.line}% line</p>
+        <p>10-year Treasury yield<span class="wide">, <span data-put="ten-state">{t.ten[now] > t.line ? 'above' : t.ten[now] < t.line ? 'below' : 'at'}</span> the {t.line}% line</span></p>
       </div>
       <div class="plot plot-scrub">
         <svg viewBox={box} preserveAspectRatio="none" role="img" aria-label={`10-year Treasury yield by week, from ${t.ten[0].toFixed(2)}% on ${t.weeks[0]} to ${t.ten[now].toFixed(2)}% on ${t.weeks[now]}.`}>
@@ -80,7 +88,7 @@ const briefs = [
           <path d={t.tenPath}></path>
         </svg>
         <span class="plot-note" style={`top: calc(${(t.tenLineY / PLOT_H) * 100}% - 1.6rem)`}>{t.line}% line</span>
-        <span class="plot-line" style={`left: ${left}`}></span>
+        <span class="plot-line" style={`transform: translateX(${left})`}></span>
         <span class="plot-dot" style={`left: ${left}; top: ${t.tenPct[now]}%`}></span>
       </div>
     </div>
@@ -89,14 +97,14 @@ const briefs = [
       <div class="band-text">
         <h2><a href="/ai/">A.I.</a></h2>
         <p class="figure" data-put="build">${(build.value / 1000).toFixed(1)}B</p>
-        <p>spent on private US data-center building in <span data-put="build-month">{build.label}</span></p>
+        <p>spent on <span class="wide">private US </span>data-center building in <span data-put="build-month">{build.label}</span></p>
       </div>
       <div class="plot plot-scrub">
         <div role="img" aria-label={`Monthly private US data-center construction: ${t.build.map((b) => `${b.label} $${(b.value / 1000).toFixed(1)} billion`).join(', ')}.`}>
           {t.bars.map((b, i) => <span class:list={['band-bar', { 'is-on': i === month }]} style={`left: ${b.left.toFixed(2)}%; width: ${b.width.toFixed(2)}%; height: ${b.height.toFixed(1)}%`}></span>)}
         </div>
-        {97 - t.gapLeft > 9 && <span class="plot-note" style={`left: calc(${t.gapLeft.toFixed(1)}% + 0.75rem); right: 4%; bottom: 1rem`}>Not published yet</span>}
-        <span class="plot-line" style={`left: ${left}`}></span>
+        {97 - t.gapLeft > 9 && <span class="plot-note wide" style={`left: calc(${t.gapLeft.toFixed(1)}% + 0.75rem); right: 4%; bottom: 1rem`}>Not published yet</span>}
+        <span class="plot-line" style={`transform: translateX(${left})`}></span>
       </div>
     </div>
 
@@ -113,8 +121,8 @@ const briefs = [
           <path class="spx" d={t.spxPath}></path>
           <path d={t.chipPath}></path>
         </svg>
-        <span class="plot-note" style={`top: calc(${(t.bearY / PLOT_H) * 100}% + 0.5rem)`}>{t.bear}% below the peak, a bear market</span>
-        <span class="plot-line" style={`left: ${left}`}></span>
+        <span class="plot-note" style={`top: calc(${(t.bearY / PLOT_H) * 100}% + 0.5rem)`}><span class="wide">{t.bear}% below the peak, a</span> bear market</span>
+        <span class="plot-line" style={`transform: translateX(${left})`}></span>
         <span class="plot-dot" style={`left: ${left}; top: ${t.chipPct[now]}%`}></span>
       </div>
     </div>
@@ -122,6 +130,7 @@ const briefs = [
     <div class="band band-scrub on-dark">
       <div class="band-text"><label for="week">Week to <span data-put="week">{t.weeks[now]}</span></label></div>
       <div class="band-range"><input class="scrub" id="week" type="range" min="0" max={now} step="1" value={now} aria-valuetext={t.weeks[now]} /></div>
+      <button type="button" class="play" data-play="Play the year" hidden><i aria-hidden="true"></i><span>Play the year</span></button>
     </div>
   </section>
 
