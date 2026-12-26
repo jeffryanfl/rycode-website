@@ -10,5 +10,5 @@
     lines.push(line);
     log.push(s.join('x') + ' | ' + lines.map(function (x) { return x.trim(); }).join(' / ') + ' | slider ends ' + Math.round(d.querySelector('.band-scrub').getBoundingClientRect().bottom) + ' of ' + s[1] + ' | page ' + d.documentElement.scrollWidth);
   }
-  document.getElementById('o').textContent = 'DONE\n' + log.join('\n');
+  var o = document.getElementById('o'); document.body.prepend(o); o.textContent = ''; log.forEach(function (l) { var x = document.createElement('p'); x.textContent = l; o.appendChild(x); });
 })();
