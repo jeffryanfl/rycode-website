@@ -646,7 +646,7 @@ const WATCH_PUBLISHERS: Record<string, { label: string; href: string; order: num
   },
   fiscaldata: {
     label: 'FiscalData',
-    href: 'https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/auctions',
+    href: 'https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/treasury-securities-auctions-data-updated',
     order: 2,
   },
   yahoo: {
