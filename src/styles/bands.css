@@ -367,3 +367,11 @@
   #site .ai-lab-table td[data-label] { display: block; position: relative; width: auto; min-width: 0; padding: 0.1rem 0 0.1rem 6rem; border: 0; }
   #site .ai-lab-table td[data-label]::before { content: attr(data-label); position: absolute; left: 0; color: var(--ink-2); }
 }
+
+/* Index pages: the chip blurb gets its own row on a phone, and lists clear the text above them */
+@media (max-width: 560px) {
+  #site .hw-chip { grid-template-areas: "art head" "art summary" "art figures"; }
+  #site .hw-chip-summary { grid-area: summary; margin: 0 0 0.5rem; padding: 0; font-size: 1rem; text-align: left; }
+}
+#site .paper-main nav[aria-label='Contents'] { margin: 2rem 0 0; }
+#site .concept-map .chart-caption { margin-bottom: 1rem; }
