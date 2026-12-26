@@ -163,9 +163,12 @@ const shortDate = (date: string) => date.split(' ').slice(0, 2).join(' ');
   @media (max-width: 700px) {
     .mc-wide { display: none; }
     .mc-search, .mc-search input { width: 100%; }
-    .mc-table { font-size: 0.9rem; }
-    .mc-table th, .mc-table td { padding: 0.55rem 0.4rem; }
-    .mc-table td:nth-child(6) { width: 4.2rem; white-space: normal; }
-    .mc-table td:last-child, .mc-table th:nth-child(6), .mc-table td:nth-child(6) { padding-right: 0; }
+    /* Fixed columns, so the table is always exactly as wide as the screen allows. */
+    .mc-table { table-layout: fixed; font-size: 0.9rem; }
+    .mc-table th, .mc-table td { padding: 0.55rem 0 0.55rem 0.35rem; white-space: normal; overflow-wrap: break-word; }
+    .mc-table thead th { vertical-align: bottom; }
+    .mc-table th:first-child { width: 33%; }
+    .mc-table th:nth-child(2) { width: 16%; }
+    .mc-table th:nth-child(6) { width: 21%; }
   }
 </style>

@@ -41,14 +41,14 @@ const sorted = [...rows].sort((a, b) => (b.cells[0]?.num ?? -1) - (a.cells[0]?.n
               <th scope="row" class="abb-model" data-v={row.model}>{row.href ? <a href={row.href}>{row.model}</a> : row.model}</th>
               {row.cells.map((cell, ci) => (
                 cell ? (
-                  <td data-v={cell.num ?? ''} style={cell.shade !== null ? `--s:${(0.08 + cell.shade * 0.5).toFixed(3)}` : undefined} class={cell.shade !== null ? 'abb-h' : 'abb-u'}>
+                  <td data-label={columns[ci].label} data-v={cell.num ?? ''} style={cell.shade !== null ? `--s:${(0.08 + cell.shade * 0.5).toFixed(3)}` : undefined} class={cell.shade !== null ? 'abb-h' : 'abb-u'}>
                     {ci === 0 && cell.num !== null && <span class="abb-bar" style={`width:${(cell.num / aaMax) * 100}%`} aria-hidden="true"></span>}
                     <span class="abb-v">{safeHref(cell.source) ? <a href={safeHref(cell.source)!} target="_blank" rel="noopener noreferrer">{cell.value}</a> : cell.value}</span>
                     {cell.notes.map((n) => <sup><a href={`#abb-n${n}`}>{n}</a></sup>)}
                     <span class="abb-tag">{cell.tag}{cell.effort ? ` · ${cell.effort}` : ''}</span>
                   </td>
                 ) : (
-                  <td data-v="" class="abb-e" aria-label="Not reported at this version">-</td>
+                  <td data-label={columns[ci].label} data-v="" class="abb-e" aria-label="Not reported at this version">-</td>
                 )
               ))}
             </tr>
@@ -134,22 +134,25 @@ const sorted = [...rows].sort((a, b) => (b.cells[0]?.num ?? -1) - (a.cells[0]?.n
   .abb-defs div { display: flex; gap: 0.35rem; }
   .abb-defs dt { font-weight: 600; white-space: nowrap; }
   .abb-defs dd { margin: 0; }
-  @media (max-width: 640px) {
-    .abb { min-width: 0; font-size: 0.9rem; }
-    .abb th, .abb td { padding: 0.35rem 0.3rem; }
-    .abb thead th { min-width: 4.2rem; font-size: 0.9rem; }
-    .abb .abb-model {
-      position: sticky;
-      left: 0;
-      z-index: 2;
-      background: var(--bg, var(--chart-bg));
-      box-shadow: 1px 0 0 rgba(11, 38, 33, 0.12);
-      min-width: 0;
-      max-width: 6.6rem;
-      white-space: normal;
-    }
-    .abb td:first-of-type { min-width: 4.4rem; }
-    .abb-bar { height: 2px; left: 0.3rem; max-width: calc(100% - 0.6rem); }
-    .abb-tag { font-size: 0.9rem; }
+  /* Phones: one block per model, every test in it, so nothing scrolls sideways. */
+  @media (max-width: 720px) {
+    .abb-wrap { overflow: visible; }
+    .abb, .abb thead, .abb tbody { display: block; min-width: 0; }
+    .abb thead tr { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; }
+    .abb thead tr::before { content: 'Sort by'; font-size: 0.9rem; color: var(--ink-3); }
+    .abb thead th, .abb thead .abb-model { position: static; min-width: 0; padding: 0; border: 0; box-shadow: none; background: none; font-weight: 500; white-space: nowrap; }
+    .abb thead button { min-height: 36px; line-height: 36px; text-decoration: underline; text-underline-offset: 0.2em; }
+    .abb thead th[aria-sort] button { font-weight: 700; text-decoration: none; }
+    .abb-ext { display: none; }
+    .abb tbody tr { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2px; margin-top: 1.25rem; }
+    .abb tbody th.abb-model { grid-column: 1 / -1; position: static; min-width: 0; max-width: none; padding: 0 0 0.35rem; border: 0; box-shadow: none; background: none; font-size: 1.15rem; font-weight: 640; }
+    .abb tbody td, .abb tbody td:first-of-type { position: relative; min-width: 0; padding: 0.45rem 0.5rem; border: 0; text-align: left; white-space: normal; overflow-wrap: break-word; }
+    .abb tbody td:not(.abb-h) { background: var(--surface, #fff); }
+    .abb tbody td::before { content: attr(data-label); display: block; margin-bottom: 0.2rem; font-size: 0.85rem; line-height: 1.2; font-weight: 400; color: var(--ink-2); }
+    .abb-v { font-size: 1.1rem; }
+    .abb-tag { margin: 0; font-size: 0.85rem; }
+    .abb-bar { display: none; }
+    .abb-defs { grid-template-columns: minmax(0, 1fr); }
+    .abb-defs dt { white-space: normal; }
   }
 </style>
