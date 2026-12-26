@@ -12,6 +12,8 @@ import Layout from '../../layouts/Layout.astro';
 import BriefNow from '../../components/BriefNow.astro';
 import RiskWatch from '../../components/RiskWatch.astro';
 import { oilBriefNow } from '../../lib/briefs';
+import { nextFomcLine } from '../../lib/fomc-text';
+import fomc from '../../data/fomc-meetings.json';
 import '../../styles/risk.css';
 
 const title = 'Oil and the $100 line';
@@ -19,16 +21,21 @@ const subhead = 'This brief tracks WTI crude against the $100 line it settled ab
 
 const brief = oilBriefNow();
 
+// en-CA prints YYYY-MM-DD.
+const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+
 const watchItems = [
   ...brief.watch,
-  '27 to 28 Oct 2026: the next FOMC meeting.',
-  "PCE inflation reports, set against the Fed's 3.7% median forecast for 2026.",
+  nextFomcLine(today, fomc.meetings),
+  "PCE inflation reports, set against the Fed's December median forecasts of 3.7% for 2026 and 2.4% for 2027.",
 ];
 
 const sources = [
   { text: 'Federal Reserve, FOMC statement, 16 Sep 2026', href: 'https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm' },
-  { text: 'Federal Reserve, Summary of Economic Projections, 16 Sep 2026', href: 'https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm' },
   { text: 'Reuters, oil prices on 16 Sep 2026', href: 'https://www.reuters.com/business/energy/oil-falls-us-crude-inventories-rise-despite-saudi-supply-concerns-2026-09-16/' },
+  { text: 'Federal Reserve, FOMC statement, 28 Oct 2026', href: 'https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm' },
+  { text: 'Federal Reserve, FOMC statement, 9 Dec 2026', href: 'https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm' },
+  { text: 'Federal Reserve, Summary of Economic Projections, 9 Dec 2026', href: 'https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm' },
   { text: 'Yahoo Finance, WTI crude futures (CL=F) price history', href: 'https://finance.yahoo.com/quote/CL=F/history/' },
   { text: 'U.S. Treasury, Daily Treasury Par Yield Curve Rates', href: 'https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026' },
   { text: 'Federal Reserve, FOMC meeting calendar', href: 'https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm' },
@@ -53,7 +60,7 @@ const sources = [
         <h2>Backstory</h2>
         <p>The first line is $100 a barrel for West Texas Intermediate (WTI), the main US crude benchmark. The second is 5% for the 10-year Treasury yield, the rate the government pays to borrow for ten years. Oil that high keeps energy feeding inflation, which works against the Fed's goal of getting inflation back to 2%. A high 10-year yield makes future company profits worth less today, which weighs on stock prices.</p>
         <p>The $100 line dates to 16 Sep 2026. That day the Federal Open Market Committee (FOMC), the Fed body that sets short-term interest rates, raised its target for the federal funds rate, the overnight rate banks charge each other, by a quarter point to 3.75% to 4.00%. The vote was 12 to 0. It was Kevin Warsh's first rate increase as Fed Chair. Brent, the main world crude benchmark, and WTI both settled above $100 a barrel on the day of the hike even after falling, according to Reuters.</p>
-        <p>The statement said inflation remains elevated and gave no schedule for future moves. The Fed's projections put the median year-end funds rate at 4.1%, above the new range's midpoint of 3.875%. The median forecast for 2026 PCE inflation, the Fed's preferred price gauge, rose to 3.7% from 3.6% in June.</p>
+        <p>On 28 Oct 2026 the Fed held that range by a vote of 10 to 2. Both dissenters, Lisa Cook and Beth Hammack, preferred a quarter-point increase. On 9 Dec 2026 it raised the range by a quarter point to 4.00% to 4.25%, by a vote of 12 to 0, and said inflation remains elevated. The Fed's December projections put the median funds rate at 4.6% at the end of 2027, up from 4.1% in September's projections and above the 4.125% midpoint of the December range. The median forecast for 2026 PCE inflation, the Fed's preferred price gauge, stayed at 3.7%, and the one for 2027 rose to 2.4% from 2.3%.</p>
       </section>
 
       <section class="risk-digest-section" id="where-we-stand">
