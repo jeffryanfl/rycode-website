@@ -375,3 +375,7 @@
 #site .concept-map .chart-caption { margin-bottom: 1rem; }
 #site .paper-main > .paper-section { margin-top: 3rem; padding-top: 0; border-top: 0; }
 #site .paper-main > .paper-section:first-child { margin-top: 0; }
+@media (max-width: 720px) {
+  .top-nav { flex-wrap: wrap; }
+  #site .ai-bench-plate { padding: 0; border: 0; background: none; }
+}
