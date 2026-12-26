@@ -1,0 +1,46 @@
+/* /risk/quantum-computers-and-encryption/ only. Rules hang off #site .quantum. */
+
+#site .quantum .risk-digest-section h3 { margin: 2rem 0 0.6rem; font-size: 1.3rem; font-weight: 620; line-height: 1.2; letter-spacing: -0.015em; color: var(--ink); }
+#site .quantum .risk-watch { margin-bottom: 1.35rem; }
+#site .quantum .risk-digest-sources > p { font-size: 1.06rem; }
+
+/* The gap chart */
+#site .q-gap { margin: 1.75rem 0; padding: 1.4rem 1.5rem 1.5rem; background: var(--orange-soft); color: var(--orange-ink); }
+#site .quantum .q-gap h3 { margin: 0 0 1.25rem; color: inherit; }
+.q-bars { display: grid; gap: 1.1rem; }
+#site .q-bar p { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; margin: 0 0 0.35rem; font-size: 1rem; line-height: 1.35; }
+.q-bar b { font-weight: 550; }
+.q-bar span { font-weight: 640; font-variant-numeric: tabular-nums; }
+.q-track { height: 1.5rem; background: repeating-linear-gradient(to right, rgba(28, 10, 2, 0.35) 0 1px, transparent 1px calc(100% / 9)), #fff; }
+.q-track i { display: block; height: 100%; background: var(--orange-ink); }
+.q-bar-need .q-track i { background: var(--orange); }
+#site .q-gap figcaption { margin: 1.1rem 0 0; font-size: 1rem; line-height: 1.4; }
+
+/* Tables: rows become blocks on a phone, so nothing scrolls sideways */
+.q-table-wrap { margin: 1.5rem 0; }
+#site .q-table { width: 100%; border-collapse: collapse; font-size: 1rem; line-height: 1.35; font-variant-numeric: tabular-nums; }
+.q-table caption { margin-bottom: 0.75rem; text-align: left; font-weight: 620; }
+#site .q-table th, #site .q-table td { padding: 0.7rem 0.9rem 0.7rem 0; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; color: var(--ink); }
+.q-table thead th { font-weight: 550; }
+.q-table tbody th { font-weight: 600; }
+.q-table th a { display: block; font-weight: 400; }
+#site .q-table .q-group th { padding: 1.25rem 0 0.5rem; border-bottom: 2px solid var(--ink); font-size: 1.15rem; font-weight: 640; }
+
+@media (max-width: 720px) {
+  .q-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .q-table, .q-table caption, .q-table tbody, .q-table tr, .q-table th, .q-table td { display: block; }
+  .q-table tr:not(.q-group) { padding: 0.9rem 0; border-bottom: 1px solid var(--border); }
+  #site .q-table tr:not(.q-group) th, #site .q-table td { padding: 0; border: 0; }
+  #site .q-table tr:not(.q-group) th { margin-bottom: 0.5rem; font-size: 1.1rem; }
+  #site .q-table td { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 0.75rem; padding: 0.2rem 0; }
+  .q-table td::before { content: attr(data-label); color: var(--ink-2); }
+}
+
+/* Steps and the worked sum */
+#site .q-steps { display: grid; gap: 0.8rem; margin: 0 0 1.75rem; padding-left: 1.4rem; }
+#site .q-sum { margin: 1.75rem 0; padding: 1.4rem 1.5rem 1.5rem; background: var(--orange-ink); color: #fff; }
+#site .quantum .q-sum h3 { margin: 0; color: inherit; }
+#site .q-sum p { margin: 0.6rem 0 1rem; font-size: 1.06rem; line-height: 1.45; }
+.q-sum dl { margin: 0; }
+.q-sum dl > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem; padding: 0.65rem 0; border-top: 1px solid rgba(255, 255, 255, 0.35); }
+.q-sum dd { margin: 0; font-weight: 640; }

@@ -1343,6 +1343,23 @@
     "minutes": 3
   },
   {
+    "href": "/risk/quantum-computers-and-encryption/",
+    "title": "Can a quantum computer break encryption?",
+    "description": "Not today. No machine is close, but replacing the encryption at risk takes years, so that work has already started.",
+    "date": "2026-12-26",
+    "section": "risk",
+    "series": "risk",
+    "crumbs": [
+      {
+        "href": "/risk/",
+        "label": "Risk"
+      }
+    ],
+    "file": "src/pages/risk/quantum-computers-and-encryption.astro",
+    "slug": "risk-quantum-computers-and-encryption",
+    "minutes": 12
+  },
+  {
     "href": "/risk/oil-and-the-100-line/",
     "title": "Oil and the $100 line",
     "description": "This brief tracks WTI crude against the $100 line it settled above on the day of the Fed's first rate hike, and the 10-year Treasury yield against 5%.",
