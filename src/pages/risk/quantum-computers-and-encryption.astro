@@ -16,7 +16,7 @@ const subhead = 'Not today. No machine is close, but replacing the encryption at
 const NEED = 2.5e8;
 const scores = [
   { name: 'Best score with error-corrected qubits', value: 40, note: 'Quantinuum Helios' },
-  { name: 'Best score of any kind', value: 1504, note: 'Quantinuum Helios, bare qubits' },
+  { name: 'Best standard score on any machine tested', value: 1504, note: 'Quantinuum Helios, bare qubits' },
   { name: 'Needed for one RSA-2048 key in 5 days', value: NEED, note: 'No machine' },
 ];
 const STEPS = 9;
@@ -137,9 +137,9 @@ const sources = [
 
     <aside class="brief-now" aria-label="The three numbers that matter">
       <div>
-        <h2>How far short machines are</h2>
+        <h2>How far short the machines fall</h2>
         <p class="figure">{short.toLocaleString('en-US')}x</p>
-        <p>The gap between the best score on Quantinuum, Google and IBM machines and the score one RSA-2048 key would take, in a Sandia-led test.</p>
+        <p>The gap between the best standard score on Quantinuum, Google and IBM machines and the score one RSA-2048 key would take, in a Sandia-led test.</p>
         <p>Sep 2026</p>
       </div>
       <div>
@@ -192,6 +192,8 @@ const sources = [
           </div>
           <figcaption>Each mark is ten times the one before it, so a small step in length is a big step in ability.</figcaption>
         </figure>
+
+        <p>Throwing out runs with a detected fault lifts the best score to 1,824. Cleaning up errors afterward could take it to an estimated 20,000 or so, at a far slower pace. Even that is more than 10,000 times short.</p>
 
         <p>If the past pace of improvement simply continued, the same paper says, machines would reach jobs like this between 2050 and 2070. Makers are betting that error correction speeds that up.</p>
 

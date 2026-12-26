@@ -141,7 +141,7 @@ const briefs = [
       <h2 class="h-big" id="briefs">Short briefs</h2>
       <p>One question each: how it started, where the numbers are, and what to watch.</p>
     </div>
-    <ul class="tiles">
+    <ul class="tiles home-briefs">
       {briefs.map((b) => <li><a class={`tile tile-${b.kind}`} href={b.href}><b>{b.title}</b><span>{b.dek}</span></a></li>)}
     </ul>
   </section>

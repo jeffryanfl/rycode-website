@@ -123,3 +123,7 @@
   .home-about h2, .home-about div { flex-basis: 100%; }
   .home-about div { font-size: 1.15rem; }
 }
+
+/* Seven briefs: the lead one takes a full row (half a row when four fit) so no tile is left alone. */
+.home-briefs > li:first-child { grid-column: 1 / -1; }
+@media (min-width: 1700px) { .home-briefs > li:first-child { grid-column: span 2; } }
