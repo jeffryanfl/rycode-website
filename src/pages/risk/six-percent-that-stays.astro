@@ -1,6 +1,6 @@
 ---
 /**
- * Brief behind "The 30-year yield holds near 6%" row on /risk/. Backstory is
+ * Brief behind "If the 30-year yield holds near 6%" row on /risk/. Backstory is
  * dated text. Where we stand and the levels in What we're watching are built
  * from the row's feeds at build time (src/lib/briefs.ts), so they move with
  * every feed push. The long essay that lived here is in docs/archive/pages/risk/.
@@ -11,8 +11,8 @@ import RiskWatch from '../../components/RiskWatch.astro';
 import { thirtyYearBriefNow } from '../../lib/briefs';
 import '../../styles/risk.css';
 
-const title = 'The 30-year yield holds near 6%';
-const subhead = 'If the 30-year Treasury yield reaches 6% and stays there, new long-term government debt and mortgages cost more.';
+const title = 'If the 30-year yield holds near 6%';
+const subhead = 'New long-term government debt and mortgages would cost more if the 30-year Treasury yield reached 6% and stayed there.';
 
 const brief = thirtyYearBriefNow();
 
@@ -25,6 +25,7 @@ const watchItems = [
 
 const sources = [
   { text: 'U.S. Government Accountability Office, Treasury refinancing of maturing securities in fiscal year 2026', href: 'https://www.gao.gov/products/gao-26-107529' },
+  { text: 'U.S. Treasury, Monthly Statement of the Public Debt, 30 Sep 2025 (PDF)', href: 'https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202509.pdf' },
   { text: 'U.S. Treasury, Daily Treasury Par Yield Curve Rates', href: 'https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026' },
   { text: 'U.S. Treasury, press release on long-end liquidity support buybacks', href: 'https://home.treasury.gov/news/press-releases/sb0607' },
   { text: 'U.S. Treasury, tentative buyback schedule, November 2026 quarter (PDF)', href: 'https://home.treasury.gov/system/files/221/Tentative-Buyback-ScheduleQ42026.pdf' },
@@ -48,8 +49,8 @@ const sources = [
     <div class="risk-digest-main">
       <section class="risk-digest-section" id="backstory">
         <h2>Backstory</h2>
-        <p>The US government had to refinance about $9.7 trillion of maturing securities in fiscal year 2026, which ended on 30 Sep 2026, according to the Government Accountability Office. That means replacing old debt with new debt, not paying it down. Most of it was short-term bills that Treasury rolls over every week.</p>
-        <p>The 30-year Treasury yield is the interest rate the government pays to borrow for 30 years. In late August 2026 it was about 5.21% to 5.26%. That made for an expensive year, not a crash. The bad outcome this page tracks is the 30-year yield going to about 6% and staying there through at least one round of long-term borrowing. A single day at 6% that fades does not count. A 6% rate that lasts raises the cost of new long-term government debt and of mortgages.</p>
+        <p>The US government had to refinance about $9.7 trillion of maturing securities in fiscal year 2026, which ended on 30 Sep 2026, according to the Government Accountability Office. That means replacing old debt with new debt, not paying it down. Most of it was short-term Treasury bills. About $6.4 trillion of them were outstanding when that year began, and bills mature in a year or less.</p>
+        <p>The 30-year Treasury yield is the interest rate the government pays to borrow for 30 years. From 20 to 31 Aug 2026 it closed between 5.17% and 5.27%. That made for an expensive year, not a crash. The bad outcome this page tracks is the 30-year yield going to about 6% and staying there through at least one round of long-term borrowing. A single day at 6% that fades does not count. A 6% rate that lasts raises the cost of new long-term government debt and of mortgages.</p>
         <p>Related trouble can show up first. Demand at Treasury auctions can weaken while the 30-year is still between 5.3% and 5.6%, and the gap between mortgage rates and Treasury yields can widen so households feel 6% mortgage pain before the Treasury yield gets there. Treasury has also enlarged its buybacks, purchases of its own older bonds that help keep them easy to trade. In the 10-to-20-year and 20-to-30-year ranges, the maximum went from $2 billion to at least $4 billion per operation on 9 Sep 2026. The tentative schedule released with Treasury's 4 Nov 2026 refunding statement sets it at $6 billion per operation in both ranges, through 9 Feb 2027.</p>
       </section>
 

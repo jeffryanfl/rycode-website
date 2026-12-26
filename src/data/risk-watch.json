@@ -4,7 +4,7 @@
   "rows": [
     {
       "id": "thirty-year",
-      "risk": "The 30-year yield holds near 6%",
+      "risk": "If the 30-year yield holds near 6%",
       "brief": "/risk/six-percent-that-stays/",
       "tracker": "30-year Treasury yield",
       "trackerHref": "/economics/#econ-rail-yields-title",
