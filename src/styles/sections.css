@@ -98,6 +98,14 @@
 .names a { display: flex; align-items: center; min-height: 44px; }
 .quiet { font-size: 1.06rem; color: var(--ink-3); }
 
+.map-phone { display: none; }
+
 @media (max-width: 720px) {
   .long { height: 260px; }
+  /* On a phone the whole chart fits, and only the models on the line keep a name. */
+  .map { min-width: 0; }
+  .map-dot:not(.is-best):not(.is-on) span { opacity: 0; }
+  .map-dot.is-best[data-side] span { inset: auto 28px auto auto; }
+  .map-dot.is-best[data-side='above'] span { inset: auto auto 28px 8px; }
+  .map-phone { display: inline; }
 }

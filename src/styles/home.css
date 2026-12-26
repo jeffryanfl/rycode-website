@@ -14,8 +14,8 @@
 #site .band-text h2 a { color: inherit; text-decoration: underline; text-underline-offset: 5px; }
 #site .band-text h2 a:hover { text-decoration-thickness: 3px; }
 .band-text .figure { margin: 0.9rem 0 0; }
-.band-text p { margin: 0.75rem 0 0; font-size: 1.12rem; }
-.band-text p + p { margin-top: 0.35rem; }
+.band-text p:not(.figure) { margin: 0.75rem 0 0; font-size: 1.12rem; }
+.band-text p + p:not(.figure) { margin-top: 0.35rem; }
 .band .plot { flex: 2.6 1 560px; min-height: 260px; }
 .band-key { display: inline-block; width: 22px; height: 3px; margin-right: 0.6rem; vertical-align: middle; background: #fff; }
 .band-risk .spx { stroke: #fff; }

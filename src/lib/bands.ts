@@ -126,7 +126,7 @@ export function tenYearHistory() {
   const linePassed = older.filter((p) => p.value >= TEN_YEAR_LINE).pop();
   const firstBack = recent.find((p) => p.value >= TEN_YEAR_LINE);
   const headline = yearHigh
-    ? `The last time ten-year money cost this much was ${yearHigh.date.slice(0, 4)}.`
+    ? `The last time ten-\u2060year money cost this much was ${yearHigh.date.slice(0, 4)}.`
     : `Ten-year money costs ${latest.value.toFixed(2)}%.`;
   const lead = `The 10-year Treasury yield, what the government pays to borrow for ten years, closed at ${latest.value.toFixed(2)}% on ${dateLabel(latest.date)}.${
     firstBack && linePassed ? ` It first got back to ${TEN_YEAR_LINE}% in ${monthName(firstBack.date)}, after staying below that since ${monthName(linePassed.date)}.` : ''

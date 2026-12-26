@@ -105,7 +105,7 @@
   background: var(--sec);
   color: var(--sec-ink);
   box-shadow: 0 0 0 100vmax var(--sec);
-  clip-path: inset(0 -100vmax);
+  clip-path: inset(0 -100vmax -1px); /* the extra pixel covers a hairline at fractional heights */
 }
 
 #site .article-top { padding: 1rem 0 0; }
