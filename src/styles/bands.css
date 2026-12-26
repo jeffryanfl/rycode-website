@@ -338,7 +338,7 @@
   #site .tile { min-height: 12.5rem; padding: 1.15rem; gap: 0.75rem; font-size: 1rem; }
   .tile b { font-size: 1.4rem; }
 
-  #site .econ-rail { grid-auto-columns: min(84vw, 340px); gap: 0 1rem; padding-top: 0; border: 0; }
+  #site .econ-rail { position: relative; grid-auto-columns: min(84vw, 340px); gap: 0 1rem; padding-top: 0; border: 0; }
   #site .econ-rail-card--multi, #site .econ-rail-card--multi .econ-rail-plots { display: contents; }
   #site .econ-rail-card h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 }

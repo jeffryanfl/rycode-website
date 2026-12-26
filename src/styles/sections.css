@@ -16,7 +16,7 @@
 .halves .plot { height: 240px; margin-top: auto; }
 .halves .ends { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 1.75rem; margin-top: 0.6rem; font-size: 1rem; }
 .halves .core { stroke: #2e8b73; }
-.halves .plot-note { left: 0; transform: translateY(-125%); }
+.halves .plot-note { left: 0; transform: translateY(20%); }
 .key { display: inline-block; width: 22px; height: 3px; margin-right: 0.5rem; vertical-align: middle; background: var(--key, var(--ink)); }
 .jobs-bar { position: absolute; background: #2e8b73; border-right: 2px solid #fff; }
 .jobs-bar.is-cut { background: var(--ink); }
@@ -157,7 +157,7 @@
   .depth-n { flex-basis: 1.4rem; }
   .depth b { font-size: 1.3rem; }
   .depth-dek { flex-basis: 100%; padding-left: 2.4rem; }
-  .map-scroll { margin-top: 1rem; }
+  .map-scroll { margin-top: 1rem; overflow: visible; }
   .map-pick { gap: 0.25rem 1.5rem; padding-block: 1rem; font-size: 1.06rem; }
   .map-pick strong { flex-basis: 100%; font-size: 1.5rem; }
 }
