@@ -5,9 +5,8 @@
 #site:has(.home) .top { box-sizing: border-box; height: var(--top); }
 
 .home { display: flex; flex-direction: column; min-height: calc(100vh - var(--top)); min-height: calc(100svh - var(--top)); }
-.home-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 3rem; padding: clamp(0.25rem, 1.6vh, 1.5rem) 0 clamp(0.75rem, 2.2vh, 1.75rem); }
+.home-head { padding: clamp(0.25rem, 1.6vh, 1.5rem) 0 clamp(0.75rem, 2.2vh, 1.75rem); }
 .home-head h1 { margin: 0; font-size: clamp(1.7rem, min(3.6vw, 6vh), 3.75rem); font-weight: 640; font-stretch: 112%; line-height: 1.02; letter-spacing: -0.035em; text-wrap: balance; }
-.home-head p { margin: 0; max-width: 46em; font-size: 1.12rem; line-height: 1.35; }
 
 /* The ticker: a ribbon of the three colors */
 .ticker { display: flex; flex: none; background: var(--ink); }
@@ -97,7 +96,7 @@
 @media (max-width: 720px) {
   #site:has(.home) { --top: 3.6rem; }
   .home-head { padding: 0.15rem 0 0.8rem; }
-  .home-head h1 { font-size: clamp(1.7rem, min(8vw, 5.4vh), 2.6rem); }
+  .home-head h1 { font-size: clamp(1.35rem, min(6.6vw, 5.4vh), 2.6rem); }
   .narrow { display: inline; }
   .ticker li, #site .ticker a { min-height: 40px; }
   .ticker li { padding: 0 1rem; font-size: 1rem; }
