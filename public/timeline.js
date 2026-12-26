@@ -130,7 +130,7 @@
       var s = -d.spx[i];
       put('chips', drop(c));
       put('chip-state', c >= d.bear ? 'in a bear market' : c >= d.correction ? 'in a correction' : c < 0.05 ? 'at their 52-week peak' : 'below their 52-week peak');
-      put('spx', s < 0.05 ? 'at its 52-week peak' : s.toFixed(1) + '% below its 52-week peak');
+      put('spx', s < 0.05 ? 'at' : s.toFixed(1) + '% below');
     }, [
       { el: root.querySelector('.band-economics .plot-dot'), pct: d.tenPct },
       { el: root.querySelector('.band-risk .plot-dot'), pct: d.chipPct },
