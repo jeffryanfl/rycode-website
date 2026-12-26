@@ -1,0 +1,45 @@
+---
+/**
+ * The live numbers behind one brief, beside its text. The row in
+ * src/data/risk-watch.json or economics-watch.json whose brief is this page
+ * names the readings, and every value comes from the feeds at build time.
+ */
+import { riskWatchChains, riskWatchRows, type WatchListName } from '../lib/risk-watch';
+
+interface Props {
+  href: string;
+  list?: WatchListName;
+}
+const { href, list = 'risk' } = Astro.props;
+const row = riskWatchRows(list).find((r) => r.brief === href);
+const chain = riskWatchChains(list).find((c) => c.brief === href);
+if (!row && !chain) throw new Error(`BRIEF: no ${list} watch row names ${href}`);
+
+/** Millions past a thousand read as billions, and a leading hyphen becomes a minus sign. */
+const tidy = (v: string) => {
+  const millions = Number(v.match(/^\$([\d,]+)M$/)?.[1].replaceAll(',', '') ?? 0);
+  return (millions >= 1000 ? `$${(millions / 1000).toFixed(1)}B` : v).replace(/^-/, '\u2212');
+};
+
+const cards = chain
+  ? chain.steps.map((s) => ({
+      name: s.step.replace(/^\d+ /, chain.group ? '' : 'Step $&').replace(/^Step (\d+) (.+)/, (_, n, t) => `Step ${n}, ${t.toLowerCase()}`),
+      value: s.peak ? `\u2212${s.peak.below.match(/[\d.]+%/)?.[0] ?? s.value}` : tidy(s.value),
+      what: s.peak ? `${s.tracker.split(',')[0]}, below its ${s.peak.dateLabel} peak` : s.tracker,
+      note: s.peak?.distance ?? s.compare?.text ?? s.levels[0]?.text,
+      date: `${s.dateLabel}${s.status ? `, ${s.status}` : ''}`,
+    }))
+  : [{ name: row!.tracker, value: row!.value, what: '', note: row!.riskLine?.distance, date: row!.dateLabel }];
+---
+
+<aside class="brief-now" aria-label="The numbers now">
+  {cards.map((c) => (
+    <div>
+      <h2>{c.name}</h2>
+      <p class="figure">{c.value}</p>
+      {c.what && <p>{c.what}</p>}
+      {c.note && <p>{c.note}</p>}
+      <p>{c.date}</p>
+    </div>
+  ))}
+</aside>

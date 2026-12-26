@@ -7,12 +7,13 @@
  * every feed push. The old digest is in docs/archive/pages/economics/.
  */
 import Layout from '../../layouts/Layout.astro';
+import BriefNow from '../../components/BriefNow.astro';
 import RiskWatch from '../../components/RiskWatch.astro';
 import { hiringBriefNow } from '../../lib/briefs';
 import '../../styles/economics.css';
 
 const title = 'Payrolls and the jobs mix';
-const subhead = 'Hiring people who do the work with AI, not only people who manage that work. The numbers below come from the /economics/ watch-list feed.';
+const subhead = 'Hiring people who do the work with AI, not only people who manage that work.';
 
 const brief = hiringBriefNow();
 
@@ -64,6 +65,8 @@ const sources = [
       <h1 class="econ-digest-title">{title}</h1>
       <p class="econ-digest-subhead">{subhead}</p>
     </header>
+
+    <BriefNow href="/economics/jobs-print-was-strong-mix-is-the-story/" list="economics" />
 
     <div class="econ-digest-main">
       <section class="econ-digest-section" id="backstory">

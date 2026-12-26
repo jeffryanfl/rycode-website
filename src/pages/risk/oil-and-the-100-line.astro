@@ -9,12 +9,13 @@
  * docs/archive/pages/economics/.
  */
 import Layout from '../../layouts/Layout.astro';
+import BriefNow from '../../components/BriefNow.astro';
 import RiskWatch from '../../components/RiskWatch.astro';
 import { oilBriefNow } from '../../lib/briefs';
 import '../../styles/risk.css';
 
 const title = 'Oil and the $100 line';
-const subhead = 'This brief tracks WTI crude against the $100 line it settled above on the day of the Fed\'s first rate hike, and the 10-year Treasury yield against 5%. The numbers below come from the /risk/ watch-list feed.';
+const subhead = 'This brief tracks WTI crude against the $100 line it settled above on the day of the Fed\'s first rate hike, and the 10-year Treasury yield against 5%.';
 
 const brief = oilBriefNow();
 
@@ -44,6 +45,8 @@ const sources = [
       <h1 class="risk-digest-title">{title}</h1>
       <p class="risk-digest-subhead">{subhead}</p>
     </header>
+
+    <BriefNow href="/risk/oil-and-the-100-line/" />
 
     <div class="risk-digest-main">
       <section class="risk-digest-section" id="backstory">
@@ -81,16 +84,3 @@ const sources = [
   </article>
 </Layout>
 
-<style>
-  .risk-brief .risk-digest-main {
-    max-width: 44rem;
-  }
-
-  .risk-brief .risk-brief-asof {
-    margin-top: -0.35rem;
-    font-family: var(--font-sans);
-    font-size: 0.9rem;
-    letter-spacing: 0;
-    color: var(--digest-faint, var(--ink-3));
-  }
-</style>

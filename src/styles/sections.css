@@ -109,3 +109,13 @@
   .map-dot.is-best[data-side='above'] span { inset: auto auto 28px 8px; }
   .map-phone { display: inline; }
 }
+
+/* Three steps side by side, and the sources line under a section page */
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 12px; margin: 2rem 0 0; padding: 0; list-style: none; }
+.steps li { padding: 1.5rem; background: #fff; }
+.steps h3 { margin: 0; font-size: 1.32rem; font-weight: 620; line-height: 1.25; }
+.steps p { margin: 0.6rem 0 0; line-height: 1.45; }
+.steps .figure { margin: 1rem 0 0; font-size: 3.25rem; line-height: 1; }
+#site .steps-more a, #site .sources a { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+#site .steps-more { margin: 1.5rem 0 0; font-size: 1.2rem; font-weight: 600; }
+.sources { font-size: 1.06rem; }

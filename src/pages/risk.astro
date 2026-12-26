@@ -2,10 +2,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import Layout from '../layouts/Layout.astro';
-import RiskWatchList from '../components/RiskWatchList.astro';
 import cardRecords from '../data/risk-cards.json';
 import { articles, formatDate, readingMinutes } from '../lib/site';
-import { dateLabel } from '../lib/risk-watch';
+import { dateLabel, riskWatchChains, riskWatchRows, watchListAsOf, watchListCaptionPublishers } from '../lib/risk-watch';
 import { assertRiskCards } from '../lib/risk-card-drift.mjs';
 import { chain, gauges, pastTitle } from '../lib/bands';
 import '../styles/risk.css';
@@ -48,6 +47,14 @@ const lines = gauges();
 const drop = (n) => `${n < 0.05 ? '' : '\u2212'}${n.toFixed(1)}%`;
 const grew = c.build.yearAgo;
 const asOf = dateLabel(c.asOf);
+
+/* Reasons and the debt chain come from src/data/risk-watch.json. */
+const rows = riskWatchRows();
+const WHY = { '30-year Treasury yield': 'thirty-year', 'Oil, WTI crude': 'wti' };
+const whyFor = (name) => rows.find((row) => row.id === WHY[name])?.why;
+const debt = riskWatchChains().find((row) => row.id === 'debt-refi');
+const sources = watchListCaptionPublishers('risk');
+const sourcesAsOf = watchListAsOf('risk');
 ---
 
 <Layout
@@ -107,7 +114,7 @@ const asOf = dateLabel(c.asOf);
     <div class="lines">
       {lines.map((l) => (
         <div class="line">
-          <div><h3>{l.name}</h3><p>{l.line}</p></div>
+          <div><h3>{l.name}</h3><p>{l.line}{whyFor(l.name) && `. ${whyFor(l.name)}`}</p></div>
           <div class="track" role="img" aria-label={`${l.name} is at ${l.value}, ${l.gap}.`}>
             <span class="track-bar"></span>
             <span class="track-past" style={`left: ${l.at}%`}></span>
@@ -120,6 +127,25 @@ const asOf = dateLabel(c.asOf);
     </div>
   </section>
 
+  {debt && (
+    <section class="block" aria-labelledby="debt">
+      <h2 class="h-big" id="debt">{debt.risk}</h2>
+      <p>{debt.why}</p>
+      <ol class="steps">
+        {debt.steps.map((s) => (
+          <li>
+            <h3>{s.title}</h3>
+            <p class="figure">{s.value}</p>
+            <p>{s.tracker}, {s.dateLabel}{s.status ? ` (${s.status})` : ''}</p>
+            {s.compare && <p>{s.compare.text}</p>}
+            <p>{s.why}</p>
+          </li>
+        ))}
+      </ol>
+      <p class="steps-more"><a href={debt.brief}>Read the {debt.risk.toLowerCase()} brief</a></p>
+    </section>
+  )}
+
   <section class="block" aria-labelledby="risk-briefs">
     <h2 class="h-big" id="risk-briefs">Risk briefs</h2>
     <ul class="tiles" style="--tile: 290px">
@@ -129,5 +155,5 @@ const asOf = dateLabel(c.asOf);
     </ul>
   </section>
 
-  <div class="block"><RiskWatchList /></div>
+  <p class="block sources">Sources: {sources.flatMap((s, i) => [i ? ', ' : '', <a href={s.href}>{s.label}</a>])}{sourcesAsOf && `. Latest reading ${dateLabel(sourcesAsOf)}.`}</p>
 </Layout>

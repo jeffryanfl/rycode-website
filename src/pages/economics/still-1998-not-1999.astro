@@ -8,12 +8,13 @@
  * docs/archive/pages/economics/.
  */
 import Layout from '../../layouts/Layout.astro';
+import BriefNow from '../../components/BriefNow.astro';
 import RiskWatch from '../../components/RiskWatch.astro';
 import { payingUpBriefNow } from '../../lib/briefs';
 import '../../styles/economics.css';
 
 const title = 'Paying up for the boom';
-const subhead = 'This boom already has revenue and profit. The open question is the price paid for those earnings. The numbers below come from the /economics/ watch-list feed.';
+const subhead = 'This boom already has revenue and profit. The open question is the price paid for those earnings.';
 
 const brief = payingUpBriefNow();
 
@@ -57,6 +58,8 @@ const sources = [
       <h1 class="econ-digest-title">{title}</h1>
       <p class="econ-digest-subhead">{subhead}</p>
     </header>
+
+    <BriefNow href="/economics/still-1998-not-1999/" list="economics" />
 
     <div class="econ-digest-main">
       <section class="econ-digest-section" id="backstory">

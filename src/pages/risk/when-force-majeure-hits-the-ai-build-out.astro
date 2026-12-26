@@ -7,12 +7,13 @@
  * docs/archive/pages/risk/.
  */
 import Layout from '../../layouts/Layout.astro';
+import BriefNow from '../../components/BriefNow.astro';
 import RiskWatch from '../../components/RiskWatch.astro';
 import { aiContagionBriefNow } from '../../lib/ai-contagion-brief';
 import '../../styles/risk.css';
 
 const title = 'AI build-out contagion';
-const subhead = 'A slip in AI campus building can travel to chip stocks and then to the whole market. The numbers below come from the /risk/ watch-list feed.';
+const subhead = 'A slip in AI campus building can travel to chip stocks and then to the whole market.';
 
 const brief = aiContagionBriefNow();
 
@@ -47,6 +48,8 @@ const sources = [
       <p class="risk-digest-subhead">{subhead}</p>
     </header>
 
+    <BriefNow href="/risk/when-force-majeure-hits-the-ai-build-out/" />
+
     <div class="risk-digest-main">
       <section class="risk-digest-section" id="backstory">
         <h2>Backstory</h2>
@@ -58,7 +61,7 @@ const sources = [
       <section class="risk-digest-section" id="where-we-stand">
         <h2>Where we stand</h2>
         <p class="risk-brief-asof">{brief.asOf}</p>
-        <p>The row tracks one chain. Build-outs get delayed, then the market reacts to the AI build getting harder, then the broad market drops because it leans so heavily on AI.</p>
+        <p>The numbers follow one chain. Build-outs get delayed, then the market reacts to the AI build getting harder, then the broad market drops because it leans so heavily on AI.</p>
         <p><strong>Step 1, Build.</strong> {brief.build}</p>
         <p><strong>Step 2, Chips.</strong> {brief.chips}</p>
         <p><strong>Step 3, Market.</strong> {brief.market}</p>
@@ -84,16 +87,3 @@ const sources = [
   </article>
 </Layout>
 
-<style>
-  .risk-brief .risk-digest-main {
-    max-width: 44rem;
-  }
-
-  .risk-brief .risk-brief-asof {
-    margin-top: -0.35rem;
-    font-family: var(--font-sans);
-    font-size: 0.9rem;
-    letter-spacing: 0;
-    color: var(--digest-faint, var(--ink-3));
-  }
-</style>

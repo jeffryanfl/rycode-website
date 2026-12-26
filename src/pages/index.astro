@@ -8,6 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import Layout from '../layouts/Layout.astro';
 import { PLOT_H, PLOT_W, timeline } from '../lib/bands';
+import { closingRows } from '../lib/closing';
 import { safeHref } from '../lib/safe-href';
 import '../styles/home.css';
 
@@ -43,7 +44,7 @@ const news = ((aiTape.lines ?? aiTape.ticker ?? []) as Line[])
   .filter((l) => l.text)
   .slice(0, 3);
 const macro = read('tape.json');
-const closing = ((macro.lines ?? []) as Line[]).filter((l) => l.text).slice(0, 3);
+const closing = closingRows((macro.lines ?? []) as Line[], macro.date);
 
 const data = JSON.stringify({
   weeks: t.weeks, ten: t.ten, chips: t.chips, spx: t.spx, month: t.month, build: t.build, buildBefore: t.buildBefore,
@@ -145,7 +146,10 @@ const briefs = [
       {closing.length > 0 && (
         <section class="home-tape" aria-labelledby="closing">
           <h2 class="h-mid" id="closing">Markets at the close{longDay(macro.date) && `, ${longDay(macro.date)}`}</h2>
-          <ul>{closing.map((l) => <li>{l.text}</li>)}</ul>
+          <table>
+            <thead class="visually-hidden"><tr><th scope="col">Market</th><th scope="col">Close</th><th scope="col">Change on the day</th></tr></thead>
+            <tbody>{closing.map((l) => <tr><th scope="row">{l.label}</th><td>{l.value}</td><td>{l.change}</td></tr>)}</tbody>
+          </table>
         </section>
       )}
     </div>

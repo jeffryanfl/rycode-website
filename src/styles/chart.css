@@ -36,7 +36,6 @@
   margin: 0;
   min-width: 0;
   border: 1px solid var(--border, var(--chart-frame));
-  border-radius: var(--radius-card, 14px);
   padding: var(--chart-pad);
   background: var(--surface, var(--chart-bg));
   box-shadow: var(--shadow-card, inset 0 1px 0 rgba(11, 38, 33, 0.06));
@@ -204,7 +203,6 @@
 .chart-spark-label {
   position: absolute;
   padding: 1px 3px;
-  border-radius: 3px;
   background: rgba(255, 255, 255, 0.92);
   font-family: var(--font-sans);
   font-size: 12px;
@@ -287,7 +285,6 @@
   flex: 0 0 auto;
   width: 12px;
   height: 2px;
-  border-radius: 1px;
 }
 
 .chart-caption {

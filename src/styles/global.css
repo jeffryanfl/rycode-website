@@ -104,7 +104,6 @@ ul {
 :focus-visible {
   outline: 2px solid var(--blue);
   outline-offset: 3px;
-  border-radius: 2px;
 }
 
 .skip-link {
@@ -114,7 +113,6 @@ ul {
   background: #f3f6f5;
   color: var(--ink-1);
   padding: 0.5rem 1rem;
-  border-radius: var(--radius-sm);
   z-index: 9999;
 }
 .skip-link:focus {
