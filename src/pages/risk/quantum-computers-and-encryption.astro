@@ -1,0 +1,353 @@
+---
+/**
+ * Dated explainer, not a watch-list brief: no feed sits behind it. Every figure
+ * links to its source. The energy table is worked out below from published
+ * inputs, so change an input here and the page follows.
+ */
+import Layout from '../../layouts/Layout.astro';
+import { KWH_PER_HOME_YEAR_DEFAULT as KWH_HOME } from '../../lib/homes-math.mjs';
+import '../../styles/risk.css';
+import '../../styles/quantum.css';
+
+const title = 'Can a quantum computer break encryption?';
+const subhead = 'Not today. No machine is close, but replacing the encryption at risk takes years, so that work has already started.';
+
+/* ---------- The gap: benchmark scores (Proctor et al., Sep 2026) ---------- */
+const NEED = 2.5e8;
+const scores = [
+  { name: 'Best score with error-corrected qubits', value: 40, note: 'Quantinuum Helios' },
+  { name: 'Best score of any kind', value: 1504, note: 'Quantinuum Helios, bare qubits' },
+  { name: 'Needed for one RSA-2048 key in 5 days', value: NEED, note: 'No machine' },
+];
+const STEPS = 9;
+const width = (v: number) => ((Math.log10(v) / STEPS) * 100).toFixed(1);
+const short = Math.round(NEED / 1504 / 1000) * 1000;
+
+/* ---------- Energy: power in megawatts times hours ---------- */
+const RAND_W = 6.25; // watts per qubit, RAND 2023, from today's superconducting machines
+const PRICE = 71.9; // dollars per MWh, the 2022 US industrial price RAND used
+const two = (n: number) => Number(n.toPrecision(2)).toLocaleString('en-US');
+const span = (a: number, b: number) => (two(a) === two(b) ? two(a) : `${two(a)} to ${two(b)}`);
+const homes = (lo: number, hi = lo) => {
+  const [a, b] = [lo, hi].map((mwh) => (mwh * 1000) / KWH_HOME);
+  if (b < 0.5) return `One home for ${span(a * 365, b * 365)} days`;
+  if (b < 1.5) return 'One home for a year';
+  const n = (v: number) => (v < 10 ? v.toFixed(1) : two(v));
+  return `${n(a) === n(b) ? n(a) : `${n(a)} to ${n(b)}`} homes for a year`;
+};
+const run = (qubits: number, wLo: number, wHi: number, hours: number) => {
+  const mw = [wLo, wHi].map((w) => (qubits * w) / 1e6);
+  const mwh = mw.map((m) => m * hours);
+  const kw = mw.map((m) => m * 1000);
+  return { mw: mw[1] < 1 ? `${span(kw[0], kw[1])} kW` : `${span(mw[0], mw[1])} MW`, mwh: `${span(mwh[0], mwh[1])} MWh`, homes: homes(mwh[0], mwh[1]), raw: mwh };
+};
+const rsaSuper = run(897864, RAND_W, RAND_W, 4.96 * 24);
+const energy = [
+  { key: 'RSA-2048', machine: 'Superconducting', time: '5 days', ...rsaSuper },
+  { key: 'RSA-2048', machine: 'Cat qubits', time: '3 days', ...run(22593, RAND_W, RAND_W, 3.14 * 24) },
+  { key: 'RSA-2048', machine: 'Neutral atoms', time: '97 days', ...run(102000, 1, 4, 97 * 24) },
+  { key: '256-bit curve', machine: 'Superconducting', time: '23 minutes', ...run(500000, RAND_W, RAND_W, 23 / 60) },
+  { key: '256-bit curve', machine: 'Cat qubits', time: '1 hour', ...run(29588, RAND_W, RAND_W, 61.8 / 60) },
+  { key: '256-bit curve', machine: 'Neutral atoms', time: '10 days', ...run(26000, 1, 4, 240) },
+];
+const rsaHomes = two((rsaSuper.raw[0] * 1000) / KWH_HOME);
+const rsaMw = (897864 * RAND_W) / 1e6;
+const rsaCost = two(rsaSuper.raw[0] * PRICE);
+const drawHomes = two((rsaMw * 1000 * 8760) / KWH_HOME);
+const rsaPerYear = Math.floor(365 / 4.96);
+
+/* Ordinary computers, if every step cost only one Bitcoin hash (13.5 trillionths of a joule) */
+const classicalMwh = (bits: number) => (2 ** bits * 13.5e-12) / 3.6e9;
+const worldYears = two(classicalMwh(112) / 31779e6);
+
+const estimates = [
+  { key: 'RSA-2048', machine: 'Superconducting', who: 'Gidney, May 2025', href: 'https://arxiv.org/abs/2505.15917', qubits: 'Under 1 million', time: '5 days', assumes: 'Errors of 1 in 1,000 across a flat grid of qubits' },
+  { key: 'RSA-2048', machine: 'Superconducting, long links', who: 'Iceberg Quantum, Feb 2026', href: 'https://arxiv.org/abs/2602.11457', qubits: 'Under 100,000', time: 'About a month', assumes: 'Wiring between distant qubits' },
+  { key: 'RSA-2048', machine: 'Cat qubits', who: 'Alice & Bob, Oct 2026', href: 'https://arxiv.org/abs/2610.37839', qubits: '22,593', time: '3 days', assumes: 'One type of error happens about once a century per qubit' },
+  { key: 'RSA-2048', machine: 'Neutral atoms', who: 'Oratomic and Caltech, Mar 2026', href: 'https://arxiv.org/abs/2603.28627', qubits: 'About 102,000', time: '97 days', assumes: 'Error checks every thousandth of a second' },
+  { key: '256-bit curve', machine: 'Superconducting', who: 'Google, Mar 2026', href: 'https://arxiv.org/abs/2603.28846', qubits: 'Under 500,000', time: '18 to 23 minutes', assumes: 'Errors of 1 in 1,000 across a flat grid of qubits' },
+  { key: '256-bit curve', machine: 'Cat qubits', who: 'Alice & Bob, Oct 2026', href: 'https://arxiv.org/abs/2610.37839', qubits: '29,588 at most', time: '1 hour', assumes: 'One type of error happens about once a century per qubit' },
+  { key: '256-bit curve', machine: 'Neutral atoms', who: 'Oratomic and Caltech, Mar 2026', href: 'https://arxiv.org/abs/2603.28627', qubits: 'About 26,000', time: '10 days', assumes: 'Error checks every thousandth of a second' },
+  { key: '256-bit curve', machine: 'Trapped ions', who: 'IonQ, Sep 2026', href: 'https://arxiv.org/abs/2609.05625', qubits: '19,397', time: '26 days a try', assumes: 'Errors of 1 in 10,000, and 63% odds that a try works' },
+];
+
+const sources = [
+  { text: 'NSA, advice to move to post-quantum cryptography (2 Dec 2026)', href: 'https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/' },
+  { text: 'White House cyber office, NSA and CISA, joint statement (2 Dec 2026)', href: 'https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/' },
+  { text: 'Anthropic and OpenAI, joint statement on cryptography (5 Dec 2026)', href: 'https://www.anthropic.com/news/joint-statement-cryptography' },
+  { text: "Cryptography Incident Review Group, assessment of Anthropic's lattice findings (30 Nov 2026)", href: 'https://cirg.org/statements/1/' },
+  { text: 'Cloudflare, why post-quantum cryptography is still safe (1 Dec 2026)', href: 'https://blog.cloudflare.com/pq-is-still-safe/' },
+  { text: 'Scott Aaronson, on the lattice result (30 Nov 2026)', href: 'https://scottaaronson.blog/?p=10405' },
+  { text: 'Filippo Valsorda, what to make of the NSA advisory (2 Dec 2026)', href: 'https://words.filippo.io/nsa-advisory/' },
+  { text: 'Mozilla, post-quantum transition (3 Dec 2026)', href: 'https://blog.mozilla.org/en/mozilla/post-quantum-transition/' },
+  { text: 'Marin Ivezic, what is confirmed and what is rumor about P-256 (5 Dec 2026)', href: 'https://postquantum.com/post-quantum/is-p256-broken/' },
+  { text: 'The Record, UK agency confirms the discovery (3 Dec 2026)', href: 'https://therecord.media/uk-cryptography-cyber-encryption' },
+  { text: 'TechCrunch, on the AI labs, the NSA and encryption (22 Dec 2026)', href: 'https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war' },
+  { text: 'Google Chrome, certificate change (3 Dec 2026)', href: 'https://blog.google/security/keeping-https-connections-safe-in-chrome/' },
+  { text: 'New York Department of Financial Services, industry letter (3 Dec 2026)', href: 'https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-transitioning-to-post-quantum-cryptography' },
+  { text: 'NIST, statement on recent research (3 Dec 2026)', href: 'https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security' },
+  { text: 'NIST IR 8547, Transition to Post-Quantum Cryptography Standards (Oct 2026, PDF)', href: 'https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf' },
+  { text: 'Executive Order 14412 (Jun 2026)', href: 'https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks' },
+  { text: 'UK National Cyber Security Centre, statement on recent research (1 Dec 2026)', href: 'https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research' },
+  { text: 'UK National Cyber Security Centre, migration timelines', href: 'https://www.ncsc.gov.uk/guidance/pqc-migration-timelines' },
+  { text: 'Proctor and others, Benchmarking the computational power of quantum computers (Sep 2026)', href: 'https://arxiv.org/abs/2609.12146' },
+  { text: 'Google Quantum AI, error correction below the surface code threshold (Aug 2024; Nature, Dec 2024)', href: 'https://arxiv.org/abs/2408.13687' },
+  { text: 'Quantinuum, 94 logical qubits on Helios (Feb 2026)', href: 'https://arxiv.org/abs/2602.22211' },
+  { text: 'Harvard, MIT and QuEra, fault-tolerant neutral-atom architecture (Jun 2025; Nature, Nov 2025)', href: 'https://arxiv.org/abs/2506.20661' },
+  { text: 'IBM, path to Starling (2026)', href: 'https://research.ibm.com/blog/path-to-starling' },
+  { text: 'QuEra, Libra (2026)', href: 'https://www.quera.com/libra' },
+  { text: 'IonQ, roadmap (checked Dec 2026)', href: 'https://www.ionq.com/roadmap' },
+  { text: 'Qubit Rank, maker roadmaps, promised and delivered (Dec 2026)', href: 'https://qubitrank.com/roadmaps/' },
+  { text: 'Gidney, factoring RSA-2048 with less than a million noisy qubits (May 2025)', href: 'https://arxiv.org/abs/2505.15917' },
+  { text: 'Gidney and Ekerå, factoring RSA-2048 with 20 million noisy qubits (May 2019)', href: 'https://arxiv.org/abs/1905.09749' },
+  { text: 'Iceberg Quantum, Pinnacle architecture (Feb 2026)', href: 'https://arxiv.org/abs/2602.11457' },
+  { text: 'Google and others, resource estimates for the secp256k1 curve (Mar 2026)', href: 'https://arxiv.org/abs/2603.28846' },
+  { text: "Oratomic and Caltech, Shor's algorithm with neutral atoms (Mar 2026)", href: 'https://arxiv.org/abs/2603.28627' },
+  { text: 'IonQ, 256-bit curves in 26 days (Sep 2026)', href: 'https://arxiv.org/abs/2609.05625' },
+  { text: "Alice & Bob, Shor's algorithm on cat qubits (Oct 2026)", href: 'https://arxiv.org/abs/2610.37839' },
+  { text: 'Marin Ivezic, on the Alice & Bob paper (Oct 2026)', href: 'https://postquantum.com/security-pqc/alice-bob-rsa-2048-cat-qubits/' },
+  { text: 'Filippo Valsorda, quantum computers are not a threat to 128-bit symmetric keys (Apr 2026)', href: 'https://words.filippo.io/128-bits/' },
+  { text: 'RAND, energy requirements of a code-breaking quantum computer (Apr 2023)', href: 'https://arxiv.org/abs/2304.14344' },
+  { text: 'Pasqal, energy use of neutral-atom machines (Oct 2023)', href: 'https://www.pasqal.com/blog/quantum-computing-rethinking-energy-consumption/' },
+  { text: 'US Energy Information Administration, electricity used by an American home (2022 data)', href: 'https://www.eia.gov/tools/faqs/faq.php?id=97&t=3' },
+  { text: 'Ember, Global Electricity Review 2026 (PDF)', href: 'https://ember-energy.org/app/uploads/2026/04/Global-Electricity-Review-2026.pdf' },
+  { text: 'D-Central, Antminer S21 XP specifications (checked Aug 2026)', href: 'https://d-central.tech/miners/antminer-s21-xp/' },
+  { text: 'NIST SP 800-57 Part 1, key strengths (May 2020, PDF)', href: 'https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-57pt1r5.pdf' },
+  { text: 'NIST, FAQ on Kyber512 (PDF)', href: 'https://csrc.nist.gov/csrc/media/Projects/post-quantum-cryptography/documents/faq/Kyber-512-FAQ.pdf' },
+  { text: 'Castryck and Decru, key recovery attack on SIDH (Jul 2022)', href: 'https://eprint.iacr.org/2022/975' },
+  { text: 'Beullens, Breaking Rainbow Takes a Weekend on a Laptop (Feb 2022)', href: 'https://eprint.iacr.org/2022/214' },
+  { text: 'Anthropic, Discovering cryptographic weaknesses with Claude (28 Jul 2026)', href: 'https://www.anthropic.com/research/discovering-cryptographic-weaknesses' },
+  { text: 'Quantakrypto, HAWK withdrawn from the NIST process (6 Aug 2026)', href: 'https://quantakrypto.com/blog/ai-found-flaw-sinks-hawk-nist-pqc-candidate' },
+  { text: 'KyberSlash, timing flaws in Kyber software (Jun 2024)', href: 'https://eprint.iacr.org/2024/1049' },
+  { text: 'Global Risk Institute, Quantum Threat Timeline Report 2025', href: 'https://globalriskinstitute.org/publication/quantum-threat-timeline-report-2025b/' },
+  { text: 'Marin Ivezic, the evidence on harvest now, decrypt later (2026)', href: 'https://postquantum.com/post-quantum/is-harvest-now-decrypt-later-real/' },
+];
+---
+
+<Layout
+  title={`${title} - Rycode`}
+  description={subhead}
+  variant="risk"
+>
+  <article class="risk-digest risk-brief quantum">
+    <header class="risk-digest-head">
+      <h1 class="risk-digest-title">{title}</h1>
+      <p class="risk-digest-subhead">{subhead}</p>
+    </header>
+
+    <aside class="brief-now" aria-label="The three numbers that matter">
+      <div>
+        <h2>How far short machines are</h2>
+        <p class="figure">{short.toLocaleString('en-US')}x</p>
+        <p>The gap between the best score on Quantinuum, Google and IBM machines and the score one RSA-2048 key would take, in a Sandia-led test.</p>
+        <p>Sep 2026</p>
+      </div>
+      <div>
+        <h2>Power to break one RSA key</h2>
+        <p class="figure">{rsaMw.toFixed(1)} MW</p>
+        <p>For five days without a stop. That much energy runs {rsaHomes} US homes for a year. An estimate from published inputs.</p>
+      </div>
+      <div>
+        <h2>Expert odds within 10 years</h2>
+        <p class="figure">28-49%</p>
+        <p>The chance of a code-breaking machine, from 26 experts. It rises to 51-70% within 15 years.</p>
+        <p>Global Risk Institute, 2025 report</p>
+      </div>
+    </aside>
+
+    <div class="risk-digest-main">
+      <section class="risk-digest-section" id="short-answer">
+        <h2>The short answer</h2>
+        <ul class="risk-watch">
+          <li><strong>No quantum computer can break the encryption in use today.</strong> None is close.</li>
+          <li><strong>December's alarm was about math, not machines.</strong> AI labs reported new weaknesses in some encryption already in use. They haven't said which.</li>
+          <li><strong>The replacements are holding.</strong> No practical attack on the new post-quantum standards is known, though nobody can prove there never will be.</li>
+        </ul>
+        <p>Three names come up all through this page. RSA-2048 and P-256 are the locks that set up secure connections and prove a website or an update is real. P-256 belongs to a family called elliptic curves. AES is different: it scrambles the data itself once the connection is set up.</p>
+      </section>
+
+      <section class="risk-digest-section" id="december">
+        <h2>What happened in December</h2>
+        <p>Two stories broke within days, and they got mixed together.</p>
+        <p><strong>The first was about the new locks.</strong> On 30 Nov 2026, Anthropic published a quantum attack on lattices, the math behind the post-quantum standards. A review group of outside cryptographers found that even a number of steps written as 1 followed by 300 zeros would fall far short of what it needs against the smallest versions (<a href="https://cirg.org/statements/1/">CIRG, 30 Nov 2026</a>). Cloudflare says it would also take billions of error-corrected qubits (<a href="https://blog.cloudflare.com/pq-is-still-safe/">1 Dec 2026</a>). Computer scientist Scott Aaronson called it a major development but not an imminent danger, and said he is uneasy about any lock that is safe only because the attack's fixed costs are huge (<a href="https://scottaaronson.blog/?p=10405">30 Nov 2026</a>).</p>
+        <p><strong>The second was about the old locks.</strong> On 2 Dec 2026 the NSA told the people who run national security systems to speed up, citing discoveries that affect some encryption in use (<a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA</a>). A joint government statement the same day said there was no immediate and widespread threat (<a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/">joint statement</a>). Anthropic and OpenAI then said each had found weaknesses in the underlying math, separate from the lattice papers, and that the new standards aren't affected (<a href="https://www.anthropic.com/news/joint-statement-cryptography">5 Dec 2026</a>).</p>
+        <p>None of them named the lock. Mozilla understands it to be an advance on ordinary computers, with no quantum machine involved (<a href="https://blog.mozilla.org/en/mozilla/post-quantum-transition/">3 Dec 2026</a>). Cryptographer Filippo Valsorda reads the NSA's wording as pointing to 256-bit elliptic curves such as P-256 (<a href="https://words.filippo.io/nsa-advisory/">2 Dec 2026</a>), and press reports say elliptic curves too (<a href="https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war">TechCrunch, 22 Dec 2026</a>). Other experts dispute that reading (<a href="https://postquantum.com/post-quantum/is-p256-broken/">a list of who says what</a>). The New York Times reported that using the weakness would cost hundreds of millions of dollars, if not billions, as TechCrunch quotes it.</p>
+        <p>Two actions followed. Chrome will stop trusting certificate authorities that sign with P-256 keys on 15 Mar 2027. That covers the companies that vouch for websites, not a website's own key, and private company networks are exempt (<a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">Google, 3 Dec 2026</a>). New York's financial regulator wrote to the firms it oversees. The letter encourages them to use the inventories they already keep, and it sets no deadline (<a href="https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-transitioning-to-post-quantum-cryptography">NYDFS, 3 Dec 2026</a>).</p>
+      </section>
+
+      <section class="risk-digest-section" id="machines">
+        <h2>Where the machines are</h2>
+        <p>A quantum computer's basic parts, its physical qubits, make mistakes constantly. Error correction groups many of them into one steadier logical qubit. An attack needs a lot of logical qubits running for hours with almost no mistakes, so a headline about qubit counts says little.</p>
+        <p>A Sandia-led team, working with Quantinuum, scored machines on the largest useful job they can finish (<a href="https://arxiv.org/abs/2609.12146">Sep 2026</a>).</p>
+
+        <figure class="q-gap" aria-labelledby="gap-title">
+          <h3 id="gap-title">The best machine tested is about {short.toLocaleString('en-US')} times short</h3>
+          <div class="q-bars">
+            {scores.map((s) => (
+              <div class:list={['q-bar', s.value === NEED && 'q-bar-need']}>
+                <p><b>{s.name}</b><span>{s.value.toLocaleString('en-US')}</span></p>
+                <div class="q-track"><i style={`width: ${width(s.value)}%`}></i></div>
+              </div>
+            ))}
+          </div>
+          <figcaption>Each mark is ten times the one before it, so a small step in length is a big step in ability.</figcaption>
+        </figure>
+
+        <p>If the past pace of improvement simply continued, the same paper says, machines would reach jobs like this between 2050 and 2070. Makers are betting that error correction speeds that up.</p>
+
+        <h3>Shown in a lab</h3>
+        <ul class="risk-watch">
+          <li><strong>Google Willow:</strong> one logical qubit made from 101 physical ones, with an error in about 1 of every 700 cycles (<a href="https://arxiv.org/abs/2408.13687">Aug 2024</a>).</li>
+          <li><strong>Quantinuum Helios:</strong> 48 logical qubits with errors corrected, and up to 94 when bad runs are thrown away. Errors run near 1 in 10,000 per operation (<a href="https://arxiv.org/abs/2602.22211">Feb 2026</a>).</li>
+          <li><strong>Harvard, MIT and QuEra:</strong> dozens of logical qubits from up to 448 atoms, with error checks shown over four rounds (<a href="https://arxiv.org/abs/2506.20661">Jun 2025</a>).</li>
+        </ul>
+
+        <h3>Promised by the makers</h3>
+        <ul class="risk-watch">
+          <li><strong>Quantinuum Sol, 2027:</strong> up to 100 logical qubits (<a href="https://qubitrank.com/roadmaps/">a tracker of maker roadmaps, Dec 2026</a>).</li>
+          <li><strong>QuEra Libra, 2028:</strong> 256 logical qubits, with one error in a million operations (<a href="https://www.quera.com/libra">QuEra</a>).</li>
+          <li><strong>IBM Starling, 2029:</strong> 200 logical qubits and 100 million operations (<a href="https://research.ibm.com/blog/path-to-starling">IBM</a>).</li>
+          <li><strong>IonQ, 2028 to 2030:</strong> 1,600 logical qubits in 2028 and 80,000 in 2030 (<a href="https://www.ionq.com/roadmap">IonQ</a>). It is the outlier. Its 2026 machine has 256 physical qubits, and deliveries are due to pick up in 2027 (<a href="https://qubitrank.com/roadmaps/">same tracker</a>).</li>
+        </ul>
+
+        <h3>What one RSA-2048 key takes</h3>
+        <p>The most detailed plan calls for about 1,400 logical qubits, 6.5 billion of the hardest operations, and an error rate near one in a million billion per cycle. Each try runs for 12 hours, and it takes about nine tries (<a href="https://arxiv.org/abs/2505.15917">Gidney, May 2025</a>). Of the machines promised above, only IonQ's would have enough logical qubits.</p>
+      </section>
+
+      <section class="risk-digest-section" id="breaking">
+        <h2>What it takes to break RSA and P-256</h2>
+        <p>The method is Shor's algorithm, known since the 1990s. What keeps changing is how small a machine could run it. These are designs on paper, and nobody has built any of them.</p>
+        <div class="q-table-wrap">
+          <table class="q-table">
+            <thead><tr><th scope="col">Machine type</th><th scope="col">Physical qubits</th><th scope="col">Time per key</th><th scope="col">What it assumes</th></tr></thead>
+            {['RSA-2048', '256-bit curve'].map((k) => (
+              <tbody>
+                <tr class="q-group"><th scope="rowgroup" colspan="4">{k === 'RSA-2048' ? 'RSA-2048' : '256-bit elliptic curves'}</th></tr>
+                {estimates.filter((e) => e.key === k).map((e) => (
+                  <tr>
+                    <th scope="row">{e.machine}<a href={e.href}>{e.who}</a></th>
+                    <td data-label="Physical qubits">{e.qubits}</td>
+                    <td data-label="Time per key">{e.time}</td>
+                    <td data-label="Assumes">{e.assumes}</td>
+                  </tr>
+                ))}
+              </tbody>
+            ))}
+          </table>
+        </div>
+        <p>It's tempting to draw one line falling from 20 million qubits in 2019 (<a href="https://arxiv.org/abs/1905.09749">Gidney and Ekerå</a>) to about 22,600 in 2026. That would mislead, because the lowest numbers come from different hardware. Gidney sees no way to cut his own count by another ten times without changing what the machine is. The cat-qubit design needs one kind of error to occur about once a century per qubit, while the best published tests with full control last about 20 seconds (<a href="https://postquantum.com/security-pqc/alice-bob-rsa-2048-cat-qubits/">a review of the paper</a>).</p>
+        <p>Elliptic curves fall before RSA, because their keys are shorter. Most curve estimates use secp256k1, Bitcoin's curve, which is the same size as P-256. Moving from RSA to P-256 doesn't buy safety.</p>
+
+        <h3>Why AES and SHA-2 are a different case</h3>
+        <p>Shor's algorithm doesn't work on them. The best quantum attack only shortens a guessing game, and it splits badly across machines. Breaking one AES-128 key would take about 140 trillion quantum circuits running side by side for 10 years (<a href="https://words.filippo.io/128-bits/">Valsorda, Apr 2026</a>). NIST doesn't expect to move away from AES or SHA-2 (<a href="https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf">Oct 2026</a>). Replacing AES-128 is not an urgent quantum fix.</p>
+      </section>
+
+      <section class="risk-digest-section" id="power">
+        <h2>How much power it would take</h2>
+        <p>Suppose the machine existed. On the million-qubit design it would draw about {rsaMw.toFixed(1)} megawatts for five days straight. That is what about {drawHomes} US homes draw on average. One RSA-2048 key would use about {rsaSuper.mwh.replace(' MWh', '')} megawatt-hours, enough for {rsaHomes} homes for a year.</p>
+        <div class="q-table-wrap">
+          <table class="q-table">
+            <caption>Energy to break one key, estimated</caption>
+            <thead><tr><th scope="col">Machine type</th><th scope="col">Power</th><th scope="col">Running time</th><th scope="col">Energy</th><th scope="col">In homes</th></tr></thead>
+            {['RSA-2048', '256-bit curve'].map((k) => (
+              <tbody>
+                <tr class="q-group"><th scope="rowgroup" colspan="5">{k === 'RSA-2048' ? 'RSA-2048' : '256-bit elliptic curves'}</th></tr>
+                {energy.filter((e) => e.key === k).map((e) => (
+                  <tr>
+                    <th scope="row">{e.machine}</th>
+                    <td data-label="Power">{e.mw}</td>
+                    <td data-label="Running time">{e.time}</td>
+                    <td data-label="Energy">{e.mwh}</td>
+                    <td data-label="In homes">{e.homes}</td>
+                  </tr>
+                ))}
+              </tbody>
+            ))}
+          </table>
+        </div>
+        <p>These are worked out as qubits times watts per qubit times hours, with the qubits and hours from the designs above. The superconducting rows use RAND's 6.25 watts per qubit, which it scaled up from today's machines and calls extremely rough. It includes cooling and control electronics but not the computers that track errors (<a href="https://arxiv.org/abs/2304.14344">RAND, Apr 2023</a>). The cat-qubit rows borrow that same figure, so treat them as the weakest. The neutral-atom range uses 1 to 4 watts, from the makers' own plans for 10,000-atom machines (<a href="https://www.pasqal.com/blog/quantum-computing-rethinking-energy-consumption/">Pasqal, 2023</a>; <a href="https://www.quera.com/libra">QuEra, 2026</a>). A home uses 10,791 kilowatt-hours a year (<a href="https://www.eia.gov/tools/faqs/faq.php?id=97&t=3">EIA</a>). Trapped ions are left out, because their makers haven't published a power figure to build on.</p>
+
+        <h3>Would the power bill stop anyone?</h3>
+        <p>It wouldn't stop a government. Meta's <a href="/ai/hardware/data-centers/prometheus/">Prometheus</a> site has over 1,000 megawatts, more than 170 times what this machine would draw. At the industrial price RAND used, the electricity for one RSA key costs about ${rsaCost}. The hard part is building the machine.</p>
+        <p>What it does limit is how many keys fall. One superconducting machine would break about {rsaPerYear} RSA-2048 keys a year. Elliptic curves go faster, in theory more than 20,000 a year. But modern connections make a fresh key every time, so reading a pile of old traffic means breaking it one connection at a time. That points to chosen targets: a government archive, a bank's signing key, a certificate authority. It doesn't point to everyone's traffic at once.</p>
+
+        <h3>What an ordinary computer would need</h3>
+        <p>The best known ordinary attack on RSA-2048 is rated at about 2<sup>112</sup> steps (<a href="https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-57pt1r5.pdf">NIST</a>). If each step took no more energy than one guess on an efficient Bitcoin miner (<a href="https://d-central.tech/miners/antminer-s21-xp/">13.5 joules per trillion</a>), the job would use about {worldYears} years of the whole world's electricity (<a href="https://ember-energy.org/app/uploads/2026/04/Global-Electricity-Review-2026.pdf">Ember, 2025 demand</a>). Real steps cost more. That is why people worry about a quantum shortcut, and why a new mathematical one would matter just as much.</p>
+      </section>
+
+      <section class="risk-digest-section" id="post-quantum">
+        <h2>What it would take to break the new locks</h2>
+        <p>The main replacements are ML-KEM, which sets up connections, and ML-DSA, which signs things. Both run on ordinary computers.</p>
+        <p><strong>With the best attacks known,</strong> NIST puts the smallest version of ML-KEM at about 2<sup>160</sup> steps once memory is counted, with a plausible range from 2<sup>140</sup> to 2<sup>180</sup>. AES-128, the yardstick, is about 2<sup>143</sup> (<a href="https://csrc.nist.gov/csrc/media/Projects/post-quantum-cryptography/documents/faq/Kyber-512-FAQ.pdf">NIST</a>). Known quantum shortcuts help little here, and at these sizes Anthropic's new one costs far more than the ordinary attacks.</p>
+        <p><strong>There is no proof.</strong> Nobody has proved these problems are hard, just as nobody ever proved it for RSA. Confidence comes from years of failed attacks. A mathematical breakthrough is the bigger worry, because it could work on computers that already exist.</p>
+
+        <h3>Some earlier candidates did fall</h3>
+        <ul class="risk-watch">
+          <li><strong>SIKE, 2022:</strong> broken in about ten minutes on one processor core, on an ordinary computer (<a href="https://eprint.iacr.org/2022/975">Castryck and Decru</a>).</li>
+          <li><strong>Rainbow, 2022:</strong> its smallest version fell in 53 hours on a laptop (<a href="https://eprint.iacr.org/2022/214">Beullens</a>).</li>
+          <li><strong>HAWK, 2026:</strong> an AI-assisted attack cut its strength roughly in half (<a href="https://www.anthropic.com/research/discovering-cryptographic-weaknesses">Anthropic, 28 Jul 2026</a>), and its authors withdrew it from NIST's contest (<a href="https://quantakrypto.com/blog/ai-found-flaw-sinks-hawk-nist-pqc-candidate">Quantakrypto</a>).</li>
+        </ul>
+        <p>SIKE gave away extra information along with the key. Rainbow and HAWK had extra mathematical structure that kept them small or fast, and it gave attackers a way in. ML-KEM has some structure too, which is why the lattice papers got attention. NIST keeps backups built on different math: SLH-DSA, based on hashes, and HQC, based on error-correcting codes.</p>
+
+        <h3>Bad software is a separate problem</h3>
+        <p>In 2024 researchers pulled secret keys out of some ML-KEM software in minutes to hours by timing how long it took to divide (<a href="https://eprint.iacr.org/2024/1049">KyberSlash</a>). The math was fine and the code was fixed. A flaw like that gets a patch. A broken standard has to be replaced everywhere.</p>
+      </section>
+
+      <section class="risk-digest-section" id="panic">
+        <h2>What is panic, and what is fair</h2>
+        <h3>Panic</h3>
+        <ul class="risk-watch">
+          <li><strong>That encryption is already broken.</strong> No public evidence shows any lock in wide use being opened.</li>
+          <li><strong>That the new standards are broken.</strong> The outside reviewers, NIST and the UK's cyber agency all say the standards stand (<a href="https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research">NCSC, 1 Dec 2026</a>).</li>
+          <li><strong>That there is a known date.</strong> Forecasts run from the next few years to past 2050, and nobody can narrow that down honestly.</li>
+        </ul>
+        <h3>Fair concern</h3>
+        <ul class="risk-watch">
+          <li><strong>Harvest now, decrypt later:</strong> someone can store encrypted traffic today and open it years from now. Governments warn about it, though no public case has been documented (<a href="https://postquantum.com/post-quantum/is-harvest-now-decrypt-later-real/">a review of the evidence</a>).</li>
+          <li><strong>Slow replacement:</strong> locks sit inside devices, vendor products and old systems that take years to change.</li>
+          <li><strong>An undisclosed weakness:</strong> the UK's cyber agency calls the discovery new and valid, and officials haven't said what it is or what using it would cost (<a href="https://therecord.media/uk-cryptography-cyber-encryption">The Record, 3 Dec 2026</a>).</li>
+        </ul>
+      </section>
+
+      <section class="risk-digest-section" id="what-to-do">
+        <h2>What to do about it</h2>
+        <ol class="q-steps">
+          <li><strong>Find it.</strong> List where RSA and elliptic curves are used, and which vendor controls each one.</li>
+          <li><strong>Do the sum.</strong> Add the years your data must stay secret to the years a replacement will take. If the total runs past the day a machine arrives, you're already late.</li>
+          <li><strong>Fix connections first.</strong> Turn on hybrid key exchange, which pairs an old lock with a new one. It protects today's traffic from being opened later, and 73% of people's traffic to Cloudflare already uses post-quantum encryption (<a href="https://blog.cloudflare.com/pq-is-still-safe/">Dec 2026</a>).</li>
+          <li><strong>Check certificates.</strong> Look for public certificate chains with P-256 authority keys before 15 Mar 2027.</li>
+          <li><strong>Make locks swappable.</strong> Ask vendors for dates, and design so the next change is a setting and not a rebuild.</li>
+        </ol>
+
+        <div class="q-sum">
+          <h3>The sum, worked through</h3>
+          <p>Records must stay secret for 10 years, and the switch takes 5. Starting in 2027, the last record sent under the old lock has to hold until 2042.</p>
+          <dl>
+            <div><dt>Machine arrives in 2035</dt><dd>7 years exposed</dd></div>
+            <div><dt>Machine arrives in 2040</dt><dd>2 years exposed</dd></div>
+            <div><dt>Machine arrives in 2050</dt><dd>Covered, with 8 years to spare</dd></div>
+          </dl>
+        </div>
+
+        <h3>The dates on paper</h3>
+        <ul class="risk-watch">
+          <li><strong>NIST:</strong> RSA and elliptic curves are discouraged after 2030 and barred from its standards after 2035 (<a href="https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf">Oct 2026</a>). On 3 Dec 2026 it said a more aggressive timeline is coming soon (<a href="https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security">NIST</a>).</li>
+          <li><strong>US federal agencies:</strong> the most important systems switch key exchange by 31 Dec 2030 and signatures by 31 Dec 2031 (<a href="https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks">Executive Order 14412</a>).</li>
+          <li><strong>UK:</strong> plan by 2028, move the top priorities by 2031, finish by 2035 (<a href="https://www.ncsc.gov.uk/guidance/pqc-migration-timelines">NCSC</a>).</li>
+        </ul>
+      </section>
+
+      <section class="risk-digest-section risk-digest-sources" id="sources">
+        <h2>Sources</h2>
+        <p>Checked 26 Dec 2026. Most of the 2026 papers are preprints, which means other scientists haven't formally reviewed them yet.</p>
+        <ol>
+          {sources.map((source) => (
+            <li>
+              <a href={source.href}>{source.text}</a>
+            </li>
+          ))}
+        </ol>
+      </section>
+    </div>
+  </article>
+</Layout>

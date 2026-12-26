@@ -170,6 +170,18 @@
       ]
     },
     {
+      "id": "encryption",
+      "label": "Encryption",
+      "blurb": "The locks behind secure connections, what a quantum computer would need to open them, and what replaces them.",
+      "articles": [
+        "/risk/quantum-computers-and-encryption/"
+      ],
+      "links": [
+        "power-energy",
+        "evals-safety"
+      ]
+    },
+    {
       "id": "data-center-financing",
       "label": "Data-center financing",
       "blurb": "How AI campuses raise money through leases and private placements before the revenue arrives.",

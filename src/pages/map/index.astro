@@ -29,7 +29,7 @@ const clusters = {
   models: {
     id: 'models',
     label: 'Models & safety',
-    ids: ['model-releases', 'open-weights', 'frontier-pricing', 'agent-swarms', 'agent-tools', 'evals-safety', 'training-loop', 'hardware-compute'],
+    ids: ['model-releases', 'open-weights', 'frontier-pricing', 'agent-swarms', 'agent-tools', 'evals-safety', 'encryption', 'training-loop', 'hardware-compute'],
   },
 } as const;
 
@@ -52,7 +52,7 @@ const columns = [
   ['oil-prices', 'mortgages-housing', 'jobs-labor', 'equity-prices'],
   ['fed-policy', 'treasury-yields', 'debt-stock'],
   clusters.build.ids,
-  ['evals-safety', 'training-loop', 'hardware-compute'],
+  ['evals-safety', 'encryption', 'training-loop', 'hardware-compute'],
   ['model-releases', 'open-weights', 'frontier-pricing', 'agent-swarms', 'agent-tools'],
 ];
 const columnX = [120, 340, 570, 810, 1040];
