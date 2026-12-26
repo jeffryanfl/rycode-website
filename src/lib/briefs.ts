@@ -43,9 +43,9 @@ export function oilBriefNow(): OilText {
   const w = rowWindows('wti');
   if (w.riskLine === null) throw new Error('BRIEF: wti row needs a risk line');
   const hike = w.year.find((p) => p.date === FIRST_HIKE_DATE);
-  const ten = feedPoints({ feed: 'public/macro-history.json', key: 'y10' });
+  const ten = feedPoints({ feed: 'public/economics-rail.json', series: 'yields', key: 'y10' });
   const tenLast = ten[ten.length - 1];
-  if (!tenLast) throw new Error('BRIEF: no y10 points in public/macro-history.json');
+  if (!tenLast) throw new Error('BRIEF: no y10 points in public/economics-rail.json');
   const tenHike = ten.find((p) => p.date === FIRST_HIKE_DATE);
   return oilBrief({
     year: w.year.map((p) => asDated(p, w.key)),
