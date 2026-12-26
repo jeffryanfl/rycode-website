@@ -17,11 +17,14 @@ export const H = 64;
 const money = (n: number) => `$${n.toFixed(2)}`;
 const at = (n: number) => Number(n.toFixed(2));
 
+/** Market days drawn on the Economics door. The yields feed goes back to 1990. */
+const TEN_YEAR_DAYS = 70;
+
 /** Economics: the 10-year Treasury yield against the 5% line. */
 export function economicsDoor() {
-  const points = feedPoints({ feed: 'public/macro-history.json', key: 'y10' });
+  const points = feedPoints({ feed: 'public/economics-rail.json', series: 'yields', key: 'y10' }).slice(-TEN_YEAR_DAYS);
   const last = points[points.length - 1];
-  if (!last) throw new Error('HOME: no y10 points in public/macro-history.json');
+  if (!last) throw new Error('HOME: no y10 points in public/economics-rail.json');
   const values = points.map((p) => p.y10 as number);
   const value = last.y10 as number;
   const min = Math.min(...values, TEN_YEAR_LINE);

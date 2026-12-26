@@ -73,6 +73,7 @@ Pages read these `public/*.json` feeds at build time. Never type a feed number i
 - A code task never edits `tape.json`, `ai-tape.json`, `macro-history.json`, `ai-contagion.json`, or `debt-refi.json`. Seeding a new feed with its own script is fine.
 - `jobs.json` and `inflation.json` points carry `status`: `preliminary` (the source still flags it, or it is the newest month of a series revised next release), `revised` (revised by schedule, or a later run saw a new value; `revisedFrom` keeps the old one), or `final`. A revision overwrites the value. Helpers are in `scripts/lib/econ-feeds.mjs`.
 - The three Economics scripts write their file only when something besides `updated` changed, keep a failed series as it was, and exit 1 on a failure. BLS API v1 allows 25 requests a day; the two BLS scripts use one each.
+- Every Treasury yield shown on the site (HOME, both watch lists, the briefs) reads the `yields` series in `economics-rail.json`, which its script fetches from Treasury and corrects on each run. The yields in `macro-history.json` are the after-close copy and can lag a day; do not read them on a page.
 - The watch lists read the reading feed first; a history feed (for example `economics-rail.json` behind `macro-history.json`) only fills dates the reading feed does not have.
 
 Morning routine, after `ai-tape.json` is written:

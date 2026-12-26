@@ -9,7 +9,8 @@
       "tracker": "30-year Treasury yield",
       "trackerHref": "/economics/#econ-rail-yields-title",
       "reading": {
-        "feed": "public/macro-history.json",
+        "feed": "public/economics-rail.json",
+        "series": "yields",
         "key": "y30",
         "format": "percent"
       },

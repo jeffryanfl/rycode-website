@@ -143,7 +143,7 @@
           "title": "Short-term borrowing",
           "tracker": "2-year Treasury yield",
           "trackerHref": "/economics/#econ-rail-yields-title",
-          "reading": { "feed": "public/macro-history.json", "key": "y2", "format": "percent" },
+          "reading": { "feed": "public/economics-rail.json", "series": "yields", "key": "y2", "format": "percent" },
           "history": { "feed": "public/economics-rail.json", "series": "yields", "key": "y2" },
           "trend": { "weeks": 52 },
           "why": "Moves with where traders expect the Fed's short-term rate to go."
@@ -154,7 +154,7 @@
           "title": "Long-term borrowing",
           "tracker": "10-year Treasury yield",
           "trackerHref": "/economics/#econ-rail-yields-title",
-          "reading": { "feed": "public/macro-history.json", "key": "y10", "format": "percent" },
+          "reading": { "feed": "public/economics-rail.json", "series": "yields", "key": "y10", "format": "percent" },
           "history": { "feed": "public/economics-rail.json", "series": "yields", "key": "y10" },
           "trend": { "weeks": 52 },
           "levels": [
@@ -173,7 +173,7 @@
           "title": "Ten-year minus two-year",
           "tracker": "10-year minus 2-year yield",
           "trackerHref": "/economics/#econ-rail-yields-title",
-          "reading": { "feed": "public/macro-history.json", "key": "y10", "minus": "y2", "format": "points" },
+          "reading": { "feed": "public/economics-rail.json", "series": "yields", "key": "y10", "minus": "y2", "format": "points" },
           "history": { "feed": "public/economics-rail.json", "series": "yields", "key": "y10", "minus": "y2" },
           "trend": { "weeks": 52 },
           "levels": [{ "value": 0, "label": "zero" }],
