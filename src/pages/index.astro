@@ -82,7 +82,7 @@ const briefs = [
       <div class="band-text">
         <h2><a href="/economics/">Economics</a></h2>
         <p class="figure" data-put="ten">{t.ten[now].toFixed(2)}%</p>
-        <p>10-year Treasury yield<span class="wide">, <span data-put="ten-state">{t.ten[now] > t.line ? 'above' : t.ten[now] < t.line ? 'below' : 'at'}</span> the {t.line}% line</span></p>
+        <p>10-year Treasury yield</p>
       </div>
       <div class="plot plot-scrub">
         <svg viewBox={box} preserveAspectRatio="none" role="img" aria-label={`10-year Treasury yield by week, from ${t.ten[0].toFixed(2)}% on ${t.weeks[0]} to ${t.ten[now].toFixed(2)}% on ${t.weeks[now]}.`}>
@@ -99,7 +99,7 @@ const briefs = [
       <div class="band-text">
         <h2><a href="/ai/">A.I.</a></h2>
         <p class="figure" data-put="build">${(build.value / 1000).toFixed(1)}B</p>
-        <p>spent on <span class="wide">private US </span>data-center building in <span data-put="build-month">{build.label}</span></p>
+        <p>spent on <span class="wide">private US </span>data-center building <span class="band-month">in <span data-put="build-month">{build.label}</span></span></p>
       </div>
       <div class="plot plot-scrub">
         <div role="img" aria-label={`Monthly private US data-center construction: ${t.build.map((b) => `${b.label} $${(b.value / 1000).toFixed(1)} billion`).join(', ')}.`}>
@@ -114,8 +114,8 @@ const briefs = [
       <div class="band-text">
         <h2><a href="/risk/">Risk</a></h2>
         <p class="figure" data-put="chips">{chips < 0.05 ? '' : '\u2212'}{chips.toFixed(1)}%</p>
-        <p>Chip stocks<span class="narrow">, from peak</span><span class="wide">, <span data-put="chip-state">{chips >= t.bear ? 'in a bear market' : chips >= t.correction ? 'in a correction' : chips < 0.05 ? 'at their 52-week peak' : 'below their 52-week peak'}</span></span></p>
-        <p><i class="band-key" aria-hidden="true"></i>S&amp;P 500, <span data-put="spx">{spx < 0.05 ? 'at' : `${spx.toFixed(1)}% below`}</span> <span class="wide">its 52-week </span>peak</p>
+        <p>Chip stocks, from their peak</p>
+        <p><i class="band-key" aria-hidden="true"></i>S&amp;P 500, <span data-put="spx">{spx < 0.05 ? '' : '\u2212'}{spx.toFixed(1)}%</span></p>
       </div>
       <div class="plot plot-scrub">
         <svg viewBox={box} preserveAspectRatio="none" role="img" aria-label={`Distance below the 52-week peak by week. On ${t.weeks[now]} chip stocks were ${chips.toFixed(1)}% below and the S&P 500 was ${spx.toFixed(1)}% below.`}>
@@ -131,7 +131,6 @@ const briefs = [
 
     <div class="band-scrub on-dark">
       <label for="week">Week to <span data-put="week">{t.weeks[now]}</span></label>
-      <button type="button" class="play" data-play="Play the year" hidden><i aria-hidden="true"></i><span>Play the year</span></button>
       <div class="band-range"><input class="scrub" id="week" type="range" min="0" max={now} step="1" value={now} aria-valuetext={t.weeks[now]} /></div>
     </div>
   </section>

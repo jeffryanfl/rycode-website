@@ -288,7 +288,7 @@
 .plot .limit { stroke-width: 1.5; stroke-dasharray: 5 5; }
 .plot .area { stroke: none; }
 .plot-note { position: absolute; left: 1.25rem; font-size: 1rem; line-height: 1.2; }
-/* The line carries a cover over the weeks still to come, so a chart draws itself as the year plays. */
+/* The line carries a cover over the weeks still to come. */
 .plot-scrub { overflow: hidden; }
 .plot-line { position: absolute; inset: 0; border-left: 2px solid currentColor; background: color-mix(in srgb, var(--band) 74%, transparent); pointer-events: none; will-change: transform; }
 .plot-scrub .plot-note { z-index: 1; }
@@ -306,7 +306,7 @@
 /* These heads color the h1 itself, so the h1 sets its own ink */
 #site .plain-page > h1, #site .site-map > h1, #site .concept-map > h1, #site .ai-model-title, #site .ai-agent-tool-title { color: var(--sec-ink); }
 
-/* Play and pause */
+/* The ticker's pause button */
 .play { display: inline-flex; align-items: center; gap: 0.7rem; min-height: 44px; padding: 0 1.1rem; border: 0; background: var(--lilac); color: var(--ink); font: inherit; font-size: 1.06rem; font-weight: 620; white-space: nowrap; cursor: pointer; }
 .play:hover { background: #fff; }
 .play[hidden] { display: none; }

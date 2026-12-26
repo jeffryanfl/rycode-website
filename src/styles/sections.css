@@ -120,10 +120,9 @@
 #site .steps-more { margin: 1.5rem 0 0; font-size: 1.2rem; font-weight: 600; }
 .sources { font-size: 1.06rem; }
 
-.long-scrub .play { margin-left: auto; }
 
 @media (max-width: 720px) {
-  .long-scrub { display: grid; grid-template-columns: 1fr auto; gap: 0 0.75rem; padding-block: 0.5rem 0.35rem; }
+  .long-scrub { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; padding-block: 0.6rem 0.35rem; }
   .long-scrub label { min-width: 0; font-size: 1.06rem; }
   .long-scrub div { grid-column: 1 / -1; grid-row: 2; }
   .halves > section { gap: 1.25rem; padding-block: 2rem; }
