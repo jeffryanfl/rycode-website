@@ -20,7 +20,7 @@
   }
   var ws = [360, 390, 412], log = [];
   if (q.get('show')) {
-    for (var w of ws) { var i = await frame(q.get('show'), w, 850); if (q.get('at')) { var t = i.contentDocument.querySelector(q.get('at')); if (t) t.scrollIntoView(); } if (q.get('tap')) { var a = i.contentDocument.querySelectorAll(q.get('tap')); a = a[a.length - 1]; if (a) a.dispatchEvent(new PointerEvent('pointerover', { bubbles: true })); } var c = check(i, w); log.push(w + ' page ' + c.page + '\n  out: ' + c.out.join(', ') + '\n  scrollers: ' + c.sc.join(', ')); }
+    for (var w of ws) { var i = await frame(q.get('show'), w, 850); i.contentDocument.querySelectorAll('details').forEach(function (d) { d.open = true; }); if (q.get('big')) i.contentDocument.documentElement.style.fontSize = q.get('big') + 'px'; if (q.get('at')) { var t = i.contentDocument.querySelector(q.get('at')); if (t) t.scrollIntoView(); } if (q.get('tap')) { var a = i.contentDocument.querySelectorAll(q.get('tap')); a = a[a.length - 1]; if (a) a.dispatchEvent(new PointerEvent('pointerover', { bubbles: true })); } var c = check(i, w); log.push(w + ' page ' + c.page + '\n  out: ' + c.out.join(', ') + '\n  scrollers: ' + c.sc.join(', ')); }
   } else {
     var x = new DOMParser().parseFromString(await (await fetch('/sitemap.xml')).text(), 'text/xml');
     var paths = [].map.call(x.querySelectorAll('loc'), function (l) { return new URL(l.textContent).pathname; }); var bad = 0, tally = {};
