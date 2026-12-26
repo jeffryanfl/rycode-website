@@ -1,14 +1,10 @@
-Self-hosted SIL Open Font License (OFL) fonts for rycode.dev.
+Self-hosted SIL Open Font License (OFL) font for rycode.dev.
 
-Files
-- InterVariable.woff2 — Inter variable (wght 100–900), official rsms/inter v4.1
-- newsreader-latin-wght-normal.woff2 — Newsreader variable (wght 200–800), latin
-- newsreader-latin-wght-italic.woff2 — Newsreader italic variable, latin
-- geist-mono-latin-wght-normal.woff2 — Geist Mono variable (wght 100–900), latin
+- archivo-latin-wdth-normal.woff2: Archivo variable (weight 100-900, width 62-125), latin
+- scripts/fonts/Archivo-latin.ttf is the same font uncompressed, for drawing the social cards
 
-Licenses (OFL 1.1) sit next to these files. Do not sell the fonts by themselves.
+The license (OFL 1.1) is OFL-Archivo.txt. Do not sell the font by itself.
+Source: https://github.com/Omnibus-Type/Archivo
 
-Sources
-- Inter: https://github.com/rsms/inter
-- Newsreader: https://github.com/productiontype/Newsreader
-- Geist Mono: https://github.com/vercel/geist-font
+Inter, Newsreader, and Geist Mono stay only for the archived SVG files in
+public/research/exhibits/. No live page loads them. Their OFL licenses sit here too.

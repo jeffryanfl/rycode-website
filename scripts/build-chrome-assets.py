@@ -5,6 +5,8 @@ Run from the repo root. Writes WebP glyphs, src/data/articles.json,
 and public/og/ PNG cards. No extra packages: Pillow only.
 
   python3 scripts/build-chrome-assets.py              full run
+  python3 scripts/build-chrome-assets.py --cards      redraw every og card and
+                                                      the icons, catalog untouched
   python3 scripts/build-chrome-assets.py --og SLUG..  only redraw the og cards
                                                       for those catalog slugs
                                                       from src/data/articles.json
@@ -35,29 +37,23 @@ GLYPHS = {
     "tools-caliper.png": 82,
 }
 
-def _font_paths() -> tuple[str, str, str]:
-    mac = (
-        "/System/Library/Fonts/Supplemental/Georgia.ttf",
-        "/System/Library/Fonts/Supplemental/Georgia Bold.ttf",
-        "/System/Library/Fonts/Helvetica.ttc",
-    )
-    linux = (
-        "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
-        "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf",
-        "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
-    )
-    for trio in (linux, mac):
-        if all(Path(p).exists() for p in trio):
-            return trio
-    raise SystemExit("no serif/sans fonts found for og cards (install fonts-dejavu-core on Linux)")
+# Archivo, the site's one typeface (OFL, see public/fonts/OFL-Archivo.txt).
+ARCHIVO = ROOT / "scripts" / "fonts" / "Archivo-latin.ttf"
 
+INK = (11, 38, 33)
+PAPER = (243, 246, 245)
+GREEN = (14, 74, 60)
+LILAC = (201, 194, 250)
+VIOLET = (167, 156, 245)
+ORANGE = (255, 90, 31)
 
-GEORGIA, GEORGIA_BOLD, HELVETICA = _font_paths()
-
-BG = (8, 10, 16, 255)
-INK = (248, 250, 252, 235)
-MUTED = (248, 250, 252, 140)
-AMBER = (217, 119, 6, 255)
+# ground, text, and the three bars of the mark on that ground
+CARD_LOOK = {
+    "economics": (GREEN, (255, 255, 255), ((255, 255, 255), LILAC, ORANGE)),
+    "ai": (LILAC, INK, (INK, (255, 255, 255), INK)),
+    "risk": (ORANGE, (28, 10, 2), ((28, 10, 2), (255, 255, 255), (28, 10, 2))),
+}
+PLAIN_LOOK = (PAPER, INK, (GREEN, VIOLET, ORANGE))
 
 
 # Watch-list briefs (the locked brief format in AGENTS.md). Each keeps the URL
@@ -420,10 +416,10 @@ def resize_glyphs() -> dict[str, dict[str, int]]:
     return sizes
 
 
-def font(path: str, size: int, index: int = 0) -> ImageFont.FreeTypeFont:
-    if path.endswith(".ttc"):
-        return ImageFont.truetype(path, size=size, index=index)
-    return ImageFont.truetype(path, size=size)
+def font(size: int, weight: int = 640, width: int = 110) -> ImageFont.FreeTypeFont:
+    face = ImageFont.truetype(str(ARCHIVO), size=size)
+    face.set_variation_by_axes([weight, width])
+    return face
 
 
 def wrap(draw: ImageDraw.ImageDraw, text: str, face: ImageFont.FreeTypeFont, max_w: int) -> list[str]:
@@ -443,61 +439,42 @@ def wrap(draw: ImageDraw.ImageDraw, text: str, face: ImageFont.FreeTypeFont, max
     return lines
 
 
-def fit_title(draw: ImageDraw.ImageDraw, text: str, max_w: int, max_lines: int = 4) -> tuple[ImageFont.FreeTypeFont, list[str]]:
-    for size in (64, 56, 48, 42, 36, 32):
-        face = font(GEORGIA, size)
+def fit_title(draw: ImageDraw.ImageDraw, text: str, max_w: int, max_lines: int) -> tuple[ImageFont.FreeTypeFont, list[str]]:
+    for size in (108, 92, 80, 70, 60, 52, 46):
+        face = font(size)
         lines = wrap(draw, text, face, max_w)
-        if len(lines) <= max_lines:
+        if len(lines) <= max_lines and len(lines) * size * 1.06 <= 330:
             return face, lines
-    face = font(GEORGIA, 30)
-    return face, wrap(draw, text, face, max_w)[:5]
+    return face, lines[:max_lines]
 
 
-def draw_mark(draw: ImageDraw.ImageDraw, x: int, y: int, size: int) -> None:
-    draw.rectangle([x, y, x + size, y + size], outline=INK, width=2)
-    small = font(HELVETICA, 16, 0)
-    large = font(HELVETICA, 28, 1)
-    draw.text((x + 12, y + 10), "26", font=small, fill=INK)
-    ry = "Ry"
-    ry_w = draw.textlength(ry, font=large)
-    draw.text((x + (size - ry_w) / 2, y + size - 40), ry, font=large, fill=INK)
-
-
-def new_card() -> tuple[Image.Image, ImageDraw.ImageDraw]:
-    image = Image.new("RGBA", (1200, 630), BG)
-    return image, ImageDraw.Draw(image)
+def draw_mark(draw: ImageDraw.ImageDraw, x: float, y: float, height: float, bars: tuple) -> float:
+    """The three stepped bars of public/logo.svg. Returns the mark's width."""
+    k = height / 38
+    for i, color in enumerate(bars):
+        left, top = x + 6 * i * k, y + 13.5 * i * k
+        draw.rectangle([left, top, left + 32 * k - 1, top + 11 * k - 1], fill=color)
+    return 44 * k
 
 
 def save_card(image: Image.Image, path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    image.convert("RGB").save(path, "PNG", optimize=True)
+    image.save(path, "PNG", optimize=True)
 
 
-def card_section(name: str, dek: str, dest: Path) -> None:
-    image, draw = new_card()
-    draw_mark(draw, 88, 78, 84)
-    draw.text((196, 96), "Rycode", font=font(GEORGIA, 42), fill=INK)
-    draw.rectangle([88, 196, 1112, 198], fill=AMBER)
-    face, lines = fit_title(draw, name, 980, 2)
-    y = 240
+def card(section: str, title: str, foot: str, dest: Path) -> None:
+    ground, text, bars = CARD_LOOK.get(section, PLAIN_LOOK)
+    image = Image.new("RGB", (1200, 630), ground)
+    draw = ImageDraw.Draw(image)
+    width = draw_mark(draw, 72, 64, 58, bars)
+    draw.text((72 + width + 20, 93), "Rycode", font=font(46, 640, 112), fill=text, anchor="lm")
+    face, lines = fit_title(draw, title, 1050, 4)
+    step = round(face.size * 1.06)
+    y = 500 - step * len(lines)
     for line in lines:
-        draw.text((88, y), line, font=face, fill=INK)
-        y += face.size + 12
-    draw.text((88, 540), dek, font=font(HELVETICA, 28, 0), fill=MUTED)
-    save_card(image, dest)
-
-
-def card_article(section: str, title: str, dest: Path) -> None:
-    image, draw = new_card()
-    draw.text((88, 72), section.upper(), font=font(HELVETICA, 26, 1), fill=AMBER)
-    draw.rectangle([88, 118, 220, 122], fill=AMBER)
-    face, lines = fit_title(draw, title, 1000, 4)
-    y = 160
-    for line in lines:
-        draw.text((88, y), line, font=face, fill=INK)
-        y += face.size + 14
-    draw_mark(draw, 88, 500, 64)
-    draw.text((172, 516), "Rycode", font=font(GEORGIA, 32), fill=INK)
+        draw.text((72, y), line, font=face, fill=text)
+        y += step
+    draw.text((72, 552), foot, font=font(32, 500, 100), fill=text, anchor="lm")
     save_card(image, dest)
 
 
@@ -517,11 +494,45 @@ def og_only(slugs: list[str]) -> None:
         if article is None:
             raise SystemExit(f"no catalog slug {slug}")
         dest = OG / "articles" / f"{slug}.png"
-        card_article(SECTION_LABELS[article["section"]], article["title"], dest)
+        card(article["section"], article["title"], SECTION_LABELS[article["section"]], dest)
         print("og", dest.relative_to(ROOT), dest.stat().st_size)
 
 
+def draw_cards(articles: list[dict]) -> None:
+    sections = {
+        "home": ("Rycode", "Economics, risk, and A.I."),
+        "economics": ("Economics", "Prices, cycles, and trade-offs."),
+        "risk": ("Risk", "Tails and what actually breaks."),
+        "ai": ("A.I.", "Compare models. Learn how the parts work."),
+        "about": ("About", "Jeffrey Ryan. GRC, and learning AI in public."),
+        "contact": ("Contact", "Write to Rycode."),
+    }
+    for key, (name, dek) in sections.items():
+        card(key, name, dek, OG / "sections" / f"{key}.png")
+    for name in ("og-hub.png", "og-image.png"):
+        card("home", *sections["home"], ROOT / "public" / name)
+    for article in articles:
+        card(article["section"], article["title"], SECTION_LABELS[article["section"]], OG / "articles" / f"{article['slug']}.png")
+    print("og bytes", sum(p.stat().st_size for p in OG.rglob("*.png")))
+
+
+def draw_icons() -> None:
+    """favicon.ico and apple-touch-icon.png from the same mark as favicon.svg."""
+    def icon(size: int) -> Image.Image:
+        big = Image.new("RGB", (size * 8, size * 8), PAPER)
+        k = size * 8 / 56
+        draw_mark(ImageDraw.Draw(big), 6 * k, 9 * k, 38 * k, PLAIN_LOOK[2])
+        return big.resize((size, size), Image.Resampling.LANCZOS)
+
+    icon(180).save(ROOT / "public" / "apple-touch-icon.png", "PNG", optimize=True)
+    icon(48).save(ROOT / "public" / "favicon.ico", sizes=[(16, 16), (32, 32), (48, 48)])
+
+
 def main() -> None:
+    if len(sys.argv) > 1 and sys.argv[1] == "--cards":
+        draw_cards(json.loads(DATA.read_text()))
+        draw_icons()
+        return
     if len(sys.argv) > 1 and sys.argv[1] == "--og":
         og_only(sys.argv[2:])
         return
@@ -532,20 +543,7 @@ def main() -> None:
     DATA.write_text(json.dumps(articles, indent=2) + "\n")
     print(f"articles {len(articles)}")
 
-    sections = {
-        "home": ("Rycode", "Economics, risk, and A.I."),
-        "economics": ("Economics", "Prices, cycles, and trade-offs."),
-        "risk": ("Risk", "Tails and what actually breaks."),
-        "ai": ("A.I.", "Compare models. Learn how the parts work."),
-        "about": ("About", "Jeffrey Ryan. GRC, and learning AI in public."),
-        "contact": ("Contact", "Write to Rycode."),
-    }
-    for key, (name, dek) in sections.items():
-        card_section(name, dek, OG / "sections" / f"{key}.png")
-    for article in articles:
-        label = SECTION_LABELS[article["section"]]
-        card_article(label, article["title"], OG / "articles" / f"{article['slug']}.png")
-    print("og bytes", sum(p.stat().st_size for p in OG.rglob("*.png")))
+    draw_cards(articles)
 
 
 if __name__ == "__main__":

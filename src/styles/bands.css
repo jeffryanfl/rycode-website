@@ -139,7 +139,7 @@
 #site .ai-model-kicker, #site .ai-agent-tool-kicker { padding: 2rem 0 0; font-size: 1.06rem; font-weight: 550; }
 #site .ai-model-kicker a, #site .ai-agent-tool-kicker a { color: inherit; }
 #site .ai-lab-head, #site .risk-digest-head, #site .econ-digest-head, #site .paper-head { padding: 2.5rem 0 3rem; }
-#site .ai-lab-dek, #site .risk-digest-subhead, #site .risk-digest-dek, #site .econ-digest-subhead, #site .econ-digest-dek, #site .paper-dek {
+#site .ai-lab-dek, #site .risk-digest-subhead, #site .econ-digest-subhead, #site .paper-dek {
   max-width: 44rem;
   margin: 1.35rem 0 0;
   font-size: clamp(1.15rem, 1.6vw, 1.4rem);
@@ -166,7 +166,6 @@
 #site .risk-digest-section > h2,
 #site .econ-digest-section > h2,
 #site .ai-lab-lane,
-#site .ai-band-title,
 #site .ai-agent-tool-section-title,
 #site .risk-section,
 #site .economics-section,
@@ -279,7 +278,6 @@
 #site .tile:hover b { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
 .tile-risk { --tile-bg: var(--orange-soft); }
 .tile-economics { --tile-bg: var(--green-soft); }
-.tile-ai { --tile-bg: #e4e0fd; }
 .tile-lead { --tile-bg: var(--orange); }
 
 .plot { position: relative; min-width: 0; }
@@ -375,3 +373,5 @@
 }
 #site .paper-main nav[aria-label='Contents'] { margin: 2rem 0 0; }
 #site .concept-map .chart-caption { margin-bottom: 1rem; }
+#site .paper-main > .paper-section { margin-top: 3rem; padding-top: 0; border-top: 0; }
+#site .paper-main > .paper-section:first-child { margin-top: 0; }

@@ -1,15 +1,5 @@
 /* Economics landing macro dashboard. Charcoal. Muted lines. No cyan. */
 
-.economics-landing {
-  display: flex;
-  flex-direction: column;
-  gap: 2.6rem;
-}
-
-.economics-landing-main {
-  min-width: 0;
-}
-
 .econ-rail {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -70,30 +60,7 @@
   color: var(--ink-3);
 }
 
-.econ-rail-latest {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem 0.75rem;
-  margin: 0 0 0.45rem;
-  font-family: var(--font-sans);
-  font-size: 0.9rem;
-  line-height: 1.35;
-  color: var(--ink-2);
-}
-
-.econ-rail-latest-asof {
-  font-family: var(--font-mono, ui-monospace, monospace);
-  font-size: 0.9rem;
-  color: var(--chart-muted);
-}
-
-.econ-rail-latest-row strong {
-  font-weight: 600;
-  color: var(--ink-1);
-}
-
-.econ-rail-empty,
-.econ-rail-source {
+.econ-rail-empty {
   margin: 0.35rem 0 0;
   font-size: 0.9rem;
   line-height: 1.35;
@@ -174,45 +141,6 @@
   display: block;
   width: 100%;
   height: auto;
-}
-
-.econ-rail-axis {
-  stroke: rgba(11, 38, 33, 0.22);
-  stroke-width: 1;
-}
-
-.econ-rail-grid {
-  stroke: rgba(11, 38, 33, 0.08);
-  stroke-width: 1;
-}
-
-.econ-rail-tick {
-  font-family: var(--font-sans);
-  font-size: 8px;
-  fill: rgba(11, 38, 33, 0.48);
-}
-
-.econ-rail-legend {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.45rem 0.8rem;
-  margin: 0.4rem 0 0;
-  padding: 0;
-  list-style: none;
-  font-size: 0.9rem;
-  color: var(--ink-3);
-}
-
-.econ-rail-legend li {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.3rem;
-}
-
-.econ-rail-swatch {
-  width: 0.7rem;
-  height: 2px;
-  display: inline-block;
 }
 
 @media (max-width: 960px) {
