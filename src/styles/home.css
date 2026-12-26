@@ -7,7 +7,7 @@
 .home { display: flex; flex-direction: column; min-height: calc(100vh - var(--top)); min-height: calc(100svh - var(--top)); }
 .home-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 3rem; padding: clamp(0.25rem, 1.6vh, 1.5rem) 0 clamp(0.75rem, 2.2vh, 1.75rem); }
 .home-head h1 { margin: 0; font-size: clamp(1.7rem, min(3.6vw, 6vh), 3.75rem); font-weight: 640; font-stretch: 112%; line-height: 1.02; letter-spacing: -0.035em; text-wrap: balance; }
-.home-head p { margin: 0; max-width: 24em; font-size: 1.12rem; line-height: 1.35; }
+.home-head p { margin: 0; max-width: 19em; font-size: 1.12rem; line-height: 1.35; }
 
 /* The ticker: a ribbon of the three colors */
 .ticker { display: flex; flex: none; background: var(--ink); }
@@ -95,7 +95,7 @@
 @media (max-width: 720px) {
   #site:has(.home) { --top: 3.6rem; }
   .home-head { padding: 0.15rem 0 0.8rem; }
-  .home-head h1 { font-size: clamp(1.7rem, min(8.2vw, 5.4vh), 2.6rem); }
+  .home-head h1 { font-size: clamp(1.7rem, min(8vw, 5.4vh), 2.6rem); }
   .narrow { display: inline; }
   .ticker li, #site .ticker a { min-height: 40px; }
   .ticker li { padding: 0 1rem; font-size: 1rem; }
@@ -103,7 +103,7 @@
 
   .band-text { flex-basis: 45%; padding: 0.35rem 0.4rem 0.35rem var(--pad); }
   .band-text h2 { font-size: 1.12rem; }
-  .band-text .figure { font-size: clamp(2.1rem, min(10.5vw, 5.8vh), 3rem); }
+  .band-text .figure { font-size: clamp(2.1rem, min(10vw, 5.8vh), 3rem); }
   .band-text p:not(.figure), .band-text .figure + p + p { margin-top: 0.25rem; font-size: 0.95rem; line-height: 1.25; }
   .band-key { width: 14px; margin-right: 0.35rem; }
   .band .plot-note { left: 0.5rem; font-size: 0.9rem; }
@@ -112,7 +112,7 @@
 
   .band-scrub { grid-template-columns: minmax(0, 1fr) auto; gap: 0 0.75rem; padding: 0.4rem var(--pad) 0.1rem; }
   .band-scrub label { padding: 0; font-size: 1.06rem; }
-  .band-scrub .play { grid-column: auto; min-height: 42px; }
+  .band-scrub .play { grid-column: auto; gap: 0.5rem; min-height: 42px; padding: 0 0.75rem; font-size: 1rem; }
   .band-range { grid-column: 1 / -1; }
   .band-range input { width: 100%; height: 40px; }
 
