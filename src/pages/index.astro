@@ -99,7 +99,7 @@ const briefs = [
       <div class="band-text">
         <h2><a href="/ai/">A.I.</a></h2>
         <p class="figure" data-put="build">${(build.value / 1000).toFixed(1)}B</p>
-        <p>spent on <span class="wide">private US </span>data-center building <span class="band-month">in <span data-put="build-month">{build.label}</span></span></p>
+        <p>to build <span class="wide">private US </span>data centers <span class="band-month">in <span data-put="build-month">{build.label}</span></span></p>
       </div>
       <div class="plot plot-scrub">
         <div role="img" aria-label={`Monthly private US data-center construction: ${t.build.map((b) => `${b.label} $${(b.value / 1000).toFixed(1)} billion`).join(', ')}.`}>
