@@ -1,5 +1,10 @@
 [
   {
+    "slug": "/risk/quantum-computers-and-encryption/",
+    "summary": "No machine is close to breaking the encryption in use. This explainer sets today's quantum computers against what an attack needs, including the power to run one, and sorts December's alarm from the real risk.",
+    "watch": "The unnamed weakness being published, Chrome's certificate change on 15 Mar 2027, and NIST's revised timeline."
+  },
+  {
     "slug": "/risk/when-force-majeure-hits-the-ai-build-out/",
     "summary": "Oracle's force majeure notice on Project Jupiter shows how an AI campus can slip. This brief tracks whether that strain travels from data-center construction to chip stocks to the S&P 500.",
     "watch": "SMH closing below its 10% correction line, and Census data-center construction spending stalling or falling."

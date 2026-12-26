@@ -130,5 +130,6 @@
   "/ai/models/meta/muse/ember/": "Muse Ember 1.1 is Meta's low-cost Muse model for repeated work, released 8 December 2026 at $0.07 input and $0.35 output per million tokens.",
   "/ai/models/openai/gpt-6-2-cyber/": "GPT-6.2 Cyber is OpenAI's model for authorized security research, on the API since 21 December 2026 for approved Daybreak Red customers at $40 input and $200 output per million tokens.",
   "/ai/models/openai/gpt-image-2-6/": "GPT-Image-2.6 is OpenAI's current image model, released 4 November 2026 as Sunburst for detailed work and Flare for quick drafts.",
-  "/ai/models/openai/gpt-live-1-2/": "GPT-Live-1.2 is OpenAI's voice model that listens while it speaks and can see live video, on the API since 18 December 2026."
+  "/ai/models/openai/gpt-live-1-2/": "GPT-Live-1.2 is OpenAI's voice model that listens while it speaks and can see live video, on the API since 18 December 2026.",
+  "/risk/quantum-computers-and-encryption/": "No quantum computer is close to breaking RSA-2048 or P-256, breaking one RSA key would take about 5.6 megawatts for five days, and the slow work of replacing those locks is the real reason to start now."
 }
