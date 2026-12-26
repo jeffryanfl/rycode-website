@@ -23,7 +23,7 @@ export interface OilInput {
   /** WTI close on the day of the first hike, from the same window. */
   hike: Dated | null;
   line: number;
-  /** 10-year Treasury yield: latest close and the close on the day of the hike. */
+  /** 10-year Treasury yield: latest close and the close on the day of the first hike. */
   tenYear: { last: Dated; hike: Dated | null };
   rateLine: number;
 }
@@ -84,8 +84,8 @@ export function oilBrief(input: OilInput): OilText {
   if (hike) {
     const since = close.value - hike.value;
     level += cents(since) === 0
-      ? ` That is the same as its ${dollars(hike.value)} close on ${dayLabel(hike.date, y)}, the day of the hike.`
-      : ` On ${dayLabel(hike.date, y)}, the day of the hike, it closed at ${dollars(hike.value)}, so oil is ${dollars(Math.abs(since))} ${since < 0 ? 'lower' : 'higher'} since then.`;
+      ? ` That is the same as its ${dollars(hike.value)} close on ${dayLabel(hike.date, y)}, the day of the first hike.`
+      : ` On ${dayLabel(hike.date, y)}, the day of the first hike, it closed at ${dollars(hike.value)}, so oil is ${dollars(Math.abs(since))} ${since < 0 ? 'lower' : 'higher'} since then.`;
   }
 
   /* 52-week framing */
@@ -109,8 +109,8 @@ export function oilBrief(input: OilInput): OilText {
   if (tenYear.hike) {
     const move = bp(t.value - tenYear.hike.value);
     rates += move === 0
-      ? ` That is unchanged from ${pct(tenYear.hike.value)} on the day of the hike.`
-      : ` That is ${t.value > tenYear.hike.value ? 'up' : 'down'} from ${pct(tenYear.hike.value)} on the day of the hike.`;
+      ? ` That is unchanged from ${pct(tenYear.hike.value)} on the day of the first hike.`
+      : ` That is ${t.value > tenYear.hike.value ? 'up' : 'down'} from ${pct(tenYear.hike.value)} on the day of the first hike.`;
   }
 
   /* Closing line: strain */
