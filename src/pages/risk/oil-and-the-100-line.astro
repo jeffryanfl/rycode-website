@@ -12,6 +12,8 @@ import Layout from '../../layouts/Layout.astro';
 import BriefNow from '../../components/BriefNow.astro';
 import RiskWatch from '../../components/RiskWatch.astro';
 import { oilBriefNow } from '../../lib/briefs';
+import { nextFomcLine } from '../../lib/fomc-text';
+import fomc from '../../data/fomc-meetings.json';
 import '../../styles/risk.css';
 
 const title = 'Oil and the $100 line';
@@ -19,9 +21,12 @@ const subhead = 'This brief tracks WTI crude against the $100 line it settled ab
 
 const brief = oilBriefNow();
 
+// en-CA prints YYYY-MM-DD.
+const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+
 const watchItems = [
   ...brief.watch,
-  '27 to 28 Oct 2026: the next FOMC meeting.',
+  nextFomcLine(today, fomc.meetings),
   "PCE inflation reports, set against the Fed's 3.7% median forecast for 2026.",
 ];
 
